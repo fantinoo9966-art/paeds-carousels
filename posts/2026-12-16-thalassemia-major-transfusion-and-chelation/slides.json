@@ -1,0 +1,137 @@
+{
+  "topic": "Thalassemia major: transfusion and chelation",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🩸",
+      "title": "Thalassemia: Transfusion & Chelation",
+      "subtitle": "High-yield management pearls for NEET-PG & INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "Transfusion Protocol Basics",
+      "subtitle": "Optimal transfusion strategy",
+      "points": [
+        "Maintain **pre-transfusion Hb** at 9.5–10.5 g/dL to suppress ineffective erythropoiesis.",
+        "Use **leukodepleted packed RBCs** at 10–15 mL/kg per session over 3–4 hours.",
+        "Transfusion interval is typically every **2 to 4 weeks** to support normal growth.",
+        "Suppresses **marrow expansion**, facies changes, and extramedullary hepatosplenomegaly."
+      ],
+      "highlight": "Target post-transfusion Hb: 13.5–14.5 g/dL (avoid >15 g/dL to prevent hyperviscosity)."
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "Iron Overload & Chelation Onset",
+      "subtitle": "When and why to start",
+      "points": [
+        "Initiate chelation when **ferritin >1000 ng/mL** or after 10–20 transfusions.",
+        "Usually started around **2 to 3 years** of age in regularly transfused infants.",
+        "**MRI T2*** is the non-invasive gold standard to measure hepatic and cardiac iron.",
+        "**Cardiac siderosis** remains the leading cause of mortality in thalassemia major."
+      ],
+      "highlight": "Cardiac T2* <20 ms indicates iron overload; <10 ms carries high risk of heart failure."
+    },
+    {
+      "kind": "compare",
+      "emoji": "💊",
+      "title": "DFO vs Deferasirox",
+      "subtitle": "Deferoxamine (DFO) || Deferasirox (DFX)",
+      "points": [
+        "Route: **SC infusion (8–12 hrs)** || Route: **Oral once daily**",
+        "Dose: **20–40 mg/kg/day** (5–7 d/wk) || Dose: **20–40 mg/kg/day** (dispersible)",
+        "Toxicity: **Ototoxicity & retinitis** || Toxicity: **Renal (↑ Cr) & GI upset**",
+        "Adjunct: Add **Vitamin C** after start || Monitor: Monthly **serum creatinine**"
+      ],
+      "highlight": "DFO is the agent of choice for acute iron poisoning; DFX gives better compliance."
+    },
+    {
+      "kind": "points",
+      "emoji": "🫀",
+      "title": "Deferiprone: Cardiac Specialist",
+      "subtitle": "Oral bidentate iron chelator",
+      "points": [
+        "Dose: **75–100 mg/kg/day** orally divided into 3 equal daily doses.",
+        "Most effective chelator for removing **cardiac iron** and reversing cardiomyopathy.",
+        "Feared adverse effect: **Agranulocytosis** (~1–2%); weekly CBC monitoring is mandatory.",
+        "Other frequent side effects include **arthralgia** (predominantly knees) and nausea."
+      ],
+      "highlight": "DFO + Deferiprone combination shows synergistic cardiac and total iron clearance."
+    },
+    {
+      "kind": "points",
+      "emoji": "🏥",
+      "title": "Splenectomy & Cure",
+      "subtitle": "Advanced management points",
+      "points": [
+        "Splenectomy indicated if PRBC requirement exceeds **200–250 mL/kg/year**.",
+        "Defer splenectomy until **>5 years of age** to minimize post-splenectomy sepsis risk.",
+        "Administer **Pneumococcal, Hib, Meningococcal** vaccines ≥2 weeks prior to surgery.",
+        "Definitive cure: **Allogeneic HSCT** (matched sibling donor gives >80% cure rate)."
+      ],
+      "highlight": "Post-splenectomy: Oral Penicillin V prophylaxis is essential to prevent OPSI."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "💡",
+      "title": "High-Yield Recap",
+      "subtitle": "Must-know exam facts",
+      "points": [
+        "**Pre-transfusion goal**: 9.5–10.5 g/dL to suppress marrow expansion.",
+        "**Chelation threshold**: Serum ferritin >1000 ng/mL or after 10–20 transfusions.",
+        "**Deferiprone pearl**: Best for myocardial iron, but beware of severe agranulocytosis."
+      ],
+      "highlight": "NEET-PG Pearl: Cardiomyopathy & arrhythmias from iron overload are #1 cause of death."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Save this carousel for high-yield hematology revision",
+        "Share with your MBBS batchmates, interns & PG co-residents",
+        "Drop your questions or next requested topic in the comments below"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Thalassemia major management is a favourite in NEET-PG, INI-CET, and pediatric viva stations!\n\nGetting the balance between suppressing ineffective erythropoiesis and avoiding iron toxicity is critical:\n• Target pre-transfusion Hb: 9.5–10.5 g/dL using leukodepleted PRBCs.\n• Initiate chelation when ferritin >1000 ng/mL or after ~10–20 blood units.\n• Deferasirox is convenient (oral, once-daily), while Deferiprone is the champion for clearing cardiac iron (watch ANC weekly!).\n• Definitive cure remains allogeneic HSCT.\n\nWhich iron chelator requires weekly ANC monitoring? Drop your answer in the comments!\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#medstudent",
+    "#pediatricresident",
+    "#thalassemia",
+    "#thalassemiamajor",
+    "#hematology",
+    "#ironoverload",
+    "#deferasirox",
+    "#deferoxamine",
+    "#deferiprone",
+    "#pediatricpearls",
+    "#nextpg",
+    "#fmge",
+    "#mbbsnotes"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter: Hemoglobinopathies)",
+    "IAP Textbook of Pediatrics, 7th Edition",
+    "Thalassemia International Federation (TIF) Guidelines for the Management of Transfusion Dependent Thalassemia (4th Edition, 2021)"
+  ],
+  "doctor_check": [
+    "Slide 4: Clarified that the Deferasirox 20–40 mg/kg/day dose refers to dispersible tablets (film-coated formulation dose is 14–28 mg/kg/day).",
+    "Slide 5: Updated Deferiprone agranulocytosis incidence from 0.5–1% to ~1–2% per Nelson/TIF.",
+    "Slide 6: Removed redundant '>' after 'exceeds' in splenectomy PRBC threshold (200–250 mL/kg/year).",
+    "Slide 6: Revised post-splenectomy Penicillin V highlight from 'lifelong' to 'essential to prevent OPSI' because guideline duration varies (at least 2–5 years or until age 16–18 vs lifelong).",
+    "Slide 7: Changed 'hemochromatosis' to 'iron overload' in the takeaway highlight for cleaner accuracy."
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "pastel",
+  "ist_date": "2026-12-16"
+}
