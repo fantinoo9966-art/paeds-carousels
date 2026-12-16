@@ -1,0 +1,128 @@
+{
+  "topic": "Diabetic ketoacidosis in children",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🚨",
+      "title": "Pediatric DKA: Rapid Exam One-Liners",
+      "subtitle": "High-yield diagnostic cut-offs, fluid rules & PYQ traps",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Diagnostic Criteria & Severity",
+      "subtitle": "ISPAD / Nelson diagnostic cut-offs",
+      "points": [
+        "**Hyperglycemia**: Blood glucose >200 mg/dL (>11.1 mmol/L)",
+        "**Venous acidosis**: pH <7.30 or serum bicarbonate <18 mEq/L",
+        "**Ketosis**: Blood beta-hydroxybutyrate ≥3.0 mmol/L or urine ketones ≥2+",
+        "**Mild DKA**: Venous pH 7.20–7.29 or serum HCO3 10–17 mEq/L",
+        "**Moderate DKA**: Venous pH 7.10–7.19 or serum HCO3 5–9 mEq/L",
+        "**Severe DKA**: Venous pH <7.10 or serum HCO3 <5 mEq/L"
+      ],
+      "highlight": "Exam trap: Blood beta-hydroxybutyrate is the gold standard marker, not acetoacetate!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💧",
+      "title": "Fluid Management Essentials",
+      "subtitle": "Never rush fluids in pediatric DKA",
+      "points": [
+        "**Initial bolus**: 10 to 20 mL/kg 0.9% Normal Saline over 1 hour",
+        "**Deficit repair**: Calculate deficit and replace evenly over **48 hours**",
+        "**Fluid limit**: Total fluids should rarely exceed **1.5 to 2x maintenance**",
+        "**Glucose trigger**: Add 5% Dextrose when blood glucose falls to **250–300 mg/dL**",
+        "**Drop rate**: Aim glucose drop at **50 to 90 mg/dL/hour** (never >90 mg/dL/h)"
+      ],
+      "highlight": "Rapid drops in osmolality or overhydration increase cerebral edema risk!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Insulin Therapy: Critical Rules",
+      "subtitle": "High-yield pharmacology & timing",
+      "points": [
+        "**NEVER bolus**: IV insulin bolus is contraindicated (causes brain edema)",
+        "**Infusion rate**: Regular insulin at **0.05 to 0.1 U/kg/hour** IV",
+        "**Start timing**: Start insulin **1 hour after** initiating IV fluid expansion",
+        "**End point**: Continue insulin until **acidosis resolves** (pH >7.3, HCO3 >18)",
+        "**Hypoglycemia fix**: Increase dextrose fluids; **never stop insulin infusion**"
+      ],
+      "highlight": "Insulin is given to switch off ketogenesis and clear acidosis, not just lower sugar!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚡",
+      "title": "Potassium: The Life-Saving Rules",
+      "subtitle": "Total body K+ is always depleted",
+      "points": [
+        "**If K+ < 3.5 mEq/L**: Defer insulin; start K+ at **0.5 mEq/kg/hr** immediately",
+        "**If K+ 3.5–5.5 mEq/L**: Add **40 mEq/L K+** to fluids once child voids urine",
+        "**If K+ > 5.5 mEq/L**: Defer K+ replacement; monitor ECG and recheck q2h",
+        "**Mix salts**: Use 50% Potassium Chloride and 50% Potassium Phosphate",
+        "**Bicarbonate role**: Bicarbonate therapy is **harmful & contraindicated**"
+      ],
+      "highlight": "Paradox: Serum K+ may be normal/high initially due to acidosis shifting K+ outside cells."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🧠",
+      "title": "Cerebral Edema: #1 Killer",
+      "subtitle": "Most lethal complication (0.5-1% cases)",
+      "points": [
+        "**Timing**: Peaks between **4 to 12 hours** into treatment",
+        "**Signs**: Headache, bradycardia, hypertension, sudden drop in GCS",
+        "**Immediate drug**: **3% Hypertonic Saline** 3–5 mL/kg IV over 15 min",
+        "**Alternative**: **Mannitol** 0.5–1 g/kg IV over 20 minutes"
+      ],
+      "highlight": "Exam pearl: Never delay hyperosmolar therapy to obtain a brain CT scan!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your pediatric posting batch",
+        "High-yield revision for NEET-PG & INI-CET",
+        "Drop your favorite DKA mnemonic in comments!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Diabetic Ketoacidosis (DKA) is one of the most heavily tested emergency topics in NEET-PG, INI-CET, and pediatric viva.\n\nFrom tricky insulin bolus questions to precise potassium cut-offs and cerebral edema management, examiner traps are everywhere.\n\nHere is a rapid-fire revision of high-yield numbers and textbook rules you cannot afford to forget.\n\nQuick quiz: Why is an IV insulin bolus strictly contraindicated in pediatric DKA?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#diabeticketoacidosis",
+    "#pediatricemergencies",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#pediatricresident",
+    "#type1diabetes",
+    "#pediatricendocrinology",
+    "#medstudentindia",
+    "#nextpg",
+    "#mbbsrevision",
+    "#highyieldpediatrics",
+    "#cerebraledema",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter: Diabetes Mellitus in Children)",
+    "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state",
+    "IAP Standard Treatment Guidelines: Management of Pediatric DKA"
+  ],
+  "doctor_check": [
+    "Corrected target glucose reduction rate to 50–90 mg/dL/hour (ISPAD 2022 specifies maximum drop rate should not exceed 5 mmol/L/h or ~90 mg/dL/h).",
+    "Confirmed diagnostic cut-offs match ISPAD 2022 / Nelson 21st ed (pH <7.30, HCO3 <18 mEq/L, severe DKA pH <7.10 / HCO3 <5 mEq/L).",
+    "Verified potassium replacement rules (hold insulin if K <3.5 mEq/L, run K at 0.5 mEq/kg/hr; standard replacement 40 mEq/L once voiding).",
+    "Verified cerebral edema therapy doses: 3% Hypertonic Saline 3-5 mL/kg IV over 10-15 min, Mannitol 0.5-1 g/kg IV over 20 min."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "pastel",
+  "ist_date": "2026-12-16"
+}
