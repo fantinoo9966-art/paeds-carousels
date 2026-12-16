@@ -1,0 +1,138 @@
+{
+  "topic": "Pneumonia in children: IMNCI classification",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "IMNCI Pneumonia: High-Yield Guide",
+      "subtitle": "Cut-offs, danger signs & classifications for NEET-PG & INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "⏱️",
+      "title": "Cut-Offs for Fast Breathing",
+      "subtitle": "Count respiratory rate for 1 full minute when child is calm",
+      "points": [
+        "Age **< 2 months**: Cut-off is **≥ 60 breaths/min** (repeat count to confirm)",
+        "Age **2 to 11 months**: Cut-off is **≥ 50 breaths/min**",
+        "Age **12 to 59 months**: Cut-off is **≥ 40 breaths/min**",
+        "Always count when child is **calm and not crying**"
+      ],
+      "highlight": "NEET-PG PYQ: A 10-month-old with RR 52/min has fast breathing."
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🚨",
+      "title": "CLUV",
+      "subtitle": "General Danger Signs (2 mo to 5 yr)",
+      "points": [
+        "C - Convulsions (during present illness)",
+        "L - Lethargic or unconscious state",
+        "U - Unable to drink or breastfeed",
+        "V - Vomits everything ingested"
+      ],
+      "highlight": "Any 1 danger sign present = Classify as Severe Pneumonia immediately!"
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "Revised IMNCI / WHO Categories",
+      "subtitle": "Age 2 months to 5 years (WHO 2014 update)",
+      "points": [
+        "**No Pneumonia**: Cough/cold; no fast breathing or chest indrawing -> Home care",
+        "**Pneumonia**: Fast breathing OR chest indrawing, NO danger signs -> Oral Amoxicillin",
+        "**Severe Pneumonia**: Any **general danger sign** OR **stridor in a calm child**",
+        "Severe cases require **urgent hospital referral** and parenteral antibiotics"
+      ],
+      "highlight": "Under revised WHO guidelines, chest indrawing alone is treated as outpatient pneumonia."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔄",
+      "title": "Old vs Revised Classification",
+      "subtitle": "Classical IMNCI || Revised WHO (2014)",
+      "points": [
+        "Chest indrawing = Severe || Chest indrawing = Non-severe",
+        "Hospital admission needed || Outpatient oral amoxicillin",
+        "First-line was Cotrimoxazole || First-line is oral Amoxicillin",
+        "3 category system || 2 category system (Pneumonia vs Severe)"
+      ],
+      "highlight": "Exam trap: Old questions mark chest indrawing as Severe Pneumonia."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "First-Line Drug Regimens",
+      "subtitle": "Standard treatment per WHO & IAP guidelines",
+      "points": [
+        "**Pneumonia**: Oral Amoxicillin **40 mg/kg/dose BID** (80 mg/kg/day) x 3-5 days",
+        "Dispersible **Amoxicillin tablets (DT)** are preferred for young children",
+        "**Severe (pre-referral)**: First dose Inj **Ampicillin 50 mg/kg IM**",
+        "Plus Inj **Gentamicin 7.5 mg/kg IM** before urgent referral"
+      ],
+      "highlight": "WHO recommends 3 days of oral Amoxicillin; IAP recommends 5 days."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "⭐",
+      "title": "High-Yield Exam Pearls",
+      "subtitle": "Direct questions frequently asked in INI-CET & NEET-PG",
+      "points": [
+        "Stridor in a **calm child** indicates severe pneumonia requiring admission",
+        "Wheeze with fast breathing: Give rapid **bronchodilator trial** then reassess",
+        "In **< 2 months**, any chest indrawing or fast breathing = **PSBI** (referral needed)"
+      ],
+      "highlight": "In <2 months: 2 counts ≥60/min needed to confirm fast breathing."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save This For Your Exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Save this post to revise before your next grand test",
+        "Share with your clinical posting or PG batchmates",
+        "Drop your next requested topic in the comments"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Pneumonia cut-offs are among the most frequently tested concepts in NEET-PG, INI-CET, and MBBS viva.\n\nKey takeaways to lock down today:\n• Fast breathing thresholds: ≥60 (<2m), ≥50 (2-11m), ≥40 (12-59m)\n• General danger signs (CLUV): Convulsions, Lethargy, Unable to feed, Vomiting everything\n• Revised IMNCI paradigm: Lower chest indrawing without danger signs is classified as Pneumonia and treated at home with oral Amoxicillin (40 mg/kg/dose BID)\n• Pre-referral antibiotics for severe pneumonia: Inj. Ampicillin (50 mg/kg IM) + Gentamicin (7.5 mg/kg IM)\n\nDoes your college viva examiner stick to classical IMNCI or revised WHO?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#imnci",
+    "#pneumonia",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#nextpg",
+    "#mbbsrevision",
+    "#pediatricnotes",
+    "#medstudent",
+    "#paediatrics",
+    "#respiratorymedicine",
+    "#whoguidelines",
+    "#neetpgprep",
+    "#clinicalpediatrics",
+    "#highyieldnotes"
+  ],
+  "references": [
+    "WHO Revised Guidelines on the Management of Childhood Pneumonia and Diarrhoea (2014)",
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter 427: Lower Respiratory Tract Infections)",
+    "Ghai Essential Pediatrics, 10th Edition (Chapter on Acute Respiratory Infections & IMNCI)",
+    "Operational Guidelines on IMNCI, Ministry of Health and Family Welfare, Government of India"
+  ],
+  "doctor_check": [
+    "Refined slide 5 compare subtitle to strictly match 'Header A || Header B' schema",
+    "Clarified oral Amoxicillin dosage: 40 mg/kg/dose BID (total 80 mg/kg/day) for 3 days (WHO) or 5 days (IAP)",
+    "Verified pre-referral parenteral doses: Ampicillin 50 mg/kg IM and Gentamicin 7.5 mg/kg IM (for infants >1 month)",
+    "Clarified that in <2 months, fast breathing/indrawing is classified as Possible Serious Bacterial Infection (PSBI)",
+    "Confirmed CLUV mnemonic accurately reflects the 4 IMNCI general danger signs"
+  ],
+  "slot": "morning",
+  "format": "Mnemonic-led revision (one strong mnemonic slide plus supporting facts)",
+  "theme": "pastel",
+  "ist_date": "2026-12-16"
+}
