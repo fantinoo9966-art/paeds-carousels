@@ -1,0 +1,139 @@
+{
+  "topic": "Meningitis in children: CSF patterns",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧠",
+      "title": "Meningitis CSF Patterns: Don't Miss These",
+      "subtitle": "High-yield NEET-PG patterns, normal cutoffs & LP red flags",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Normal CSF: Age Matters!",
+      "subtitle": "Don't misread neonatal CSF as meningitis",
+      "points": [
+        "Older child WBC: **0–5 /mm³** (predominantly lymphocytes)",
+        "Term neonate WBC: up to **20–25 /mm³** (PMNs can occur normally)",
+        "Older child protein: **20–45 mg/dL**; neonate up to **150 mg/dL**",
+        "CSF glucose should be **>50–60%** of simultaneous **blood glucose**"
+      ],
+      "highlight": "Red flag: Always draw blood sugar just before LP to interpret CSF glucose!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Bacterial vs Viral CSF",
+      "subtitle": "Bacterial Meningitis || Viral Meningitis",
+      "points": [
+        "Turbid / purulent appearance || Clear / slightly opalescent",
+        "WBC >1000 /mm³ (>80% PMNs) || WBC 10–500 /mm³ (Lymphocytes)",
+        "Glucose <40 mg/dL (<40% serum) || Normal (>50% serum glucose)",
+        "Protein >100 mg/dL (markedly high) || Normal to <100 mg/dL",
+        "Elevated CSF lactate || Normal CSF lactate"
+      ],
+      "highlight": "Exam pearl: Early viral meningitis (<24h) can show PMN predominance!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🔬",
+      "title": "TBM CSF: Must-Not-Miss Clues",
+      "subtitle": "Classic Indian exam & ward scenario",
+      "points": [
+        "Clear fluid forms **cobweb coagulum** on standing (high fibrin)",
+        "WBC **100–500 /mm³** with **lymphocytic** predominance",
+        "Very high protein (**100–500 mg/dL**); >1 g/dL in spinal block",
+        "Markedly low glucose (**<40 mg/dL** or <40% of serum)",
+        "Elevated **CSF ADA** & **CBNAAT** support diagnosis"
+      ],
+      "highlight": "Red flag: Untreated TBM rapidly progresses to basal exudates & hydrocephalus"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "2 Classic CSF Traps to Avoid",
+      "subtitle": "Why a 'normal-looking' tap can fool you",
+      "points": [
+        "**Prior antibiotics** lower Gram stain & culture yield first",
+        "In partially treated cases, WBCs may shift to **lymphocytes**",
+        "Traumatic tap: roughly **1 WBC per 700–1000 RBCs** in blood",
+        "Traumatic tap adds **~1 mg/dL protein** per **1000 RBCs**"
+      ],
+      "highlight": "Red flag: Never rely on traumatic-tap math alone to withhold antibiotics"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🚨",
+      "title": "PICS",
+      "subtitle": "Red flags to defer Lumbar Puncture (CT / stabilise first)",
+      "points": [
+        "P - **Papilledema**, Cushing triad, or unequal pupils (raised ICP)",
+        "I - **Instability** (cardiorespiratory shock or poor perfusion)",
+        "C - **Coagulopathy**, platelets <50,000/mm³, or local skin infection",
+        "S - **Status epilepticus** or new focal neurological deficit"
+      ],
+      "highlight": "Red flag: Give empirical IV antibiotics BEFORE CT if LP is deferred!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Takeaways",
+      "subtitle": "Lock these in before your next mock",
+      "points": [
+        "**Normal CSF WBC** does NOT rule out early bacterial meningitis",
+        "**Ceftriaxone** 100 mg/kg/day IV q12h + **Vancomycin** 60 mg/kg/day IV q6h",
+        "Neonate (<1 mo): **Ampicillin** + **Cefotaxime** (or **Gentamicin**) IV"
+      ],
+      "highlight": "Exam pearl: Dexamethasone 0.15 mg/kg IV q6h before/with 1st dose in Hib!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG study group",
+        "Comment the next pediatrics topic you want!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Confused between bacterial, viral, and TB CSF patterns in a rush? 🧠\n\nHere is your high-yield cheat sheet for NEET-PG, INI-CET, and ward rounds:\n• Normal CSF cut-offs in neonates vs older children\n• Classic bacterial vs viral vs TBM CSF differences\n• Traumatic tap & partially treated meningitis traps\n• Red flags where you MUST defer LP and start IV antibiotics first\n\nWhich meningitis PYQ trips you up the most—TBM CSF or neonatal cut-offs? Drop it below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#meningitis",
+    "#csfanalysis",
+    "#lumbarpuncture",
+    "#pediatricneurology",
+    "#medicalstudent",
+    "#neetpgpreparation",
+    "#medschoolnotes",
+    "#indianmedicalstudent",
+    "#pgaspirant",
+    "#highyield",
+    "#tuberculousmeningitis",
+    "#neonatology",
+    "#pediatricsmadesimple",
+    "#medicalrevision"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st and 22nd Editions (Central Nervous System Infections & CSF Reference Values)",
+    "Indian Academy of Pediatrics (IAP) Standard Treatment Guidelines: Acute Bacterial Meningitis & Pediatric Tuberculosis",
+    "WHO Pocket Book of Hospital Care for Children, 2nd Edition"
+  ],
+  "doctor_check": [
+    "Refined term neonate normal CSF WBC cutoff to 'up to 20-25 /mm³' (aligns strictly with 95th percentile in Nelson 21st/22nd ed).",
+    "Verified traumatic tap correction math: ~1 WBC per 700-1000 RBCs and ~1 mg/dL protein per 1000 RBCs.",
+    "Verified antibiotic doses: Ceftriaxone 100 mg/kg/day IV divided q12h (max 4 g/day) + Vancomycin 60 mg/kg/day IV divided q6h; Neonatal Ampicillin 150-200 mg/kg/day IV + Cefotaxime 100-150 mg/kg/day IV (or Gentamicin).",
+    "Confirmed Dexamethasone dose in bacterial meningitis: 0.15 mg/kg IV q6h for 2-4 days given before or concurrently with initial antibiotic dose."
+  ],
+  "slot": "morning",
+  "format": "Red flags and must-not-miss signs",
+  "theme": "sunset",
+  "ist_date": "2026-12-16"
+}
