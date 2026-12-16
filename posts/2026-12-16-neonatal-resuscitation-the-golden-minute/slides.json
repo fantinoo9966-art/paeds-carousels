@@ -1,0 +1,144 @@
+{
+  "topic": "Neonatal resuscitation: the golden minute",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "⏱️",
+      "title": "Neonatal Resuscitation: Golden Minute",
+      "subtitle": "High-yield NRP 8th Edition PYQ points for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Initial Steps in Resuscitation",
+      "subtitle": "Complete within the first 60 seconds",
+      "points": [
+        "Ask 3 questions at birth: **Term? Good tone? Breathing or crying?**",
+        "If YES to all 3: Provide **routine care** with mother (skin-to-skin)",
+        "If NO: **Warm, position airway, clear secretions, dry, stimulate**",
+        "Target: Start **PPV within 60 seconds** if baby has apnea, gasping, or HR < 100",
+        "Suctioning order: Suction **mouth before nose** (avoids reflex aspiration)"
+      ],
+      "highlight": "Exam pearl: Brief tactile stimulation is limited to rubbing back and flicking soles."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🫁",
+      "title": "Initial FiO2: Term vs Preterm",
+      "subtitle": "≥ 35 Weeks Gestation || < 35 Weeks Gestation",
+      "points": [
+        "Initial FiO2: **21% (Room air)** || Initial FiO2: **21% to 30%**",
+        "Initial PIP: **20 to 25 cm H2O** || Initial PIP: **20 to 25 cm H2O**",
+        "PEEP: **5 cm H2O** (preferred) || PEEP: **5 cm H2O** (mandatory with T-piece)",
+        "Goal: Prevent hyperoxia || Goal: Prevent hyperoxia & barotrauma"
+      ],
+      "highlight": "Never start resuscitation in term neonates with 100% oxygen!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🛠️",
+      "title": "MR. SOPA",
+      "subtitle": "Ventilation corrective steps if no chest rise",
+      "points": [
+        "M - **Mask adjustment** (reapply for a tight seal)",
+        "R - **Reposition airway** (sniffing position)",
+        "S - **Suction** mouth and nose (clear thick secretions)",
+        "O - **Open mouth** (lift jaw slightly forward)",
+        "P - **Pressure increase** (by 5 to 10 cm H2O, max 40)",
+        "A - **Alternative airway** (Endotracheal tube or LMA)"
+      ],
+      "highlight": "Check chest rise after MR, then after SO, then after P."
+    },
+    {
+      "kind": "points",
+      "emoji": "💓",
+      "title": "Chest Compressions: High-Yields",
+      "subtitle": "Indicated if HR < 60 bpm after 30s effective PPV",
+      "points": [
+        "Technique: **Two-thumb encircling-hands** is superior to 2-finger method",
+        "Ratio: **3:1** (3 compressions to 1 ventilation every 2 seconds)",
+        "Cadence: **90 compressions + 30 breaths = 120 events/min**",
+        "FiO2 escalation: Always increase to **100% FiO2** when compressions start",
+        "Depth: Compress **one-third AP diameter** over lower third of sternum"
+      ],
+      "highlight": "Intubate with ETT before or as soon as compressions begin."
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Drugs & Volume Expansion",
+      "subtitle": "When HR remains < 60 bpm despite compressions",
+      "points": [
+        "Epinephrine concentration: Only use **1:10,000 (0.1 mg/mL)**",
+        "Preferred route: **Intravenous (IV) or Intraosseous (IO)** via UVC",
+        "IV/IO Epinephrine dose: **0.02 mg/kg** (0.2 mL/kg of 1:10,000)",
+        "Endotracheal dose: **0.1 mg/kg** (1.0 mL/kg) only while IV being secured",
+        "Volume expansion: **10 mL/kg Normal Saline** over 5 to 10 minutes"
+      ],
+      "highlight": "Sodium bicarbonate is NOT recommended in acute neonatal resuscitation."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Target Pre-ductal SpO2",
+      "subtitle": "Sensor placed strictly on Right Wrist or Palm",
+      "points": [
+        "1 min: **60% to 65%**",
+        "2 min: **65% to 70%**",
+        "3 min: **70% to 75%**",
+        "5 min: **80% to 85%**",
+        "10 min: **85% to 95%**"
+      ],
+      "highlight": "Normal healthy newborns take up to 10 minutes to reach SpO2 > 90%."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save This For Your Exam 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for daily PG high-yields",
+      "points": [
+        "Bookmark this post for quick NRP revision",
+        "Share with your clinical posting and PG batchmates",
+        "Comment the next pediatric topic you want covered!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "The 'Golden Minute' in Neonatal Resuscitation is one of the most frequently tested topics in NEET-PG, INI-CET, and FMGE.\n\nFrom the exact initial FiO2 cutoffs to MR. SOPA steps and pre-ductal SpO2 targets, examiners repeatedly test these standard NRP 8th Edition values.\n\nKey takeaways to remember:\n- Initial PPV within 60s if apnea, gasping, or HR < 100 bpm.\n- Start at 21% FiO2 if >= 35 weeks, 21-30% if < 35 weeks.\n- Compressions ratio is 3:1 (120 events/min) at 100% FiO2.\n- IV Epinephrine dose is 0.02 mg/kg (0.2 mL/kg of 1:10,000).\n\nWhat is the single most important and effective step in neonatal resuscitation? Tell us in the comments!\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neonatology",
+    "#neonatalresuscitation",
+    "#goldenminute",
+    "#nrp8thedition",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#nextpg",
+    "#pediatricresident",
+    "#medico",
+    "#mbbsrevision",
+    "#neetpgpreparation",
+    "#highyieldpediatrics",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Textbook of Neonatal Resuscitation (NRP), 8th Edition (AAP/AHA 2021)",
+    "Nelson Textbook of Pediatrics, 21st Edition",
+    "IAP Guidelines on Neonatal Resuscitation and Newborn Care"
+  ],
+  "doctor_check": [
+    "Confirmed PPV indications per NRP 8th Ed: apnea, gasping, or HR < 100 bpm within 60 seconds.",
+    "Verified FiO2 cut-offs: >= 35 weeks starts at 21% (room air); < 35 weeks starts at 21-30%.",
+    "Verified Epinephrine concentration 1:10,000 (0.1 mg/mL); IV/IO dose is 0.02 mg/kg (0.2 mL/kg) and ET dose is 0.1 mg/kg (1.0 mL/kg).",
+    "Verified chest compression ratio 3:1, rate 90 compressions + 30 breaths = 120 events/min with 100% FiO2.",
+    "Added 5-minute pre-ductal SpO2 target (80-85%) alongside 1, 2, 3, and 10-minute milestones measured on right wrist/palm.",
+    "Confirmed normal saline volume expansion dose of 10 mL/kg over 5-10 minutes."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "sunset",
+  "ist_date": "2026-12-16"
+}
