@@ -1,0 +1,140 @@
+{
+  "topic": "Paediatric drug doses every intern must know",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "💊",
+      "title": "Must-Know Paediatric Drug Doses",
+      "subtitle": "Emergency and ward essentials for interns & NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🚨",
+      "title": "P-A-E-D-S",
+      "subtitle": "Quick mnemonic for core paediatric emergency drugs",
+      "points": [
+        "P - **Paracetamol**: 10-15 mg/kg/dose PO q4-6h (max 60 mg/kg/day)",
+        "A - **Adrenaline**: 0.01 mg/kg IM (1:1000) for anaphylaxis, max 0.5 mg",
+        "E - **Epilepsy abortive**: Midazolam 0.2 mg/kg IM/IN or 0.1-0.2 mg/kg IV",
+        "D - **Dextrose (10%)**: 2 mL/kg (neonate) or 5 mL/kg (child) IV bolus",
+        "S - **Saline bolus**: 10-20 mL/kg 0.9% NS IV over 10-20 min"
+      ],
+      "highlight": "Exam pearl: Epinephrine IM dose is 1:1,000; IV arrest dose is 1:10,000 (0.1 mL/kg)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🌡️",
+      "title": "Antipyretics & Analgesics",
+      "subtitle": "Everyday ward and OPD prescriptions",
+      "points": [
+        "**Paracetamol**: 10-15 mg/kg/dose PO q4-6h (max **60 mg/kg/day**, ≤4 g/day)",
+        "**IV Paracetamol** (<10 kg): **7.5 mg/kg/dose** q6h (max 30 mg/kg/day)",
+        "**Ibuprofen**: 5-10 mg/kg/dose PO q6-8h; max **40 mg/kg/day** (only >6 mo)",
+        "Never give **Aspirin** in viral fever (risk of **Reye syndrome**); avoid Nimesulide"
+      ],
+      "highlight": "Safe gap: Minimum 4 hrs between paracetamol doses; avoid NSAIDs in suspected dengue."
+    },
+    {
+      "kind": "points",
+      "emoji": "⚡",
+      "title": "Acute Seizure Protocol",
+      "subtitle": "Step-by-step status epilepticus doses",
+      "points": [
+        "First line: **IV Lorazepam** 0.1 mg/kg (max 4 mg) over 2 minutes",
+        "No IV access: **IM/IN Midazolam** 0.2 mg/kg (max 10 mg) or **PR Diazepam** 0.2-0.5 mg/kg",
+        "Second line: **IV Levetiracetam** 40-60 mg/kg over 10-15 min (max 4500 mg)",
+        "Alternate 2nd line: **IV Fosphenytoin** 20 mg PE/kg (max 1500 mg PE) over 10-15 min"
+      ],
+      "highlight": "Max infusion rate: Phenytoin 1 mg/kg/min (risk of arrhythmia and hypotension)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Emergency Resuscitation",
+      "subtitle": "Life-saving doses on casualty duty",
+      "points": [
+        "**Fluid bolus**: 10-20 mL/kg of **0.9% Normal Saline** over 10-20 minutes",
+        "In **SAM shock**: **15 mL/kg** RL with 5% Dextrose over **1 hr** (not rapid NS)",
+        "**Hypoglycemia**: D10W **2 mL/kg** (neonate) or **5 mL/kg** (child) slow IV",
+        "**Hydrocortisone**: **2 mg/kg** IV bolus (max 100 mg) for acute adrenal crisis"
+      ],
+      "highlight": "Rule of 50: Vol (mL/kg) × Dextrose % = 50 (e.g., 5 mL/kg of D10W or 2 mL/kg of D25W)."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔬",
+      "title": "Antibiotics: Routine vs Severe",
+      "subtitle": "Standard Dose || High Dose / Meningitis",
+      "points": [
+        "Amoxicillin: 40-50 mg/kg/day PO || 80-90 mg/kg/day PO (AOM/CAP)",
+        "Ampicillin: 100-150 mg/kg/day IV || 200-300 mg/kg/day IV (Meningitis)",
+        "Ceftriaxone: 50-75 mg/kg/day IV || 100 mg/kg/day IV (q12h in CNS)",
+        "Vancomycin: 40-45 mg/kg/day IV || 60 mg/kg/day IV (divided q6h)"
+      ],
+      "highlight": "Avoid Ceftriaxone in neonates (<28 d): risk of kernicterus & fatal Ca2+ precipitates."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "📐",
+      "title": "Intern Rapid Calculators",
+      "subtitle": "Formulas you must know by heart",
+      "points": [
+        "**APLS Weight**: 1-5 yrs = (Age + 4) × 2; 6-12 yrs = (Age × 3) + 7",
+        "**Holliday-Segar**: 100 mL/kg (first 10kg), 50 (next 10kg), 20 (>20kg) per 24h",
+        "Maintenance 4-2-1 rule: 4 mL/kg/h (1-10kg) + 2 mL/kg/h (11-20kg) + 1 mL/kg/h (>20kg)"
+      ],
+      "highlight": "Use isotonic fluids (D5 + 0.9% NS) for maintenance; avoid 0.18% NS (hyponatremia)."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your postings 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your co-interns and duty batchmates",
+        "Bookmark for rapid reference before night rounds",
+        "Comment which clinical protocol we should cover next"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "One of the most terrifying moments of an internship is calculating a paediatric drug dose at 2 AM with a nurse waiting at the bedside.\n\nUnlike adults, children aren’t \"one size fits all\". A single decimal error can be the difference between a therapeutic dose and toxicity.\n\nHere is your high-yield cheat sheet covering antipyretics, status epilepticus abortives, resuscitation boluses, and antibiotic ranges.\n\nWhat drug dose do you always find yourself recalculating twice on duty?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local hospital protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#pediatricdoses",
+    "#internshipdiaries",
+    "#mbbsintern",
+    "#neetpg",
+    "#inicet",
+    "#pediatricemergency",
+    "#medstudentindia",
+    "#pediatricianintraining",
+    "#mbbslife",
+    "#statusepilepticus",
+    "#pharmacology",
+    "#paediatricpearls",
+    "#clinicalpediatrics",
+    "#futuredoctor",
+    "#medicalmnemonics"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition",
+    "IAP Drug Formulary & IAP Status Epilepticus Guidelines",
+    "Advanced Paediatric Life Support (APLS), 6th Edition",
+    "WHO Pocket Book of Hospital Care for Children, 2nd Edition",
+    "AAP Clinical Practice Guideline: Maintenance IV Fluids (2018)"
+  ],
+  "doctor_check": [
+    "Slides 2 & 3 (Paracetamol): Specified PO route for 10-15 mg/kg/dose (max ≤4 g/day) and added separate IV Paracetamol dose for <10 kg (7.5 mg/kg/dose q6h, max 30 mg/kg/day).",
+    "Slides 2 & 4 (Seizures): Updated IV Midazolam to 0.1-0.2 mg/kg and added IM Midazolam 0.2 mg/kg (max 10 mg); added Fosphenytoin max dose (1500 mg PE).",
+    "Slide 3 (Antipyretics): Removed routine Mefenamic acid dosing, added Nimesulide avoidance (<12 yrs), and added dengue NSAID precaution in highlight.",
+    "Slide 5 (Resuscitation): Corrected SAM shock bolus to 15 mL/kg RL + 5% Dextrose over 1 hr per WHO/IAP (instead of rapid NS); separated D10W hypoglycemia dose for neonates (2 mL/kg) vs children (5 mL/kg); refined Hydrocortisone to 2 mg/kg IV (max 100 mg).",
+    "Slides 6 & 7: Clarified Ceftriaxone avoidance in neonates (<28 days) and trimmed Slide 7 highlight to <=90 chars specifying isotonic maintenance fluid (D5 + 0.9% NS)."
+  ],
+  "slot": "morning",
+  "format": "Mnemonic-led revision (one strong mnemonic slide plus supporting facts)",
+  "theme": "notebook",
+  "ist_date": "2026-12-16"
+}
