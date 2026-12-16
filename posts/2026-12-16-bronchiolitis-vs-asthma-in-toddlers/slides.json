@@ -1,0 +1,146 @@
+{
+  "topic": "Bronchiolitis vs asthma in toddlers",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "Bronchiolitis vs Asthma in Toddlers",
+      "subtitle": "Stop confusing wheezy infants—crack this NEET-PG classic!",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "compare",
+      "emoji": "🩺",
+      "title": "Clinical Profile: Spot the Difference",
+      "subtitle": "Bronchiolitis || Childhood Asthma",
+      "points": [
+        "Age: **<2 years** (peak 2–6 mo) || Age: **>1–2 years**, recurrent episodes",
+        "Episode: **First** wheezing episode || **Recurrent** wheeze (≥3 episodes)",
+        "Atopy: Usually **absent** || Personal/family **atopy** or eczema",
+        "Prodrome: **Coryza** + low-grade fever || Triggers: **allergens**, exercise, viral URI",
+        "Exam: **Fine crackles** + wheeze || Predominantly **polyphonic wheeze**"
+      ],
+      "highlight": "PYQ: First wheeze in <2 yr infant = Bronchiolitis until proven otherwise"
+    },
+    {
+      "kind": "points",
+      "emoji": "🦠",
+      "title": "Bronchiolitis: Must-Know Facts",
+      "subtitle": "Pathology, Etiology & Diagnostics",
+      "points": [
+        "MCC overall: **RSV** (50–80%); other causes include hMPV, rhinovirus, parainfluenza",
+        "Pathology: **Bronchiolar edema**, mucus plugging & necrosis (not bronchospasm)",
+        "Diagnosis is **strictly clinical**; routine CXR or viral panels NOT needed (AAP)",
+        "CXR if done: **Hyperinflation**, flattened diaphragm & patchy atelectasis"
+      ],
+      "highlight": "Red flag: Apnea can be the ONLY presenting sign in infants <2 months!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧬",
+      "title": "Who Develops Asthma? (mAPI)",
+      "subtitle": "Modified Asthma Predictive Index (≤3 yrs)",
+      "points": [
+        "Pre-req: **≥4 wheeze episodes/yr** (≥1 MD-confirmed) + **1 Major OR 2 Minor**",
+        "**Major**: Parental asthma, **atopic dermatitis**, or **aeroallergen** sensitization",
+        "**Minor**: **Milk/egg/peanut** allergy, non-cold wheeze, or **eosinophils ≥4%**"
+      ],
+      "highlight": "Positive mAPI increases school-age asthma risk by 4–10 times!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "💊",
+      "title": "Management: AAP vs GINA",
+      "subtitle": "Bronchiolitis (AAP) || Acute Asthma (GINA/IAP)",
+      "points": [
+        "Mainstay: **Supportive** (O2, fluids) || **SABA + Systemic steroids**",
+        "Bronchodilators: **NOT recommended** || **Salbutamol** 0.15 mg/kg neb q20min x3",
+        "Steroids: **NOT recommended** || **Prednisolone** 1–2 mg/kg/day PO (3–5 days)",
+        "Antibiotics: Only if **bacterial** focus || Not routine unless bacterial focus",
+        "Adjunct: **3% saline** (inpatient optional) || **Ipratropium** in severe attacks"
+      ],
+      "highlight": "Exam pearl: Salbutamol & steroids do NOT reduce LOS in bronchiolitis!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🚨",
+      "title": "A-P-N-E-A-S",
+      "subtitle": "Admission Criteria in Infant Wheeze",
+      "points": [
+        "A - **Apnea** episodes or central cyanosis",
+        "P - **Poor intake** (<50% usual feeds) or dehydration",
+        "N - **Nasal flaring**, grunting, or severe retractions",
+        "E - **Elevated RR** (>60/min) or impending exhaustion",
+        "A - **Age <3 months** or history of prematurity",
+        "S - **SpO2 <90%** (AAP) / **<92%** (IAP) on room air"
+      ],
+      "highlight": "Supportive O2 & gentle nasal suctioning are the cornerstone of care."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "NEET-PG / INI-CET Takeaways",
+      "subtitle": "Lock these in before exam day",
+      "points": [
+        "**<2 yrs + first wheeze + crackles** = Bronchiolitis (**RSV**); supportive care",
+        "**Recurrent wheeze + atopy + SABA response** = Asthma; apply **mAPI** in ≤3 yrs",
+        "**Palivizumab** (15 mg/kg IM monthly): prophylaxis (<29 wks GA), NOT treatment",
+        "Silent chest + lethargy in asthma = **life-threatening** → urgent **ICU escalation**"
+      ],
+      "highlight": "Exam pearl: Wheeze in <2 yrs ≠ Asthma; treat bronchiolitis with O2, NOT steroids!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "✨",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG & MBBS batchmates",
+        "Comment the next paediatrics topic you want!",
+        "Tap the bell for daily high-yield NEET-PG pearls"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Not every wheezing toddler has asthma—and getting this wrong is a classic ward & exam trap! 🩺\n\nHere is your crisp NEET-PG & INI-CET breakdown of Bronchiolitis vs Childhood Asthma:\n• How to differentiate clinically at the bedside\n• Modified Asthma Predictive Index (mAPI) criteria\n• Exact AAP vs GINA/IAP management differences\n• Red flags for admission using A-P-N-E-A-S\n\nWhich drug is a strict NO-NO in routine bronchiolitis management? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#medicalstudent",
+    "#pediatricsmadesimple",
+    "#bronchiolitis",
+    "#childhoodasthma",
+    "#wheezingchild",
+    "#rsv",
+    "#aapguidelines",
+    "#ginaguidelines",
+    "#iapguidelines",
+    "#neetpgpreparation",
+    "#fmge",
+    "#nextexam",
+    "#medschoolnotes",
+    "#clinicalpearls",
+    "#pediatricresidency"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapters: Acute Inflammatory Upper & Lower Airway Obstruction, Childhood Asthma)",
+    "AAP Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis (Pediatrics, 2014; reaffirmed 2019)",
+    "GINA Global Strategy for Asthma Management and Prevention (2024 Update: Children 5 years and younger)",
+    "IAP Standard Treatment Guidelines: Acute Bronchiolitis & Pediatric Asthma (2022-2023)"
+  ],
+  "doctor_check": [
+    "Verified prednisolone course duration added as 3-5 days on Slide 5 for clinical accuracy in acute pediatric asthma.",
+    "Confirmed mAPI criteria match standard Castro-Rodriguez / Guilbert definition (≥4 episodes/year, eosinophils ≥4%, food allergies, parental asthma).",
+    "Confirmed oxygen saturation cutoffs: AAP recommends O2 when SpO2 <90%, while IAP/NICE recommend maintaining SpO2 ≥92%.",
+    "Confirmed Palivizumab dosage is 15 mg/kg IM monthly during peak season, strictly for prophylaxis in high-risk infants and not for active infection.",
+    "Verified all character count limits and formatting standards."
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "notebook",
+  "ist_date": "2026-12-16"
+}
