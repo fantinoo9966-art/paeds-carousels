@@ -1,0 +1,143 @@
+{
+  "topic": "Croup vs epiglottitis",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "Croup vs Epiglottitis: High-Yield",
+      "subtitle": "Master stridor, X-ray signs & emergency drugs for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "compare",
+      "emoji": "🦠",
+      "title": "Etiology, Age & Anatomy",
+      "subtitle": "Croup || Epiglottitis",
+      "points": [
+        "**Parainfluenza type 1** (MCC) || **H. influenzae type b** (classic); S. aureus",
+        "Age: **6 months – 3 years** || Age: **2 – 7 years** (classic PYQ)",
+        "Site: **Subglottic** larynx || Site: **Supraglottis** (epiglottis)",
+        "Gradual onset + **prodrome** || Abrupt, **fulminant** onset"
+      ],
+      "highlight": "Exam pearl: Post-Hib vaccine, S. pyogenes & S. aureus are rising causes."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🩺",
+      "title": "Clinical Features & Posture",
+      "subtitle": "Croup || Epiglottitis",
+      "points": [
+        "Nontoxic, low-grade fever || **Toxic look**, high-grade fever",
+        "**Barking** (seal-like) cough || Cough usually **absent**",
+        "Hoarse voice + **stridor** || Muffled **'hot potato'** voice",
+        "No drooling; lies flat || **4 Ds**: Dysphagia, Drooling, Dysphonia, Distress",
+        "Worse at night / agitation || **Tripod position** (leaning forward)"
+      ],
+      "highlight": "Red flag: Drooling + tripod posture + toxic child = Epiglottitis until ruled out."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🩻",
+      "title": "Airway Exam & Imaging",
+      "subtitle": "Croup || Epiglottitis",
+      "points": [
+        "Clinical diagnosis || **Do NOT agitate** or examine throat!",
+        "AP neck X-ray: **Steeple sign** || Lateral neck X-ray: **Thumbprint sign**",
+        "Subglottic narrowing seen || Swollen, thickened epiglottis",
+        "Mild hypoxia / normal labs || **Leukocytosis** + positive blood culture"
+      ],
+      "highlight": "Red flag: Never use a tongue depressor in epiglottitis — risks acute airway obstruction!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Croup: Management Protocol",
+      "subtitle": "Keep child calm; grade with Westley score",
+      "points": [
+        "**Dexamethasone** 0.6 mg/kg single dose PO/IM/IV (max 10–16 mg) for all severities.",
+        "Nebulised **L-epinephrine** 0.5 mL/kg (1:1000, max 5 mL) q20–60min PRN if stridor at rest.",
+        "Or **racemic epi** 0.05 mL/kg (2.25%, max 0.5 mL) in 3 mL NS neb q1–2h PRN.",
+        "Observe for **3–4 hours** post-epinephrine to watch for rebound stridor.",
+        "**Westley score** grades severity: stridor, retractions, air entry, cyanosis, CNS."
+      ],
+      "highlight": "Exam pearl: Oral dexamethasone works as fast and effectively as IM in croup."
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Epiglottitis: Emergency Steps",
+      "subtitle": "Airway control always precedes imaging",
+      "points": [
+        "**Secure airway first**: elective intubation in OR/PICU with ENT standby.",
+        "Keep child in **mother's lap** and give blow-by O2 without causing distress.",
+        "IV **Ceftriaxone** 50–100 mg/kg/day q12–24h + **Vancomycin** 40–60 mg/kg/day IV q6h.",
+        "Hib prophylaxis: **Rifampin** 20 mg/kg/day PO OD x 4 days (max 600 mg/dose).",
+        "**Steroids & epinephrine** have NO proven role in acute epiglottitis."
+      ],
+      "highlight": "Red flag: Never send a dyspnoeic epiglottitis child to X-ray without airway team!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Takeaways",
+      "subtitle": "Quick last-minute revision",
+      "points": [
+        "**Barking cough** + Steeple sign = Croup (Parainfluenza 1).",
+        "**4 Ds** + Tripod + Thumbprint sign = Epiglottitis (Hib / Strep / Staph).",
+        "**Dexamethasone** treats croup; **airway + IV antibiotics** treat epiglottitis.",
+        "Rule out **bacterial tracheitis** (high fever, purulent secretions, epi failure)."
+      ],
+      "highlight": "Exam pearl: Subglottis (cricoid) is narrowest in infants — makes croup severe!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MBBS / PG study group",
+        "Comment the next paeds topic you want!",
+        "Check caption for a 30-sec exam recap"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Stridor in a child is a classic NEET-PG & INI-CET favourite — and confusing Croup with Epiglottitis can cost both marks and lives.\n\nHere is everything you need in 7 crisp slides:\n• Exact age, organism & anatomical site differences\n• Barking cough + Steeple sign vs 4 Ds + Tripod + Thumbprint sign\n• Why you must NEVER put a tongue depressor in a drooling, toxic child\n• Exact textbook drug doses for Dexamethasone, L-epinephrine, Ceftriaxone, Vancomycin & Rifampin\n\nQuick MCQ check in the comments: Which condition mimics severe croup with high fever, purulent tracheal secretions, and poor response to nebulised epinephrine?\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#mbbs",
+    "#neetpgpreparation",
+    "#inicetpreparation",
+    "#croup",
+    "#epiglottitis",
+    "#pediatricemergency",
+    "#stridor",
+    "#medicalnotes",
+    "#medstudentindia",
+    "#pedsresident",
+    "#highyieldnotes",
+    "#nextpg",
+    "#pediatricsmadesimple"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st/22nd Edition (Acute Inflammatory Upper Airway Obstruction)",
+    "IAP Standard Treatment Guidelines / IAP Textbook of Pediatrics",
+    "Red Book: Report of the Committee on Infectious Diseases, AAP (Hib prophylaxis)"
+  ],
+  "doctor_check": [
+    "Verified Dexamethasone dose (0.6 mg/kg PO/IM/IV single dose, max 10-16 mg) against Nelson & IAP guidelines.",
+    "Verified L-epinephrine 1:1000 (0.5 mL/kg, max 5 mL) and Racemic epinephrine (0.05 mL/kg 2.25%, max 0.5 mL) doses.",
+    "Verified Ceftriaxone, Vancomycin and Rifampin prophylaxis (20 mg/kg/day x 4 days, max 600 mg) dosing.",
+    "Added bold key terms (**...**) across points slides to align with formatting rules.",
+    "No factual errors found; all facts match standard pediatric textbooks and PYQ trends."
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "sunset",
+  "ist_date": "2026-12-16"
+}
