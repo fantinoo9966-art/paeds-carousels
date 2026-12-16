@@ -1,0 +1,145 @@
+{
+  "topic": "Cyanotic vs acyanotic heart disease",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫀",
+      "title": "Blue Baby vs Pink Baby: CHD Red Flags",
+      "subtitle": "Cyanotic vs Acyanotic CHD: Must-not-miss signs for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Cyanotic vs Acyanotic CHD",
+      "subtitle": "Acyanotic (L→R Shunt) || Cyanotic (R→L / Mixing)",
+      "points": [
+        "Pink at rest; **CCF** common || **Central cyanosis**; Tet spells",
+        "Pulmonary blood flow **increased** || PBF **decreased** (TOF) or **increased** (TGA)",
+        "Examples: **VSD, ASD, PDA** || Examples: **TOF, TGA, TAPVC**",
+        "Presents at **2–6 weeks** (PVR drops) || Presents **Day 1** or **few months**"
+      ],
+      "highlight": "Red flag: Absent femoral pulses + shock = Coarctation / HLHS"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "5 Ts",
+      "subtitle": "Classic Cyanotic CHDs to remember",
+      "points": [
+        "T - **Truncus arteriosus** (single arterial trunk)",
+        "T - **Transposition** of great arteries (MC in newborn)",
+        "T - **Tricuspid atresia** (left axis deviation on ECG)",
+        "T - **Tetralogy of Fallot** (MC cyanotic CHD overall)",
+        "T - **TAPVC** (Snowman sign in supracardiac type)"
+      ],
+      "highlight": "Exam pearl: TGA is MC cyanotic CHD in newborn; TOF in children"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Critical CHD Red Flags",
+      "subtitle": "Must-not-miss signs in neonates",
+      "points": [
+        "**Central cyanosis** (tongue/lips) unresponsive to **100% O2**",
+        "**Differential cyanosis**: pink upper, blue lower (**PDA + PPHN/CoA**)",
+        "**Weak/absent femoral pulses**; UL–LL BP diff **>20 mmHg**",
+        "**Tachypnea without distress** ('happy tachypnea') in cyanotic CHD",
+        "**Sudden shock** on Day 3–7 when **ductus arteriosus** closes"
+      ],
+      "highlight": "Red flag: SpO2 <90% = Fail; 90–94% or >3% diff = Rescreen (AAP)"
+    },
+    {
+      "kind": "points",
+      "emoji": "🫁",
+      "title": "Hyperoxia Test (100% O2)",
+      "subtitle": "Cardiac vs Pulmonary cyanosis",
+      "points": [
+        "Give **100% FiO2** via hood or ventilator for **10 minutes**",
+        "Check **right radial ABG** (pre-ductal) before and after O2",
+        "PaO2 **>150 mmHg**: likely **pulmonary** or parenchymal cause",
+        "PaO2 **<100 mmHg** (or rise <30): **cyanotic CHD** (R→L shunt)"
+      ],
+      "highlight": "Exam pearl: SpO2 plateaus near 100% at PaO2 >80; always use ABG PaO2"
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Emergency Drugs & Tet Spells",
+      "subtitle": "High-yield acute management",
+      "points": [
+        "**Hypercyanotic spell**: **knee-chest** position + **100% O2**",
+        "**Morphine 0.1–0.2 mg/kg** SC/IM stat + **NS 10–20 mL/kg** IV",
+        "Refractory: **Propranolol 0.05–0.1 mg/kg** slow IV",
+        "Vasopressor: **Phenylephrine 5–20 mcg/kg** IV bolus",
+        "Duct-dependent: **PGE1 0.05–0.1 mcg/kg/min** continuous IV"
+      ],
+      "highlight": "Red flag: PGE1 main side effects = Apnea, fever, hypotension"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Classic Exam Clues",
+      "subtitle": "Instant MCQ spotters",
+      "points": [
+        "**Boot-shaped heart** (Coeur en sabot) = **TOF**",
+        "**Egg-on-a-string** = **d-TGA**; **Snowman** = **Supracardiac TAPVC**",
+        "**Left axis deviation** in a cyanotic baby = **Tricuspid atresia**",
+        "**VSD** is the **MC CHD overall** (excluding bicuspid aortic valve)"
+      ],
+      "highlight": "Exam pearl: Reverse differential cyanosis (blue upper) = TGA + CoA"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share this with your NEET-PG batchmates",
+        "Comment the next paediatrics topic you want!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Pink baby vs Blue baby—can you spot a critical CHD before the duct closes? 🫀🚨\n\nCongenital heart disease is one of the highest-yield topics in Pediatrics for NEET-PG & INI-CET.\nHere is a crisp, exam-ready breakdown of cyanotic vs acyanotic CHD, neonatal red flags, and the hyperoxia test.\nPlus, emergency drug doses for hypercyanotic (Tet) spells and duct-dependent lesions!\n\nQuick PYQ check: Which cyanotic CHD shows left axis deviation on ECG? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#medstudent",
+    "#medicalnotes",
+    "#congenitalheartdisease",
+    "#cyanoticchd",
+    "#tetralogyoffallot",
+    "#pediatriccardiology",
+    "#neonatology",
+    "#redflags",
+    "#meded",
+    "#neetpgpreparation",
+    "#fmge",
+    "#usmlestep2",
+    "#doctorsofinstagram",
+    "#clinicalpearls",
+    "#medicalrevision"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Section on The Cardiovascular System)",
+    "Park's Pediatric Cardiology for Practitioners, 7th Edition",
+    "AAP Policy Statement: Endorsement of Health and Human Services Recommendation for Pulse Oximetry Screening for Critical Congenital Heart Disease",
+    "IAP Standard Treatment Guidelines: Congenital Heart Disease"
+  ],
+  "doctor_check": [
+    "Slide 3: Clarified TGA as most common cyanotic CHD 'in newborn' (rather than 'at birth') and specified Snowman sign applies to 'supracardiac type' TAPVC.",
+    "Slide 4: Clarified UL–LL BP difference >20 mmHg and updated the highlight to reflect the exact AAP CCHD screening cut-offs (SpO2 <90% = immediate fail; 90–94% or >3% diff = rescreen).",
+    "Slide 5: Replaced 'Pulse ox is unreliable above 85%' with the physiologically accurate statement that SpO2 plateaus near 100% at PaO2 >80 mmHg.",
+    "Slide 6: Changed Morphine route from IV/SC to textbook-standard SC/IM (0.1–0.2 mg/kg), refined Propranolol to 0.05–0.1 mg/kg slow IV, and added explicit dose/route for Phenylephrine (5–20 mcg/kg IV bolus).",
+    "References: Simplified IAP reference title to 'IAP Standard Treatment Guidelines: Congenital Heart Disease'."
+  ],
+  "slot": "morning",
+  "format": "Red flags and must-not-miss signs",
+  "theme": "notebook",
+  "ist_date": "2026-12-16"
+}
