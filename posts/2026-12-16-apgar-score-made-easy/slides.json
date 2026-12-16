@@ -1,0 +1,159 @@
+{
+  "topic": "APGAR score made easy",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "👶",
+      "title": "APGAR Score: High-Yield PYQ Rapid Fire",
+      "subtitle": "Master newborn scoring & exam traps for NEET-PG and INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "APGAR",
+      "subtitle": "Coined by Dr Virginia Apgar (1953) — 5 objective signs",
+      "points": [
+        "A - Appearance (skin colour)",
+        "P - Pulse (heart rate)",
+        "G - Grimace (reflex irritability)",
+        "A - Activity (muscle tone)",
+        "R - Respiration (breathing effort)"
+      ],
+      "highlight": "Each sign is scored 0, 1, or 2; total score ranges from 0 to 10"
+    },
+    {
+      "kind": "points",
+      "emoji": "📋",
+      "title": "Scoring Criteria (0 vs 1 vs 2)",
+      "subtitle": "Exact cut-offs tested in MCQs",
+      "points": [
+        "**Pulse**: 0 = absent | 1 = <100 bpm | 2 = ≥100 bpm",
+        "**Respiration**: 0 = absent | 1 = slow, irregular | 2 = strong cry",
+        "**Activity**: 0 = limp | 1 = some flexion | 2 = active motion",
+        "**Grimace**: 0 = none | 1 = grimace | 2 = cough, sneeze, or cry",
+        "**Appearance**: 0 = blue/pale | 1 = acrocyanosis | 2 = all pink"
+      ],
+      "highlight": "Acrocyanosis (Score 1) is normal at 1 min; 10/10 at 1 min is uncommon!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⏱️",
+      "title": "Timing & Score Cut-Offs",
+      "subtitle": "Standard AAP / NRP / IAP numbers",
+      "points": [
+        "Assessed routinely at **1 minute** and **5 minutes** after birth",
+        "If 5-min score is **<7**, repeat every **5 min** up to **20 min**",
+        "**7–10**: Reassuring / normal newborn transition (routine care)",
+        "**4–6**: Moderately abnormal (may need stimulation or O2)",
+        "**0–3**: Severely depressed (requires immediate resuscitation)"
+      ],
+      "highlight": "Record exact time & interventions alongside the score (Expanded APGAR)"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "Exam Traps: What APGAR Can't Do",
+      "subtitle": "Classic NEET-PG & INI-CET distractors",
+      "points": [
+        "Does **NOT** guide start of resuscitation (begin NRP before 1 min)",
+        "Does **NOT** alone diagnose perinatal asphyxia or HIE",
+        "Single **1-min** score poorly predicts long-term neuro-outcome",
+        "**7–10** does not rule out all neonatal pathology or anomalies"
+      ],
+      "highlight": "Red flag: Never delay resuscitation waiting for the 1-minute APGAR score!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "1-Minute vs 5-Minute APGAR",
+      "subtitle": "1-Minute APGAR || 5-Minute APGAR",
+      "points": [
+        "Assesses initial transition || Assesses response to resuscitation",
+        "Identifies need for attention || Better predictor of neonatal survival",
+        "Often 7–9 (acrocyanosis) || Target ≥7; repeat q5min if <7",
+        "Poor predictor of CP alone || Persistent 0–3 at 5–20m ↑ CP risk"
+      ],
+      "highlight": "5-minute (and 10-minute) scores carry much stronger prognostic value"
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "False Low APGAR (No Asphyxia)",
+      "subtitle": "Key confounding factors in newborns",
+      "points": [
+        "**Prematurity**: physiologically low tone, weak cry, immature reflex",
+        "**Maternal drugs**: opioids, MgSO4, or general anaesthesia",
+        "**Neuromuscular disease**: congenital myopathies or cord injury",
+        "**Airway / Sepsis**: choanal atresia, diaphragmatic hernia, shock"
+      ],
+      "highlight": "Preterm babies can have low tone & reflex scores despite normal pH!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Final Rapid-Fire Takeaways",
+      "subtitle": "Lock these in before exam day",
+      "points": [
+        "**<100 bpm** vs **≥100 bpm** is the key HR cut-off in APGAR & NRP",
+        "**Acrocyanosis** scores 1; **completely pink** scores 2",
+        "**Expanded APGAR** documents both score and resuscitation steps"
+      ],
+      "highlight": "Exam pearl: Start NRP immediately if apnoeic/limp—never wait for 1-min APGAR!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MBBS / PG study group",
+        "Comment the next neonatal topic you want revised!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Still mixing up the 1 vs 2 cut-offs in APGAR during viva or MCQs? 👶\n\nHere is a rapid-fire, PYQ-focused breakdown of the APGAR score:\n• Exact 0 / 1 / 2 criteria for all 5 parameters\n• 1-min vs 5-min timing & repeat rules up to 20 min\n• Classic NEET-PG traps (what APGAR does NOT do)\n• Causes of a falsely low score without birth asphyxia\n\nQuick MCQ check in the comments: A newborn at 1 min has HR 110/min, strong cry, active flexion, coughs on suction, and blue hands/feet with a pink trunk. What is the APGAR score? 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#mbbsstudent",
+    "#medstudent",
+    "#neonatology",
+    "#apgar",
+    "#apgarscore",
+    "#newborncare",
+    "#pediatricsmadesimple",
+    "#neetpgpreparation",
+    "#inicetpreparation",
+    "#fmge",
+    "#nextexam",
+    "#medicalnotes",
+    "#meded",
+    "#paediatricspg",
+    "#nrp",
+    "#newbornassessment"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Kliegman et al.) — Delivery Room Care and Assessment of the Newborn",
+    "AAP & ACOG Committee Opinion No. 644: The Apgar Score (2015, Reaffirmed 2021)",
+    "Textbook of Neonatal Resuscitation (NRP), 8th Edition (AAP / AHA)",
+    "IAP / NNF Neonatal Resuscitation Guidelines (India)",
+    "Apgar V. A proposal for a new method of evaluation of the newborn infant. Curr Res Anesth Analg. 1953."
+  ],
+  "doctor_check": [
+    "Verified scoring criteria & cut-offs against Nelson 21st ed & AAP/ACOG Committee Opinion No. 644",
+    "Confirmed heart rate cut-off (<100 vs ≥100 bpm) across APGAR and NRP guidelines",
+    "Confirmed AAP/ACOG rule: repeat score q5min up to 20 min if 5-minute score is <7",
+    "Verified all character limits, bolding format, and JSON schema requirements",
+    "No factual changes needed; content is completely accurate for NEET-PG/INI-CET revision"
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "pastel",
+  "ist_date": "2026-12-16"
+}
