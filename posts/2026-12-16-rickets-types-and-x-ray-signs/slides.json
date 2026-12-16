@@ -1,0 +1,143 @@
+{
+  "topic": "Rickets: types and X-ray signs",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🦴",
+      "title": "Rickets: Types & High-Yield X-Rays",
+      "subtitle": "Rapid NEET-PG & INI-CET revision guide",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🩻",
+      "title": "Classic Radiological Signs",
+      "subtitle": "Key findings on wrist AP view",
+      "points": [
+        "**Wrist AP view** is the best and earliest site to detect changes.",
+        "Earliest sign: **loss of provisional zone of calcification**.",
+        "Classic triad: **cupping**, **flaring**, and **fraying** of metaphyses.",
+        "Widened **growth plate** (>3 mm) with increased physeal distance.",
+        "Generalized **osteopenia** with cortical thinning (pencil-thin cortex)."
+      ],
+      "highlight": "Distal ulna is affected earliest due to rapid bone turnover and growth."
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Key Clinical & Skeletal Signs",
+      "subtitle": "High-yield PYQ associations",
+      "points": [
+        "**Craniotabes**: earliest clinical sign (usually detected in early infancy).",
+        "**Rachitic rosary**: smooth, rounded swelling at costochondral junctions.",
+        "**Harrison sulcus**: groove along lower ribs from diaphragmatic pull.",
+        "**Genu varum** seen in walking toddlers; valgum seen in older children.",
+        "**Delayed dentition** and late anterior fontanelle closure (>18 months)."
+      ],
+      "highlight": "Rachitic rosary is blunt & painless; scorbutic rosary is angular & tender."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Calcipenic vs Phosphopenic",
+      "subtitle": "Calcipenic || Phosphopenic",
+      "points": [
+        "Serum Calcium: **Low to normal** || **Normal**",
+        "Serum Phosphate: **Low to normal** || **Markedly low**",
+        "Serum PTH: **Markedly high** || **Normal or mildly high**",
+        "Serum Alkaline Phosphatase: **Very high** || **Elevated**",
+        "Typical etiology: **Nutritional / VDDR** || **XLHR / Fanconi**"
+      ],
+      "highlight": "PTH is markedly elevated in calcipenic rickets, but normal or near-normal in XLHR."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🧬",
+      "title": "VDDR Type 1 vs Type 2",
+      "subtitle": "VDDR Type 1 || VDDR Type 2",
+      "points": [
+        "Enzyme/Defect: **CYP27B1 (1α-hydroxylase)** || **VDR end-organ defect**",
+        "Serum 25(OH)D: **Normal** || **Normal**",
+        "Serum 1,25(OH)2D: **Low or undetectable** || **Markedly elevated**",
+        "Alopecia: **Absent** || **Present in ~50-70%**",
+        "Treatment: **Oral Calcitriol** || **High-dose Calcitriol + IV Ca**"
+      ],
+      "highlight": "Alopecia totalis + very high 1,25(OH)2D = pathognomonic for VDDR Type 2."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Therapy & Healing Milestones",
+      "subtitle": "Management & monitoring parameters",
+      "points": [
+        "Daily therapy: **2,000-6,000 IU/day** Vitamin D3 for 12 weeks.",
+        "Stoss therapy: **300,000-600,000 IU** oral or IM single/split dose.",
+        "Give **elemental Calcium (30-50 mg/kg/day)** to prevent hungry bone tetany.",
+        "Earliest lab healing: **serum phosphate rises** within 72-96 hours.",
+        "Earliest X-ray healing: **line of provisional calcification** in 2-3 wk."
+      ],
+      "highlight": "Serum ALP is the last biochemical marker to normalize during healing (months)."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Must-Know Exam One-Liners",
+      "subtitle": "High-yield rapid recall",
+      "points": [
+        "**XLHR**: X-linked dominant, PHEX mutation, increased FGF-23, low renal TmP/GFR.",
+        "**Looser zones (pseudofractures)**: radiolucent bands on the compression cortex.",
+        "**Metaphyseal chondrodysplasia**: X-ray mimics rickets, but biochem is normal."
+      ],
+      "highlight": "Earliest biochemical change: hypocalcemia; earliest lab healing: rising PO4."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Save this post for rapid revision before exams",
+        "Share with your NEET-PG / INI-CET study group",
+        "Drop your doubts or next topic requests below!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Rickets is an absolute examiner favourite in paediatric vivas, NEET-PG, and INI-CET.\n\nFrom spotting cupping and fraying on a wrist radiograph to distinguishing VDDR Type 1 from Type 2, questions test both conceptual biochemical cascades and exact monitoring timelines.\n\nHere is your high-yield cheat sheet covering:\n- Earliest clinical vs radiological signs\n- Calcipenic vs Phosphopenic rickets\n- VDDR-1 vs VDDR-2 key differentiators\n- Treatment regimes & healing milestones\n\nWhich sign appears first on a wrist radiograph during healing?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#rickets",
+    "#pediatricradiology",
+    "#pediatricendocrinology",
+    "#mbbs",
+    "#nextpg",
+    "#medicos",
+    "#pediatricsresident",
+    "#highyield",
+    "#orthopedics",
+    "#vitaminddeficiency",
+    "#fmge",
+    "#mbbsnotes",
+    "#usmleprep"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter 52: Vitamin D Deficiency Rickets)",
+    "IAP Guidebook on Growth & Development and Pediatric Endocrinology Guidelines on Vitamin D",
+    "Global Consensus Recommendations on Prevention and Management of Nutritional Rickets (Munns et al., JCEM 2016)"
+  ],
+  "doctor_check": [
+    "Replaced generic highlight on Slide 2 with explanation of distal ulna being affected earliest due to faster growth rate",
+    "Verified Vitamin D3 daily dosing (2,000-6,000 IU/day for 12 weeks) and stoss dose (300,000-600,000 IU)",
+    "Confirmed elemental calcium co-prescription (30-50 mg/kg/day) to prevent hungry bone hypocalcemic tetany",
+    "Confirmed biochemical healing sequence: phosphate rises at 72-96 hours, calcium normalizes, ALP takes months",
+    "Verified radiological healing sequence: line of provisional calcification reappears at 2-3 weeks",
+    "Verified that Looser zones occur on the compression cortex (medial neck of femur, pubic rami)"
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "sunset",
+  "ist_date": "2026-12-16"
+}
