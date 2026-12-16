@@ -1,0 +1,145 @@
+{
+  "topic": "IAP immunization schedule at a glance",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "💉",
+      "title": "IAP Immunization Schedule at a Glance",
+      "subtitle": "High-yield NEET-PG & INI-CET revision + IAP vs NIS comparison",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "IAP vs NIS (Govt Schedule)",
+      "subtitle": "IAP (ACVIP) || NIS (UIP)",
+      "points": [
+        "**MMR** at 9m, 15m & 4-6 yrs || **MR** at 9-12m & 16-24m",
+        "**IPV** full IM (6, 10, 14w, 16-18m) || **fIPV** 0.1 mL ID (6, 14w, 9m)",
+        "Includes **Hep A, Varicella, TCV, HPV** || Not in routine **universal** NIS",
+        "**PCV** 3+1 (6, 10, 14w + 15m) || **PCV** 2+1 (6w, 14w + 9m)",
+        "**Tdap** at 10-12 yrs || **Td** at 10 & 16 yrs"
+      ],
+      "highlight": "Exam pearl: NIS uses fIPV (0.1 mL ID); IAP uses full-dose IPV (0.5 mL IM)."
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Birth to 14 Weeks: Primary",
+      "subtitle": "Standard IAP timing & routes",
+      "points": [
+        "**At Birth**: BCG (0.05 mL ID), OPV-0 (2 drops), Hep B-1 (0.5 mL IM <24h)",
+        "**6 Weeks**: DTwP/DTaP-1, IPV-1, Hib-1, Hep B-2, RV-1, PCV-1",
+        "**10 Weeks**: DTwP/DTaP-2, IPV-2, Hib-2, RV-2, PCV-2 (+Hep B if hexavalent)",
+        "**14 Weeks**: DTwP/DTaP-3, IPV-3, Hib-3, Hep B-3/4, RV-3 (if 3-dose), PCV-3"
+      ],
+      "highlight": "BCG dose in India: 0.05 mL ID (<1 month age), 0.1 mL ID (>1 month)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🍼",
+      "title": "6 to 18 Months: Infancy",
+      "subtitle": "Catch-up & first boosters",
+      "points": [
+        "**6 Months**: Influenza-1 (2 doses 4w apart first time); TCV at 6-9 months",
+        "**9 Months**: MMR-1 (0.5 mL SC); TCV (0.5 mL IM) if not given earlier",
+        "**12 Months**: Hep A-1 (1 dose if live; 2 doses at 12 & 18m if inactivated)",
+        "**15 Months**: MMR-2, Varicella-1, PCV booster",
+        "**16-18 Months**: DTwP/DTaP B1, IPV B1, Hib B1 (0.5 mL IM)"
+      ],
+      "highlight": "Typhoid Conjugate Vaccine (TCV): single 0.5 mL IM dose from 6 months."
+    },
+    {
+      "kind": "points",
+      "emoji": "🎒",
+      "title": "4 Years to Adolescence",
+      "subtitle": "Pre-school & adolescent boosters",
+      "points": [
+        "**4-6 Years**: DTwP/DTaP B2, IPV B2 (or OPV), MMR-3, Varicella-2",
+        "**Annual Flu**: Yearly influenza dose recommended up to 5 years",
+        "**9-14 Years**: HPV vaccine (2 doses 6 months apart; 0 & 6m)",
+        "**>=15 Years**: HPV needs 3 doses (0, 1-2, 6 months)",
+        "**10-12 Years**: Tdap single dose, then Td booster every 10 years"
+      ],
+      "highlight": "Exam pearl: HPV is 2 doses if started <15 yrs, 3 doses if >=15 yrs."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔬",
+      "title": "DTwP vs DTaP (High-Yield PYQ)",
+      "subtitle": "DTwP (Whole-cell) || DTaP (Acellular)",
+      "points": [
+        "**Higher** reactogenicity (fever/pain) || **Lower** local & systemic reactions",
+        "**Longer** immunity & better priming || **Waning** immunity faster after boosters",
+        "Preferred for **primary** series (IAP) || Used if **non-neuro** AEFI (e.g. HHE)",
+        "Used in **NIS** pentavalent || Available only in **private** sector"
+      ],
+      "highlight": "Encephalopathy (<7d) contraindicates BOTH DTwP & DTaP (give DT instead)."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Cut-Offs",
+      "subtitle": "Don't miss these numbers in MCQs",
+      "points": [
+        "**Rotavirus (IAP)**: Start <15w; finish by 32w/8m (NIS allows up to 1 yr)",
+        "**OPV-0**: Give within 15 days of birth; zero-dose not counted in 3-dose total",
+        "**MMR (IAP)**: Routine >=9m completed; 6-9m only in outbreaks (extra dose)",
+        "**Injectable live**: Give simultaneously or >=4w apart (e.g. BCG, MMR, Var)"
+      ],
+      "highlight": "Exam pearl (IAP): Max age for 1st Rotavirus is 14w 6d; last dose 32w (8m)."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MBBS / PG batchmates",
+        "Comment which vaccine schedule confuses you most",
+        "Save for quick last-minute NEET-PG revision"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Confused between IAP and NIS immunization schedules right before exams?\n\nHere is the complete IAP ACVIP schedule broken down age-wise along with the highest-yield PYQ comparisons:\n- IAP vs NIS (fIPV vs IPV, PCV 3+1 vs 2+1, MMR vs MR)\n- DTwP vs DTaP (which one to prefer and true contraindications)\n- Exact cut-offs for BCG, OPV-0, Rotavirus, and HPV dosing\n\nWhich vaccine age cut-off trips you up the most in MCQs? Drop it below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#mbbslife",
+    "#fmge",
+    "#nextpg",
+    "#medicalstudent",
+    "#medstudentindia",
+    "#immunization",
+    "#iapschedule",
+    "#vaccination",
+    "#pediatrician",
+    "#medicalnotes",
+    "#highyield",
+    "#neetpgpreparation",
+    "#paediatrickortreats",
+    "#pediatricsmadesimple"
+  ],
+  "references": [
+    "IAP Advisory Committee on Vaccines and Immunization Practices (ACVIP) Recommended Immunization Schedule 2023-2024",
+    "National Immunization Schedule (NIS), Ministry of Health and Family Welfare, Government of India",
+    "Nelson Textbook of Pediatrics, 21st Edition",
+    "IAP Textbook of Pediatrics, 7th Edition"
+  ],
+  "doctor_check": [
+    "Slide 3: Added OPV-0 (2 drops) and Hep B-1 (0.5 mL IM) details at birth; added missing Hep B-3/4 at 14 weeks per IAP primary schedule.",
+    "Slide 4: Clarified TCV catch-up wording at 9 months ('if not given earlier').",
+    "Slide 5: Updated slide title to '4 Years to Adolescence' to accurately reflect inclusion of >=15 years HPV dosing.",
+    "Slide 6: Fixed critical error—encephalopathy within 7 days is a contraindication to BOTH DTwP and DTaP (give DT instead); clarified DTaP is used after non-neurologic AEFI/precautions such as HHE.",
+    "Slide 7: Qualified Rotavirus age limits as IAP (noting NIS allows up to 1 year); noted 6-9m outbreak MMR is an extra dose; specified >=4-week spacing applies to injectable live vaccines (not oral live vaccines)."
+  ],
+  "slot": "morning",
+  "format": "Compare & contrast (two or three look-alike conditions in tables)",
+  "theme": "sunset",
+  "ist_date": "2026-12-16"
+}
