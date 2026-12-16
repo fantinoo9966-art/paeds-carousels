@@ -1,0 +1,139 @@
+{
+  "topic": "Congenital hypothyroidism",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "👶",
+      "title": "Congenital Hypothyroidism",
+      "subtitle": "High-yield PYQ facts & cut-offs for NEET-PG / INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🔍",
+      "title": "Etiology & Presentation",
+      "subtitle": "Key clinical points tested in exams",
+      "points": [
+        "Most common cause (85%): **Thyroid dysgenesis** (ectopic gland is #1 overall).",
+        "Most common presentation at birth: **Asymptomatic** due to maternal T4 transfer.",
+        "Earliest clinical sign: **Prolonged jaundice** (unconjugated) beyond 14 days.",
+        "Earliest exam finding: **Large posterior fontanelle** (>0.5 cm in term neonates)."
+      ],
+      "highlight": "Exam Pearl: Ectopic thyroid is the most common dysgenesis, not total agenesis!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🩸",
+      "title": "Screening & Diagnosis",
+      "subtitle": "Timing and cut-off values to remember",
+      "points": [
+        "Optimal screening window: **48 to 72 hours** of life (after physiologic TSH surge).",
+        "Screening test: **Heel-prick dried blood spot** TSH (or primary T4 with reflex TSH).",
+        "Urgent recall cut-off: Blood spot TSH **> 20 mIU/L** warrants immediate venous test.",
+        "Diagnostic confirmation: Venous serum **low FT4 and elevated TSH** (>10 mIU/L)."
+      ],
+      "highlight": "Screen at 48-72h: physiologic TSH surge peaks at 30 min and causes false positives!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🦴",
+      "title": "Radiology & Imaging",
+      "subtitle": "High-yield imaging signs in CH",
+      "points": [
+        "X-ray feature: **Absent distal femoral epiphysis** at birth (normally appears by 36 wk).",
+        "Bone age hallmark: **Epiphyseal dysgenesis** (stippled, fragmented epiphysis).",
+        "Functional scan of choice: **Tc-99m pertechnetate** (or I-123) scintigraphy.",
+        "Spine X-ray: **Anterior beaking of L1-L2** vertebra (lumbar kyphosis/gibbus)."
+      ],
+      "highlight": "Tc-99m scintigraphy differentiates agenesis/ectopia from dyshormonogenesis!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Treatment Protocol",
+      "subtitle": "Dose, timing, and monitoring rules",
+      "points": [
+        "Drug of choice: **Oral Levothyroxine** (10-15 mcg/kg/day) given as a single dose.",
+        "Administration: Crush tablet in **water or breast milk**; never give with soy/iron.",
+        "Golden period: Start within **first 2 weeks of life** to preserve normal IQ.",
+        "Monitoring goal: Maintain serum **FT4 in upper half** of the age-normal range."
+      ],
+      "highlight": "Do not give L-T4 with soy, iron, or calcium; they bind T4 and impair absorption!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Permanent vs Transient CH",
+      "subtitle": "Permanent CH || Transient CH",
+      "points": [
+        "Dysgenesis / Dyshormonogenesis || Maternal antithyroid drugs / Excess iodine",
+        "Lifelong L-T4 replacement needed || Resolves spontaneously in weeks to months",
+        "Re-evaluation at 3 yrs not needed || Trial off L-T4 at 3 yrs of age to confirm",
+        "Tc-99m scan shows ectopia/agenesis || Normal gland or transient absent uptake"
+      ],
+      "highlight": "Pendred Syndrome = Sensorineural hearing loss + Dyshormonogenetic Goiter (SLC26A4)."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "💡",
+      "title": "High-Yield NEET-PG Pearls",
+      "subtitle": "High-yield one-liners for quick recall",
+      "points": [
+        "Most common dyshormonogenesis defect: **Thyroid peroxidase (TPO)** mutation.",
+        "Kocher-Debre-Semelaigne syndrome: **Muscle pseudohypertrophy** in hypothyroid child.",
+        "Hoffmann syndrome: **Hypothyroid myopathy** with pseudohypertrophy in adults.",
+        "Most specific physical sign at birth: **Posterior fontanelle > 0.5 cm**."
+      ],
+      "highlight": "KDS Syndrome = Congenital hypothyroidism + Muscular pseudohypertrophy (Hercules look)!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams! 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more high-yield pediatrics",
+      "points": [
+        "Share this post with your MBBS & PG batchmates",
+        "Save for rapid revision before NEET-PG / INI-CET",
+        "Drop a comment with the next topic you want covered!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Master Congenital Hypothyroidism in 2 minutes for NEET-PG & INI-CET! 👶🏻\n\nCongenital Hypothyroidism is a medical emergency of infancy because delayed treatment causes permanent neurodevelopmental impairment.\n\nHigh-yield revision points:\n• Most common cause: Thyroid Dysgenesis (Ectopic gland > Agenesis)\n• Screening window: 48 to 72 hours of life (TSH recall cutoff > 20 mIU/L)\n• Starting dose: Oral Levothyroxine 10-15 mcg/kg/day PO single daily dose\n• X-ray sign: Absent distal femoral epiphysis at birth (indicates severe prenatal CH)\n• Golden period: Treatment initiation within the first 2 weeks prevents IQ drop\n\nQuestion for you: What gene is mutated in Pendred syndrome, and which inner ear malformation is classically seen on CT/MRI?\n\nSave 🔖 & share with a batchmate!\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#pediatricendocrinology",
+    "#congenitalhypothyroidism",
+    "#medicalstudent",
+    "#mbbsrevision",
+    "#pgaspirants",
+    "#paediatrics",
+    "#usmlestep2ck",
+    "#pediatricresident",
+    "#neonatology",
+    "#mededindia",
+    "#highyieldpediatrics",
+    "#doctores",
+    "#neetpgprep"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition",
+    "IAP Guidelines on Pediatric Endocrinology & Newborn Screening",
+    "AAP Clinical Report: Update of Newborn Screening and Therapy for Congenital Hypothyroidism"
+  ],
+  "doctor_check": [
+    "Corrected administration advice: L-T4 must be crushed in water or breast milk, not generic milk or soy formula.",
+    "Verified physiological TSH surge timeline (surges at 30 min, settles after 48h) justifies 48-72h screening window.",
+    "Verified initial starting dose of Levothyroxine (10-15 mcg/kg/day PO daily).",
+    "Added large posterior fontanelle (>0.5 cm in term newborn) as an early physical sign frequently tested in PYQs.",
+    "Verified Kocher-Debre-Semelaigne (child) vs Hoffmann (adult) pseudohypertrophy distinction."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "notebook",
+  "ist_date": "2026-12-16"
+}
