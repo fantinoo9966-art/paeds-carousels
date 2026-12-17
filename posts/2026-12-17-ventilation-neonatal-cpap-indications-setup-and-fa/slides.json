@@ -1,0 +1,137 @@
+{
+  "topic": "Ventilation: Neonatal CPAP - indications, setup and failure criteria",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "Neonatal CPAP: Viva Masterclass",
+      "subtitle": "Indications, setup, monitoring & failure criteria for MD/DNB",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "Q1: Indications & Contraindications",
+      "subtitle": "Viva question: Whom to place on CPAP?",
+      "points": [
+        "**Indicated in:** RDS, TTNB, post-extubation collapse, and early meconium aspiration.",
+        "**Prerequisite:** Spontaneous regular breathing; CPAP is ineffective in apnea or arrest.",
+        "**Absolute contraindications:** CDH, tracheoesophageal fistula, untreated pneumothorax.",
+        "**Relative contraindications:** Severe cardiovascular collapse, severe neuromuscular weakness."
+      ],
+      "highlight": "Exam pearl: Never initiate CPAP in suspected CDH; it inflates intrathoracic bowel!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚙️",
+      "title": "Q2: Bubble CPAP Setup & Settings",
+      "subtitle": "Viva question: Walk me through the circuit",
+      "points": [
+        "**Initial PEEP:** Start at 5 to 6 cmH2O (titrate up to 7-8 cmH2O based on distress).",
+        "**Flow rate:** Set at 6-8 L/min; ensure continuous vigorous bubbling in water chamber.",
+        "**FiO2 titration:** Target preductal SpO2 90-94% for preterm (<37 wk) to avoid ROP/BPD.",
+        "**Interface:** Short binasal curved prongs; occlude 80-100% nares without septal pressure."
+      ],
+      "highlight": "Check bubbling continuously: loss of bubbles means circuit leak or inadequate flow!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Q3: Bubble vs Ventilator CPAP",
+      "subtitle": "Bubble CPAP (bCPAP) || Ventilator CPAP",
+      "points": [
+        "**Mechanism:** Stochastic flow vibrations || Static continuous distending pressure",
+        "**Gas exchange:** Enhanced CO2 clearance via oscillations || Pure spontaneous tidal exchange",
+        "**Work of breathing:** Lower imposed work of breathing || Higher imposed WOB via demand valves",
+        "**System cost:** Inexpensive, low maintenance || Costly, ties up a mechanical ventilator"
+      ],
+      "highlight": "bCPAP bubble oscillations produce mini-vibrations akin to low-amplitude HFOV."
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Q4: CPAP Failure: Viva Definitions",
+      "subtitle": "Viva question: When do you intubate?",
+      "points": [
+        "**FiO2 threshold:** FiO2 > 0.40 (or > 0.30 in <28 wk per European 2022) to keep target SpO2.",
+        "**Pressure threshold:** PEEP ≥ 8 cmH2O with persistent severe retractions or SAS ≥ 6.",
+        "**Blood gas failure:** Arterial pH < 7.20-7.25 or PaCO2 > 60 mmHg with respiratory acidosis.",
+        "**Apnea:** Recurrent severe apneas (> 2-3 episodes/hr) requiring bag-mask ventilation."
+      ],
+      "highlight": "Red flag: CPAP failure within 2-6 hrs of birth warrants urgent surfactant / intubation."
+    },
+    {
+      "kind": "points",
+      "emoji": "🛡️",
+      "title": "Q5: Prevention of Complications",
+      "subtitle": "Viva question: How to troubleshoot CPAP belly?",
+      "points": [
+        "**Nasal injury:** Leave 1-2 mm gap between prong base and columella; inspect skin q3-4h.",
+        "**CPAP belly:** Keep a wide-bore (8 Fr) **orogastric tube** open and aspirated to decompress.",
+        "**Pneumothorax:** Avoid excessive PEEP (> 8 cmH2O); suspect if acute unilateral collapse.",
+        "**Humidification:** Maintain chamber at 37°C with heated wire circuits to prevent crusting."
+      ],
+      "highlight": "An indwelling open OG tube prevents gastric distension from splinting the diaphragm."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "💎",
+      "title": "CPAP Exam High-Yield Summary",
+      "subtitle": "Key takeaways for table viva & rounds",
+      "points": [
+        "Early **prophylactic/early rescue CPAP** reduces mechanical ventilation and mortality in RDS.",
+        "Always use an **open OG tube**; swallowed air splints diaphragm and worsens CPAP failure.",
+        "Switch to **NIPPV or intubation** promptly if failure criteria are met to prevent arrest."
+      ],
+      "highlight": "CPAP manages atelectasis and work of breathing; it does not treat central apnea!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your NICU batchmates",
+        "Save for MD/DNB bedside practicals & viva",
+        "Comment below what protocol your NICU uses!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Examiners love asking neonatal CPAP in both theory papers and bedside vivas! 🫁\n\nFrom explaining stochastic resonance in Bubble CPAP to quoting exact failure cut-offs from the European Consensus Guidelines, having crisp numbers at your fingertips makes all the difference.\n\nQuick recap of high-yield viva points:\n- Initial PEEP: 5-6 cmH2O (max 8 cmH2O)\n- Target preductal SpO2: 90-94% in preterm neonates\n- CPAP failure: FiO2 > 0.40 (or > 0.30 in ELBW), PEEP ≥ 8 cmH2O with severe distress, pH < 7.20, PaCO2 > 60 mmHg, or frequent apneas.\n\nWhat starting PEEP and FiO2 protocol do you follow in your unit?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neonatology",
+    "#nicu",
+    "#cpap",
+    "#bubblecpap",
+    "#respiratorydistress",
+    "#hyalinemembranedisease",
+    "#dnbpediatrics",
+    "#mdpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#pediatricresidency",
+    "#pediatricviva",
+    "#neonatalventilation",
+    "#paediatrician"
+  ],
+  "references": [
+    "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update (Neonatology 2023)",
+    "Cloherty and Stark's Manual of Neonatal Care, 9th Edition",
+    "Goldsmith's Assisted Ventilation of the Neonate, 7th Edition",
+    "Avery's Diseases of the Newborn, 10th Edition",
+    "AIIMS Protocols in Neonatology, 2nd Edition"
+  ],
+  "doctor_check": [
+    "Shortened Slide 4 point 2 and Slide 5 point 1 to remain strictly under the 95-character limit.",
+    "Categorized untreated tension pneumothorax and TEF as absolute contraindications prior to drainage/surgical correction.",
+    "Verified FiO2 failure cutoffs (>0.30 in <28 weeks, >0.40 in >=28 weeks) against 2022 European Consensus Guidelines.",
+    "Verified PEEP range (5-6 starting, max 8 cmH2O) and SpO2 target (90-94%) across Cloherty and AIIMS protocols."
+  ],
+  "slot": "evening",
+  "format": "Viva questions with crisp model answers",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
