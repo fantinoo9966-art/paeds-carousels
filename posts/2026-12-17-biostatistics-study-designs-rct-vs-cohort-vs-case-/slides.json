@@ -1,0 +1,158 @@
+{
+  "topic": "Biostatistics: Study designs - RCT vs cohort vs case-control vs cross-sectional",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "📊",
+      "title": "Study Designs: Stop Losing Easy PG Marks",
+      "subtitle": "RCT vs Cohort vs Case-Control vs Cross-Sectional: Pearls & Pitfalls",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🧭",
+      "title": "Directionality & Evidence Hierarchy",
+      "subtitle": "Start here for every viva question",
+      "points": [
+        "**Cross-sectional** measures exposure & outcome **simultaneously** (snapshot).",
+        "**Case-control** goes **outcome → exposure** (retrospective; rare disease).",
+        "**Cohort** goes **exposure → outcome** (best for **rare exposures**).",
+        "**RCT** is **experimental**; randomization balances **baseline confounders**."
+      ],
+      "highlight": "Exam pearl: Ecological fallacy applies group-level data to individuals."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Cohort vs Case-Control",
+      "subtitle": "Cohort Study || Case-Control Study",
+      "points": [
+        "Starts with **exposed vs unexposed** || Starts with **cases vs controls**",
+        "Best for **rare exposures** || Best for **rare diseases** / long latency",
+        "Gives **incidence** & Relative Risk (RR) || Gives **Odds Ratio (OR)** only",
+        "Prone to **loss to follow-up** || Prone to **recall & Berkson's bias**",
+        "Establishes **temporality** well || **Cannot** prove temporality easily"
+      ],
+      "highlight": "Common mistake: Reporting Relative Risk from a case-control study!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧮",
+      "title": "RR & OR: Formulas + Worked Example",
+      "subtitle": "2x2 table: a=Exp+Dis+, b=Exp+Dis-, c=Exp-Dis+, d=Exp-Dis-",
+      "points": [
+        "Data: **a=20, b=80** (Exposed=100); **c=10, d=90** (Unexposed=100).",
+        "**RR** (Cohort) = [a/(a+b)] / [c/(c+d)] = (20/100)/(10/100) = **2.0**.",
+        "**OR** (Case-Control) = (a×d)/(b×c) = (20×90)/(80×10) = **2.25**.",
+        "**Rare disease assumption**: OR ≈ RR when disease prevalence is **<10%**.",
+        "**NNT** (RCT) = **1 / ARR**, where ARR = CER − EER (as decimal; round up)."
+      ],
+      "highlight": "Exam pearl: If 95% CI of RR or OR crosses 1.0, result is NOT significant."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔬",
+      "title": "Cross-Sectional vs RCT",
+      "subtitle": "Cross-Sectional || RCT",
+      "points": [
+        "**Observational** snapshot at one time || **Experimental** with intervention",
+        "Measures **prevalence** (P = I × D) || Measures **efficacy** (ideal setting)",
+        "Fast, cheap; **no temporality** || Gold standard for **causality**",
+        "Prone to **Neyman's bias** (survival) || Prone to **Hawthorne** bias"
+      ],
+      "highlight": "Common mistake: Confusing efficacy (RCT) with effectiveness (real world)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "RCT Pearls: Blinding & ITT Analysis",
+      "subtitle": "High-yield MD/DNB thesis & viva concepts",
+      "points": [
+        "**Randomization** balances known & **unknown confounders** at baseline.",
+        "**Allocation concealment** (SNOSE) prevents **selection bias** upfront.",
+        "**Blinding** prevents **performance** & **detection bias** post-allocation.",
+        "**Intention-to-Treat** analyzes as **randomized**, preserving balance.",
+        "**Per-protocol** analyzes **adherers only**, risking **attrition bias**."
+      ],
+      "highlight": "Common mistake: Confusing randomization with allocation concealment!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "5 Classic Traps & Biases to Avoid",
+      "subtitle": "Where PG residents lose easy marks",
+      "points": [
+        "**Matching** controls confounding, NOT selection bias (risks overmatching).",
+        "**Berkson's bias**: hospital controls differ from general population.",
+        "**Lead-time bias**: early screening falsely **prolongs survival** time.",
+        "**Length-time bias**: screening detects **slow-growing** milder cases.",
+        "**Confounder** links exposure & outcome, **not** on the causal pathway."
+      ],
+      "highlight": "Red flag: Never say Case-Control gives Incidence or Prevalence!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🏆",
+      "title": "Quick Study Design Cheat Sheet",
+      "subtitle": "Match the clinical question to the design",
+      "points": [
+        "**Prevalence / burden** in community → **Cross-sectional** (or KAP survey).",
+        "**Rare disease / outbreak** → **Case-control** (fast, cheap, gives OR).",
+        "**Rare exposure / prognosis** → **Cohort** (tracks over time; gives **RR**).",
+        "**Drug / vaccine efficacy** → **RCT** (double-blind, ITT analysis)."
+      ],
+      "highlight": "Exam pearl: Nested case-control sits inside a cohort—cuts recall bias!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch before thesis protocol submission!",
+        "Comment which biostatistics topic you want next"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Biostatistics is the easiest place to score—or lose—marks in MD/DNB theory, thesis defence, and practical vivas.\n\nHere is a crisp breakdown of the 4 core study designs so you never mix them up again:\n→ Directionality & evidence hierarchy\n→ Cohort vs Case-Control vs Cross-Sectional vs RCT\n→ Exact RR, OR, and NNT formulas with a worked 2×2 example\n→ High-yield viva traps (allocation concealment vs randomization, ITT, lead-time vs length-time bias)\n\nWhich biostatistics question always trips you up in viva—p-value, statistical tests, or ROC curves?\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#biostatistics",
+    "#studydesigns",
+    "#epidemiology",
+    "#cohortstudy",
+    "#casecontrol",
+    "#randomizedcontrolledtrial",
+    "#crosssectionalstudy",
+    "#oddsratio",
+    "#relativerisk",
+    "#intentiontotreat",
+    "#pgthesis",
+    "#medicalresearch",
+    "#vivaquestions",
+    "#pediatricresident",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Park's Textbook of Preventive and Social Medicine (K. Park, 27th edition) - Principles of Epidemiology and Epidemiologic Methods",
+    "Gordis Epidemiology (Celentano DD, Szklo M) - Cohort, Case-Control, and Randomized Trials",
+    "CONSORT 2010 Statement - Randomization, Allocation Concealment, Blinding, and Intention-to-Treat Analysis",
+    "Grimes DA, Schulz KF. The Lancet Epidemiology Series (Cohort, Case-Control, Bias & Confounding)"
+  ],
+  "doctor_check": [
+    "Slide 2 & Slide 8: Qualified cohort wording so it does not imply cohorts are strictly prospective (retrospective cohorts also move from exposure to outcome), and changed 'eliminate confounding' to 'balances baseline confounders' for accuracy.",
+    "Slide 4: Clarified that ARR in NNT = 1 / ARR must be entered as a decimal proportion before rounding up.",
+    "Slide 6: Updated per-protocol analysis description from 'completers only' to 'adherers only' to accurately reflect protocol compliance.",
+    "References: Removed unverified combined ICMR/IAP guideline title and ambiguous Gordis edition numbering."
+  ],
+  "slot": "evening",
+  "format": "Exam pearls and common mistakes",
+  "theme": "fresh",
+  "ist_date": "2026-12-17"
+}
