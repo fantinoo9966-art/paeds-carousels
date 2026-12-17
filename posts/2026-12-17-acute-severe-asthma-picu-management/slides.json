@@ -1,0 +1,154 @@
+{
+  "topic": "Acute severe asthma: PICU management",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "PICU Quiz: Crack This Wheezer!",
+      "subtitle": "Spot the red flag & master acute severe asthma in PICU",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🔍",
+      "title": "Case Clues: Guess the Diagnosis",
+      "subtitle": "6-year-old boy shifted to PICU",
+      "points": [
+        "Known asthmatic with **3-day cough**, worsening breathlessness despite 3 salbutamol nebs.",
+        "Exam: **Silent chest**, poor air entry, **SpO2 87%** on 10L NRBM, drowsy & exhausted.",
+        "Vitals: HR 158/min, RR 42/min, **pulsus paradoxus** 22 mmHg, BP 92/60 mmHg.",
+        "ABG on O2: **pH 7.26**, **PaCO2 52 mmHg**, PaO2 64 mmHg, HCO3 22 mEq/L.",
+        "What is the **exact severity grade** & why is PaCO2 52 critical?"
+      ],
+      "highlight": "Red flag: Look closely at that ABG before you scroll!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💡",
+      "title": "Answer: Near-Fatal Asthma",
+      "subtitle": "Life-threatening status asthmaticus",
+      "points": [
+        "**Silent chest** + **altered sensorium** + **SpO2 <92%** = life-threatening (IAP/BTS).",
+        "High **PaCO2 >45 mmHg** defines **near-fatal asthma** & impending respiratory arrest.",
+        "Early asthma causes **low PaCO2**; normalising or rising PaCO2 = **muscle fatigue**.",
+        "**Pulsus paradoxus >15-20 mmHg** signals severe obstruction & high intrathoracic swing."
+      ],
+      "highlight": "Exam pearl: Normal PaCO2 in a tiring asthmatic is a pre-arrest sign!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💨",
+      "title": "First-Line PICU Escalation",
+      "subtitle": "Immediate resuscitation & bronchodilation",
+      "points": [
+        "**Oxygen**: High-flow O2 to target **SpO2 94-98%**; keep NPO & give maintenance IV fluids.",
+        "**Continuous Salbutamol**: **0.5 mg/kg/hr** neb (max 15 mg/hr) via O2-driven nebuliser.",
+        "**Ipratropium**: **250 mcg** (<20 kg) or **500 mcg** (>=20 kg) neb q20min x 3, then q4-6h.",
+        "**IV Steroids**: **Methylprednisolone** 1-2 mg/kg stat then 0.5-1 mg/kg q6h (or Hydrocortisone)."
+      ],
+      "highlight": "Hydrocortisone alt: 4-5 mg/kg IV q6h (max 100 mg/dose) per IAP."
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Second-Line IV Rescue Drugs",
+      "subtitle": "When continuous nebulisation fails",
+      "points": [
+        "**IV MgSO4**: **25-50 mg/kg** (max 2 g) over 20-30 min; relaxes bronchial smooth muscle.",
+        "**IV Terbutaline**: **10 mcg/kg** load over 10 min, then **0.1-10 mcg/kg/min** infusion.",
+        "**IV Aminophylline**: **5-6 mg/kg** load over 30 min, then **0.5-1 mg/kg/hr** (narrow window).",
+        "Monitor **serum K+**, **lactate**, **ECG** & BP closely on IV beta-agonists."
+      ],
+      "highlight": "Omit aminophylline loading if child received oral theophylline in 24h."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "NIV vs Invasive Ventilation",
+      "subtitle": "BiPAP / HFNC || Endotracheal Intubation",
+      "points": [
+        "Trial in **exhausted, conscious** child || Mandatory in **coma, apnoea, arrest**",
+        "Reduces **work of breathing** & auto-PEEP || **Failing NIV**, **exhaustion**, **pH <7.20**",
+        "Use **IPAP 8-12**, **EPAP 4-6** cmH2O || Induce with **Ketamine** 1-2 mg/kg IV",
+        "Needs **intact airway reflexes** || Avoid **Morphine / Atracurium** (histamine)"
+      ],
+      "highlight": "Never delay intubation in severe hypoxia, bradypnoea, or obtundation!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚙️",
+      "title": "PICU Ventilator Strategy",
+      "subtitle": "Prevent dynamic hyperinflation & barotrauma",
+      "points": [
+        "**Low Respiratory Rate** (8-14/min) & **long I:E (1:3 to 1:4)** to allow full expiration.",
+        "**Tidal Volume 6-8 mL/kg**; accept **permissive hypercapnia** if **pH >7.20-7.25**.",
+        "Keep **PEEP low (0-5 cmH2O)**; excess PEEP worsens **auto-PEEP** & hypotension.",
+        "Track **Plateau Pressure (<30 cmH2O)**; high PIP with normal Pplat = airway resistance."
+      ],
+      "highlight": "Sudden hypotension post-intubation? Rule out auto-PEEP & pneumothorax!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield PG Exam Pearls",
+      "subtitle": "Must-know for MD/DNB viva & PICU rounds",
+      "points": [
+        "Look for **normal/high PaCO2** + **silent chest**—classic trap in clinical vignettes.",
+        "Escalate: **Cont. Salbutamol** -> **IV MgSO4** -> **IV Terbutaline / Aminophylline**.",
+        "Vent strategy: **Low RR**, **Long Te (1:3-1:4)**, **Low PEEP**, **Permissive Hypercapnia**."
+      ],
+      "highlight": "Exam pearl: High PIP - Pplat gradient (>10 cmH2O) = severe bronchospasm!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch before PICU posting",
+        "Comment your next PICU topic below!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Could you spot why this 6-year-old's ABG is a ticking time bomb?\n\nIn acute severe asthma, a silent chest and a normal or rising PaCO2 mean respiratory muscle fatigue and impending arrest.\nSwipe through this clinical quiz to revise PICU escalation step by step: continuous nebulisation, IV MgSO4, terbutaline vs aminophylline, and ventilator settings to avoid auto-PEEP.\nEvery dose and cut-off is tailored for MD/DNB Paediatrics theory, practicals, and PICU rounds.\n\nWhich second-line IV drug do you reach for first in your PICU after MgSO4—terbutaline or aminophylline? Comment below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#pediatrician",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#picu",
+    "#pediatricicu",
+    "#acuteasthma",
+    "#statusasthmaticus",
+    "#pediatricemergency",
+    "#mechanicalventilation",
+    "#medicalquiz",
+    "#clinicalvignette",
+    "#meded",
+    "#pgmedical",
+    "#pediatricresidency",
+    "#iapguidelines",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Status Asthmaticus / Acute Severe Asthma)",
+    "IAP Standard Treatment Guidelines 2022: Management of Acute Asthma in Children",
+    "BTS/SIGN British Guideline on the Management of Asthma",
+    "Global Initiative for Asthma (GINA) Strategy Report 2024"
+  ],
+  "doctor_check": [
+    "Slide 3: Changed SpO2 <92% attribution from '(IAP/GINA)' to '(IAP/BTS)' because GINA uses <90% while BTS/IAP use <92%; trimmed pulsus paradoxus point to stay within 95 characters.",
+    "Slide 6: Replaced 'silent chest' as a mandatory intubation trigger with 'apnoea' (silent chest in a conscious child gets urgent medical/NIV rescue unless exhausted/failing); clarified intubation criteria ('Failing NIV, exhaustion, pH <7.20') and NIV prerequisite ('intact airway reflexes' instead of tight mask/cooperative, as HFNC is also listed).",
+    "Slide 8: Shortened escalation line to stay well under 95 chars and kept ventilator pearl strictly focused on ventilator settings.",
+    "References: Specified exact 'IAP Standard Treatment Guidelines 2022: Management of Acute Asthma in Children'."
+  ],
+  "slot": "evening",
+  "format": "Clinical quiz: 'Guess the diagnosis' with clues, answer and explanation on later slides",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
