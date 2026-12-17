@@ -1,0 +1,137 @@
+{
+  "topic": "Biostatistics: p-value and 95% confidence interval explained",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "📊",
+      "title": "p-value & 95% CI: Viva & Thesis Guide",
+      "subtitle": "Step-by-step interpretation, formulas & worked example for MD/DNB",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "Step 1: Decoding the p-value",
+      "subtitle": "Probability assuming H0 is true",
+      "points": [
+        "**p-value**: probability of observed result (or more extreme) if **H0 is true**",
+        "Alpha (α) = **0.05** means accepting a **5% risk** of Type I error (false positive)",
+        "If **p < 0.05**: reject H0 -> result is **statistically significant**",
+        "It does **NOT** tell effect size, clinical importance, or if H1 is true"
+      ],
+      "highlight": "Viva trap: p = 0.04 does NOT mean 96% chance the drug works!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧮",
+      "title": "Step 2: 95% CI & Core Formulas",
+      "subtitle": "Precision + Direction + Significance",
+      "points": [
+        "**95% CI**: range containing true population value in **95% of repeated samples**",
+        "Mean CI formula: **Mean ± (1.96 × SE)**, where **SE = SD / √n**",
+        "Odds Ratio / RR CI formula: **exp[ln(OR) ± 1.96 × SE(ln OR)]**",
+        "Wider CI = **small sample size** or high variance (less precision)"
+      ],
+      "highlight": "Z = 1.96 corresponds to 95% CI (two-tailed α = 0.05)"
+    },
+    {
+      "kind": "points",
+      "emoji": "📝",
+      "title": "Step 3: Worked Example (NICU Study)",
+      "subtitle": "Calculating 95% CI from sample data",
+      "points": [
+        "Study: **n = 100** preterm babies; mean weight gain = **15 g/day**, **SD = 5 g/day**",
+        "Step A (SE): SE = SD / √n = 5 / √100 = **0.5 g/day**",
+        "Step B (Margin): 1.96 × SE = 1.96 × 0.5 = **0.98 g/day**",
+        "Step C (95% CI): 15 ± 0.98 = **14.02 to 15.98 g/day**"
+      ],
+      "highlight": "Exam check: Always verify if SD or SE is given before using 1.96!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚖️",
+      "title": "Step 4: Null Value Rule (OR / RR / Diff)",
+      "subtitle": "Reading 95% CI without a p-value",
+      "points": [
+        "For **Difference** (Mean diff, ARR): null value is **0**",
+        "For **Ratios** (OR, RR, HR): null value is **1**",
+        "Example: Drug vs Placebo **RR = 0.60 (95% CI: 0.42–0.85)** -> excludes 1, **p < 0.05**",
+        "Example: **OR = 1.45 (95% CI: 0.88–2.38)** -> crosses 1, **not significant (p ≥ 0.05)**"
+      ],
+      "highlight": "If 95% CI crosses the null (0 or 1), p is ALWAYS ≥ 0.05!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔍",
+      "title": "p-value vs 95% Confidence Interval",
+      "subtitle": "p-value || 95% CI",
+      "points": [
+        "Gives **strength of evidence** against H0 || Gives **effect size** & precision range",
+        "Binary cut-off (p < 0.05) || Shows **clinical relevance** & direction",
+        "Depends heavily on **sample size** || Width shrinks as **sample size increases**",
+        "Cannot tell magnitude of benefit || Directly shows **upper & lower bounds**"
+      ],
+      "highlight": "Journal club pearl: Always demand 95% CI, not just p-values!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎓",
+      "title": "MD/DNB Viva & Thesis Takeaways",
+      "subtitle": "High-yield pitfalls to avoid",
+      "points": [
+        "**p = 0.000** is impossible; report as **p < 0.001** in your thesis",
+        "Statistical significance (**p < 0.05**) ≠ **clinical significance** (check MCID)",
+        "Use **t-distribution** (not 1.96) when n < 30 and population SD is unknown",
+        "A **99% CI** uses Z = **2.58** and is wider than a 95% CI"
+      ],
+      "highlight": "95% CI gives everything p-value gives PLUS magnitude and precision!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🩺",
+      "title": "Save this for your thesis & viva 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MD/DNB PG batchmates",
+        "Save before your next journal club",
+        "Comment which biostatistics topic next!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Struggling to defend your thesis p-values in viva or decode 95% CI during journal club?\n\nHere is your step-by-step biostatistics cheat sheet built for MD/DNB pediatrics.\nUnderstand what p < 0.05 actually tells you (and common viva traps to avoid).\nMaster the exact 95% CI formulas with a worked NICU weight-gain example.\nUse the null value rule (0 vs 1) to spot statistical significance in seconds.\n\nWhich biostatistics concept trips you up most—Chi-square, ANOVA, or sensitivity/specificity? Comment below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#biostatistics",
+    "#neetpg",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#pgmedical",
+    "#medicalresearch",
+    "#thesiswriting",
+    "#journalclub",
+    "#pvalue",
+    "#confidenceinterval",
+    "#evidencebasedmedicine",
+    "#psm",
+    "#preventiveandsocialmedicine",
+    "#inicet",
+    "#pediatricresident",
+    "#medicalviva",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Park's Textbook of Preventive and Social Medicine, 27th Edition (Biostatistics chapter)",
+    "Mahajan's Methods in Biostatistics for Medical Students and Research Workers, 9th Edition",
+    "Indrayan A. Medical Biostatistics, 4th Edition",
+    "Gordis Epidemiology, 6th Edition"
+  ],
+  "doctor_check": [
+    "No changes needed: All statistical formulas (SE = SD / √n; Mean ± 1.96 × SE), Z-score constants (1.96 for 95% CI, 2.58 for 99% CI), worked numerical calculations, null value rules (0 vs 1), and reporting standards (p < 0.001) were verified against standard biostatistics texts (Park, Mahajan, Indrayan) and character limits strictly maintained."
+  ],
+  "slot": "evening",
+  "format": "Management protocol / algorithm step by step (with doses where relevant)",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}

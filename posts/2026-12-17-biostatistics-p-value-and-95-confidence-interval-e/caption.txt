@@ -1,0 +1,15 @@
+Struggling to defend your thesis p-values in viva or decode 95% CI during journal club?
+
+Here is your step-by-step biostatistics cheat sheet built for MD/DNB pediatrics.
+Understand what p < 0.05 actually tells you (and common viva traps to avoid).
+Master the exact 95% CI formulas with a worked NICU weight-gain example.
+Use the null value rule (0 vs 1) to spot statistical significance in seconds.
+
+Which biostatistics concept trips you up most—Chi-square, ANOVA, or sensitivity/specificity? Comment below!
+
+Save 🔖 & share with a batchmate
+
+For education only; follow local protocols.
+.
+.
+#pediatrics #biostatistics #neetpg #mdpediatrics #dnbpediatrics #pgmedical #medicalresearch #thesiswriting
