@@ -1,0 +1,135 @@
+{
+  "topic": "Heart failure in infants: causes and management",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫀",
+      "title": "Infant Heart Failure: Step-by-Step",
+      "subtitle": "Etiology, acute stabilization & medical management for PG exams",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "⏱️",
+      "title": "Etiology: Age of Onset",
+      "subtitle": "Timing points to the diagnosis",
+      "points": [
+        "**Birth-1 week**: HLHS, critical CoA/AS, **interrupted aortic arch**, TAPVC.",
+        "**1-6 weeks**: Large L-to-R shunts (**VSD, PDA, large AVSD**) as PVR drops.",
+        "**>6 weeks-1 yr**: ALCAPA, Dilated Cardiomyopathy, **acute myocarditis**, SVT.",
+        "**Non-cardiac**: Severe anemia, sepsis, **large AV malformation**, thyrotoxicosis."
+      ],
+      "highlight": "Exam Pearl: Large shunt lesions present at 4-6 weeks as Pulmonary Vascular Resistance falls!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Clinical Presentation",
+      "subtitle": "Recognizing infant HF early",
+      "points": [
+        "**Impaired pump**: Tachycardia (>160/min), **S3 gallop**, weak pulses, cold limbs.",
+        "**Pulmonary congestion**: Tachypnea (>60/min), **subcostal retractions**, wheeze.",
+        "**Systemic congestion**: Hepatomegaly (>3 cm below costal margin), **facial edema**.",
+        "**Feeding history**: Feeding diaphoresis, **interrupted feeds**, poor weight gain."
+      ],
+      "highlight": "Red Flag: Head bobbing + feeding diaphoresis + hepatomegaly = Infant Heart Failure!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚑",
+      "title": "Step 1: Initial Stabilization",
+      "subtitle": "Supportive management protocol",
+      "points": [
+        "**Positioning**: Semi-upright position (30-45°) to **reduce venous preload**.",
+        "**Oxygenation**: Maintain SpO2 **75-85% in shunts**; avoid hyperoxia (worsens runoff).",
+        "**Thermal care**: Neutral thermal environment to **minimize metabolic demand**.",
+        "**Nutrition**: High-density feeds (**24-30 kcal/oz**); restrict to 75-80% TFI."
+      ],
+      "highlight": "Caution: High FiO2 causes pulmonary vasodilation and worsens L-to-R systemic steal!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Step 2: Acute Pharmacotherapy",
+      "subtitle": "Emergency drug management",
+      "points": [
+        "**IV Furosemide**: **1-2 mg/kg IV** stat, then 1 mg/kg q6-12h (monitor K+ closely).",
+        "**Milrinone**: **0.25-0.75 mcg/kg/min** IV infusion (omit bolus to avoid hypotension).",
+        "**Dobutamine**: **5-15 mcg/kg/min** IV infusion if cardiogenic shock / low output.",
+        "**PGE1 (Alprostadil)**: **0.05-0.1 mcg/kg/min** IV if duct-dependent lesion suspected."
+      ],
+      "highlight": "PICU Pearl: Omit Milrinone loading dose in pediatric HF to prevent sudden hypotension!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Step 3: Chronic Maintenance",
+      "subtitle": "Long-term oral therapy",
+      "points": [
+        "**Oral Furosemide**: **1-2 mg/kg/dose** PO BD (titrate to lowest effective dose).",
+        "**Spironolactone**: **1-2 mg/kg/day** PO div BD (potassium-sparing aldosterone blocker).",
+        "**Enalapril**: Start **0.1 mg/kg/day** PO div BD; titrate to max 0.5 mg/kg/day.",
+        "**Carvedilol**: Start **0.05 mg/kg/dose** PO BD; titrate biweekly in stable DCM."
+      ],
+      "highlight": "Exam Tip: ACE inhibitors are contraindicated in critical aortic stenosis & renal failure!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Exam Pearls: Infant HF",
+      "subtitle": "High-yield points for viva and rounds",
+      "points": [
+        "**Digoxin** is rarely first-line acutely; reserved for **refractory DCM or SVT**.",
+        "**L-to-R shunts** spared at birth because **high neonatal PVR** limits left-to-right flow.",
+        "**ACE inhibitors** decrease afterload (SVR), reducing L-to-R shunt and left heart load."
+      ],
+      "highlight": "Viva Question: Why no HF from VSD at birth? High fetal PVR limits L-to-R shunt flow!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates",
+        "Comment the next topic you want to see!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Heart failure in infants presents differently from adults—feeding diaphoresis, head bobbing, and hepatomegaly are your classic clues! 🫀\n\nHere is a complete high-yield guide to age-wise etiologies, clinical features, acute stabilization, and evidence-based drug doses for MD/DNB pediatric rounds and exams.\n\nKey exam points covered:\n- Age of onset timeline (Ductal vs L-to-R Shunts vs Cardiomyopathy)\n- Acute stabilization rules: why hyperoxia is dangerous in shunts\n- Inotrope and inodilator regimens with exact doses\n- Step-by-step oral maintenance therapy\n\nWhat is your go-to inotrope in acute pediatric myocarditis with heart failure?\n\nSave 🔖 & share with a batchmate!\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#pediatriccardiology",
+    "#heartfailure",
+    "#neetpg",
+    "#inicet",
+    "#pediatricresident",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#pediatricemergencies",
+    "#picu",
+    "#pediatricpharmacology",
+    "#congenitalheartdisease",
+    "#cardiology",
+    "#medicaleducation",
+    "#paediatrick_or_treats"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st & 22nd Editions",
+    "Park's Pediatric Cardiology for Practitioners, 7th Edition",
+    "IAP Guidelines on Management of Heart Failure in Children"
+  ],
+  "doctor_check": [
+    "Moved large AVSD from birth-1 week to 1-6 weeks (AVSD presents as PVR drops, not day 1 unless severe valve regurgitation).",
+    "Added Interrupted Aortic Arch to day 1-7 duct-dependent systemic outflow group.",
+    "Corrected oxygen target on Slide 4: in large shunts and duct-dependent lesions, hyperoxia induces pulmonary vasodilation and worsening systemic hypoperfusion; target SpO2 75-85% per standard guidelines.",
+    "Clarified Milrinone: omitted bolus dose as loading bolus causes acute hypotension in pediatric myocarditis/HF.",
+    "Verified all drug doses: Furosemide (IV 1-2 mg/kg, PO 1-2 mg/kg/dose BD), Spironolactone (1-2 mg/kg/day div BD), Enalapril (start 0.1 mg/kg/day div BD, max 0.5 mg/kg/day), Carvedilol (start 0.05 mg/kg/dose BD), Alprostadil (0.05-0.1 mcg/kg/min)."
+  ],
+  "slot": "evening",
+  "format": "Management protocol / algorithm step by step (with doses where relevant)",
+  "theme": "fresh",
+  "ist_date": "2026-12-17"
+}
