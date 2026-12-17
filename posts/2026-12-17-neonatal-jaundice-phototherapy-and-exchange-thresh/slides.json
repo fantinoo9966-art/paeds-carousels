@@ -1,0 +1,142 @@
+{
+  "topic": "Neonatal jaundice: phototherapy and exchange thresholds (AAP 2022)",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🟡",
+      "title": "AAP 2022 Jaundice Quiz: Can You Pass?",
+      "subtitle": "5 high-yield PG viva questions on phototherapy & exchange thresholds",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "📝",
+      "title": "Test Yourself: 5 PG Viva Questions",
+      "subtitle": "Neonatal hyperbilirubinemia (>=35 wks)",
+      "points": [
+        "**Q1:** 39w baby at 48h has TcB 14 mg/dL (PT cut-off 17). Need **TSB**?",
+        "**Q2:** List the **neurotoxicity risk factors** in AAP 2022 charts.",
+        "**Q3:** Define **escalation of care** cut-off & **2 urgent actions**.",
+        "**Q4:** What defines **intensive PT** & when can you **stop PT**?",
+        "**Q5:** State **IVIG dose** & timing in DAT+ hemolysis near exchange."
+      ],
+      "highlight": "Pause & write down all 5 answers before swiping!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧬",
+      "title": "Answers 1 & 2: TcB & Risk Factors",
+      "subtitle": "Screening & curve selection",
+      "points": [
+        "**A1: Yes, send TSB!** Confirm if TcB **>=15 mg/dL** or **within 3 mg/dL** of PT cut-off.",
+        "**A2 (RFs):** **GA <38 weeks** & **serum albumin <3.0 g/dL** increase neurotoxicity.",
+        "**A2 (RFs):** **Isoimmune hemolysis** (DAT+), **G6PD** deficiency or other hemolysis.",
+        "**A2 (RFs):** **Sepsis** or **significant clinical instability** in the previous 24h."
+      ],
+      "highlight": "Exam pearl: Race was removed from risk assessment in AAP 2022"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Answer 3: Escalation of Care",
+      "subtitle": "Preventing acute bilirubin encephalopathy",
+      "points": [
+        "**Cut-off:** **2 mg/dL below** the hour-specific **exchange transfusion** threshold.",
+        "**Urgent:** Maximise **intensive PT**, start **IV hydration** & check **TSB q2h**.",
+        "**Prepare:** Send **type & crossmatch**, alert NICU & consider **IVIG** if DAT+.",
+        "**Exchange now:** If **ABE signs** (hypertonia, opisthotonos, high cry)."
+      ],
+      "highlight": "Red flag: Never wait for TSB cut-off if acute bilirubin encephalopathy exists"
+    },
+    {
+      "kind": "points",
+      "emoji": "💡",
+      "title": "Answers 4 & 5: PT & IVIG Dosing",
+      "subtitle": "Phototherapy specs & adjunct therapy",
+      "points": [
+        "**A4 (PT):** Narrow-band LED **460–490 nm** at **>=30 µW/cm²/nm** over max BSA.",
+        "**A4 (Stop):** Discontinue when TSB is **>=2 mg/dL below** **start** threshold.",
+        "**A5 (IVIG):** **0.5–1 g/kg IV** over **2 hours** in DAT+ babies at escalation.",
+        "**Repeat:** May give a **2nd IVIG dose** in **12 hours** if TSB stays elevated."
+      ],
+      "highlight": "Exam pearl: Rebound TSB in 6–12h if high risk (hemolysis/PT <48h); wait >=24h for TcB"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔄",
+      "title": "AAP 2004 vs AAP 2022 Shifts",
+      "subtitle": "AAP 2004 || AAP 2022",
+      "points": [
+        "3 risk lines (low/med/high) || 2 risk groups, GA-specific curves",
+        "Lower PT & exchange cut-offs || Raised PT & most exchange cut-offs",
+        "No formal escalation zone || Escalation at 2 mg/dL below exchange",
+        "Stop PT at <13–14 mg/dL || Stop >=2 mg/dL below start threshold",
+        "Race & asphyxia listed as RF || Race dropped; instability <24h added"
+      ],
+      "highlight": "Exam pearl: AAP 2022 applies to all newborns >=35 weeks gestation"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "PG Viva Quick Recap",
+      "subtitle": "High-yield NICU & theory takeaways",
+      "points": [
+        "Plot **TSB** on **GA-specific** curves (>=35w) checking **neurotoxicity RFs**.",
+        "Send **TSB** if TcB is **>=15 mg/dL** or **within 3 mg/dL** of PT threshold.",
+        "Act fast at **escalation zone** (2 mg/dL below exchange) with **q2h TSB**."
+      ],
+      "highlight": "Exam pearl: AAP 2022 safely raised thresholds while tightening escalation"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your NICU & PG batchmates",
+        "Comment your score out of 5 below!",
+        "Tell us which guideline to cover next"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Still using the 2004 Bhutani curves in your NICU rounds? It is time to update! 🟡\n\nTest yourself with these 5 MD/DNB viva questions on the AAP 2022 neonatal hyperbilirubinemia guidelines (>=35 weeks gestation):\n• Exact TcB cut-offs that still demand a confirmatory TSB\n• Updated neurotoxicity risk factors (and what was dropped)\n• The new escalation of care zone & IVIG dosing\n• When to safely discontinue intensive phototherapy\n\nHow many did you get right out of 5? Drop your score in the comments! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neonatology",
+    "#nicu",
+    "#neonataljaundice",
+    "#hyperbilirubinemia",
+    "#phototherapy",
+    "#exchangetransfusion",
+    "#aap2022",
+    "#pediatricresidency",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#neetss",
+    "#pediatricviva",
+    "#medicaleducation",
+    "#meded",
+    "#indianpediatrics",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Kemper AR, Newman TB, Slaughter JL, et al. Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation. Pediatrics. 2022;150(3):e2022058859.",
+    "Kliegman RM, et al. Nelson Textbook of Pediatrics. 21st ed. Chapter on Jaundice and Hyperbilirubinemia in the Newborn.",
+    "National Neonatology Forum (NNF) India Clinical Practice Guidelines on Management of Neonatal Hyperbilirubinemia."
+  ],
+  "doctor_check": [
+    "Slide 3 highlight: Clarified that race was removed from overall risk assessment in AAP 2022 (East Asian race was previously a hyperbilirubinemia risk factor, not a neurotoxicity risk factor).",
+    "Slide 4 point 4: Replaced 'lethargy' with 'hypertonia' under ABE signs triggering immediate exchange transfusion, matching AAP 2022 KAS 21 (intermediate/advanced ABE signs).",
+    "Slide 5 highlight: Updated rebound TSB timing per AAP 2022 KAS 15 to 6–12h for high-risk infants (hemolysis or PT started <48h) and noted to wait >=24h before relying on TcB after stopping PT.",
+    "Slide 6 row 2: Qualified 'Raised PT & most exchange cut-offs' since not every GA/risk exchange threshold increased uniformly."
+  ],
+  "slot": "evening",
+  "format": "Test yourself: 4-5 questions, answers revealed on the later slides",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
