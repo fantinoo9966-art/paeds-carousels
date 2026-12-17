@@ -1,0 +1,154 @@
+{
+  "topic": "Nephrotic syndrome: IAP steroid regimens and relapses",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫘",
+      "title": "Nephrotic Syndrome: 5 Viva Traps",
+      "subtitle": "IAP/ISPN 2021 steroid regimens, relapses & exam pearls",
+      "points": [],
+      "highlight": "Updated 2021 ISPN guidelines — stop quoting 2008 cutoffs!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "2021 ISPN Updates vs Old Traps",
+      "subtitle": "Common MD/DNB mistakes to avoid",
+      "points": [
+        "Diagnosis: **Albumin <3.0 g/dL** (not <2.5) + proteinuria ≥3+ + edema",
+        "**SRNS** = no remission after **6 weeks** daily steroids (was 4 weeks)",
+        "**FRNS** = ≥2 in initial 6 mo OR **≥3 in 12 mo** (was ≥4 in 12 mo)",
+        "Initial episode stays **12 weeks** total; avoid prolonged tapering"
+      ],
+      "highlight": "Exam pearl: 2021 ISPN defines SRNS at 6 weeks of daily prednisolone."
+    },
+    {
+      "kind": "compare",
+      "emoji": "💊",
+      "title": "Initial Episode vs Relapse",
+      "subtitle": "Initial Episode (12 wks) || Relapse Regimen",
+      "points": [
+        "Daily: **2 mg/kg/d** (max 60 mg) x **6 wks** || Daily: **2 mg/kg/d** until 3d nil/trace",
+        "AD: **1.5 mg/kg** (max 40 mg) x **6 wks** || AD: **1.5 mg/kg** (max 40 mg) x **4 wks**",
+        "Total duration: **12 weeks** fixed || Duration varies with time to remission",
+        "**Single morning dose** preferred || **Stop** after 4 wks AD (no taper)"
+      ],
+      "highlight": "BSA equivalent: 60 mg/m2/day daily, then 40 mg/m2 alternate days."
+    },
+    {
+      "kind": "points",
+      "emoji": "📋",
+      "title": "Relapse & Dependence Definitions",
+      "subtitle": "Exact cutoffs examiners test in viva",
+      "points": [
+        "**Remission**: Urine nil/trace (uPCR <0.2 mg/mg) for **3 consecutive days**",
+        "**Relapse**: Urine ≥3+ (uPCR ≥2 mg/mg) for **3 consecutive days**",
+        "**SDNS**: ≥2 consecutive relapses on AD steroids or **within 14 days** off",
+        "**IFR**: ≤1 relapse in initial 6 mo & **≤2 in 12 mo**"
+      ],
+      "highlight": "Wait 3 consecutive days of ≥3+ before restarting full-dose steroids!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🤧",
+      "title": "URTI & Relapse Prevention Pearls",
+      "subtitle": "Practical ward & OPD decision-making",
+      "points": [
+        "Transient 1–2+ proteinuria in fever: **retest after recovery**, don't treat",
+        "FRNS on AD steroids: switch to **daily same dose** x 5–7d during URTI",
+        "**FRNS/SDNS** without toxicity: try low-dose AD **≤0.5 mg/kg** x 6–12 mo",
+        "Give **Calcium + Vit D** if steroids >3 months; monitor **height & BP**"
+      ],
+      "highlight": "Exam pearl: Daily conversion during URTI cuts infection-triggered relapses."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🛡️",
+      "title": "Steroid-Sparing Drugs (FRNS/SDNS)",
+      "subtitle": "Agent & Dose || Key Viva / Toxicity Pearl",
+      "points": [
+        "**Levamisole** 2–2.5 mg/kg AD || 1st-line mild FRNS; watch **neutropenia**",
+        "**Cyclophosphamide** 2 mg/kg/d PO x 8–12w || Max **168 mg/kg** cumulative; **gonadal** risk",
+        "**MMF** 800–1200 mg/m2/d BID || Good for SDNS; watch **GI upset, cytopenia**",
+        "**Tacrolimus** 0.1–0.2 mg/kg/d BID || Trough **4–7 ng/mL**; **nephrotoxicity**",
+        "**Rituximab** 375 mg/m2 IV || Refractory SDNS; check **Hep B, IgG** first"
+      ],
+      "highlight": "Indications: relapse on >0.5 mg/kg AD steroids or steroid toxicity."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Biopsy & Vaccine Exam Traps",
+      "subtitle": "Frequently asked viva questions",
+      "points": [
+        "**Biopsy at onset**: age **<1 yr or >12 yr**, gross hematuria, low **C3**",
+        "Also biopsy in **SRNS** (at 6 wks), sustained **HTN**, or unexplained AKI",
+        "**Live vaccines**: defer until **4 wks off** steroids (≥2 mg/kg/d x ≥14d)",
+        "Give **PCV/PPSV23** & annual **flu vaccine**; consider **varicella** in remission"
+      ],
+      "highlight": "Red flag: Low C3 or age <1 yr = atypical NS, do NOT delay biopsy!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Top 4 MD/DNB Exam Takeaways",
+      "subtitle": "Quick revision before theory & viva",
+      "points": [
+        "Initial = **2 mg/kg/d x 6w** + **1.5 mg/kg AD x 6w** (12 weeks total)",
+        "Relapse = **2 mg/kg/d** till 3d nil/trace + **1.5 mg/kg AD x 4w**",
+        "**ISPN 2021**: Albumin <3 g/dL, SRNS at **6 wks**, FRNS ≥3/yr",
+        "Escalate to **steroid-sparing** if AD threshold >0.5 mg/kg or toxicity"
+      ],
+      "highlight": "Exam pearl: Always verify 3 consecutive days before diagnosing relapse."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MD/DNB PG batchmates",
+        "Comment which IAP guideline you want next!",
+        "Save for quick ward & viva revision"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Still quoting 4 weeks for SRNS and albumin <2.5 g/dL in viva? That's an instant examiner trap! 🚨\n\nHere is your crisp PG-level breakdown of the revised IAP/ISPN 2021 Steroid-Sensitive Nephrotic Syndrome guidelines:\n• Updated cutoffs for albumin, FRNS & SRNS (2021 vs 2008)\n• Exact prednisolone doses for initial episode & relapses\n• URTI steroid switching & steroid-sparing drug doses\n• Biopsy indications & live vaccine timing\n\nWhat is the hardest viva question you've been asked on nephrotic syndrome? Drop it below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#pediatricresident",
+    "#nephroticsyndrome",
+    "#pediatricnephrology",
+    "#iapguidelines",
+    "#ispn",
+    "#prednisolone",
+    "#steroidregimen",
+    "#pgmedical",
+    "#medicalnotes",
+    "#vivaprep",
+    "#examprep",
+    "#paediatrick_or_treats"
+  ],
+  "references": [
+    "Sinha A, Bagga A, Banerjee S, et al; Indian Society of Pediatric Nephrology. Steroid Sensitive Nephrotic Syndrome: Revised Guidelines. Indian Pediatrics. 2021;58(5):461-481.",
+    "Kliegman RM, St. Geme JW, Blum NJ, et al. Nelson Textbook of Pediatrics. 21st ed. Nephrotic Syndrome.",
+    "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases, 2021."
+  ],
+  "doctor_check": [
+    "Slide 2: Clarified FRNS timeframe as 'initial 6 mo' per ISPN 2021 definition.",
+    "Slide 4: Added unit 'mg/mg' to uPCR cutoffs (<0.2 mg/mg and >=2 mg/mg).",
+    "Slide 6: Added route 'PO' to cyclophosphamide, updated MMF dose to range '800-1200 mg/m2/d BID' per ISPN 2021, and added 'BID' frequency to tacrolimus.",
+    "Slide 7: Added '>=14d' duration criterion for high-dose steroid live vaccine deferral.",
+    "Slide 8: Explicitly attributed the 6-week SRNS and >=3/yr FRNS cutoffs to ISPN 2021 (as KDIGO 2021 differs)."
+  ],
+  "slot": "evening",
+  "format": "Exam pearls and common mistakes",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
