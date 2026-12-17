@@ -1,0 +1,156 @@
+{
+  "topic": "Approach to a cyanotic newborn",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "👶",
+      "title": "Blue Baby in NICU: What's Next?",
+      "subtitle": "Stepwise PG approach to a cyanotic newborn with a case",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "The NICU Scenario",
+      "subtitle": "6-hour-old term baby, SpO2 72%",
+      "points": [
+        "Confirm **central cyanosis**: check tongue & buccal mucosa, not hands/feet",
+        "Notice **quiet tachypnea** (RR 68/min with no grunting or retractions)",
+        "Central cyanosis appears when **reduced Hb >3 g/dL** in arterial blood",
+        "Quiet tachypnea without distress strongly points to **cyanotic CHD**"
+      ],
+      "highlight": "Exam pearl: Acrocyanosis in first 24–48h is benign; mucosal cyanosis is urgent"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Cardiac vs Pulmonary Cyanosis",
+      "subtitle": "Cyanotic CHD || Respiratory Cause",
+      "points": [
+        "**Quiet tachypnea**, minimal retractions || **Marked distress**: grunting, flaring",
+        "**Hyperoxia test**: PaO2 stays <100 mmHg || **PaO2 rises** >150–200 mmHg",
+        "**CXR**: Oligemic/plethoric, odd heart || **Infiltrates**, air bronchograms",
+        "**Pre-post SpO2**: May show >3–5% diff || **Usually equal** (unless PPHN)"
+      ],
+      "highlight": "Severe PPHN can mimic CCHD on hyperoxia test—echo is confirmatory!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🫁",
+      "title": "Bedside Clues in Our Case",
+      "subtitle": "Dual oximetry + Hyperoxia test",
+      "points": [
+        "**Pre-post SpO2**: Right hand 72%, foot 74% (no significant gradient)",
+        "**Hyperoxia test**: 100% O2 for 10 min gives right radial PaO2 **48 mmHg**",
+        "PaO2 <100 mmHg points to a **R-to-L shunt** (CCHD or severe PPHN)",
+        "**CXR shows**: Narrow mediastinum & **egg-on-a-string** heart (TGA!)"
+      ],
+      "highlight": "Red flag: Avoid prolonged 100% O2 in suspected CCHD—it can constrict the PDA!"
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "Differential Cyanosis Pearls",
+      "subtitle": "Pre-ductal (R hand) vs Post-ductal (Foot)",
+      "points": [
+        "**Classic differential** (Pre > Post by >5%): R-to-L shunt across PDA",
+        "Seen in **PPHN**, **Coarctation of aorta**, Interrupted aortic arch",
+        "**Reverse differential** (Post > Pre): Foot is pinker than right hand!",
+        "Classic for **d-TGA with PPHN** or **d-TGA with CoA/IAA**"
+      ],
+      "highlight": "Exam pearl: >3% pre-post SpO2 diff is abnormal on CCHD pulse ox screen"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "THE 5 Ts OF CCHD",
+      "subtitle": "Plus critical obstructive lesions",
+      "points": [
+        "T - **Transposition** of Great Arteries (commonest in week 1)",
+        "T - **Tetralogy** of Fallot (boot-shaped heart, oligemic lungs)",
+        "T - **Truncus** Arteriosus (single arterial trunk, plethoric)",
+        "T - **TAPVC** (obstructed = severe distress + snowstorm CXR)",
+        "T - **Tricuspid** Atresia (LVH & left axis deviation on ECG)"
+      ],
+      "highlight": "Obstructed TAPVC mimics RDS: severe distress + pulmonary venous congestion!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Stabilize Before Echo Arrives",
+      "subtitle": "Don't wait for diagnosis to open the duct",
+      "points": [
+        "Start **PGE1 (Alprostadil)** IV: **0.05–0.1 mcg/kg/min** initially",
+        "Once duct opens, step down to **0.01–0.05 mcg/kg/min** maintenance",
+        "Target **SpO2 75–85%** (avoid hyperoxia & pulmonary overcirculation)",
+        "Keep **intubation tray** ready: **apnea** occurs in ~10–12% on PGE1",
+        "Correct **hypoglycemia, hypothermia, acidosis**; arrange urgent Echo"
+      ],
+      "highlight": "Red flag: PGE1 causes apnea, hypotension & fever—watch closely!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Takeaways",
+      "subtitle": "Cyanotic newborn bedside checklist",
+      "points": [
+        "Check **tongue/mucosa** + pre/post-ductal SpO2 (R hand vs foot)",
+        "**Quiet tachypnea** + failed hyperoxia test (PaO2 <100) → likely CCHD",
+        "Start **PGE1 (0.05–0.1 mcg/kg/min)** immediately if duct-dependent"
+      ],
+      "highlight": "Exam pearl: d-TGA + intact septum needs PGE1 + Balloon Atrial Septostomy"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch before NICU postings",
+        "Comment the next NICU emergency you want covered!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "A 6-hour-old term baby with SpO2 72% and NO respiratory distress—what is your first move? 👶💙\n\nApproaching a cyanotic newborn is a classic NICU emergency and a favourite MD/DNB viva & practical case. Here is how to break it down systematically:\n• Differentiate central vs acrocyanosis & cardiac vs pulmonary distress\n• Interpret pre- vs post-ductal SpO2 (including reverse differential cyanosis!)\n• Apply the hyperoxia test safely without forgetting its caveats\n• Stabilize immediately with PGE1 doses and target saturations before Echo arrives\n\nWhich CCHD presents with severe respiratory distress and a ground-glass CXR? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neonatology",
+    "#nicu",
+    "#cyanoticnewborn",
+    "#congenitalheartdisease",
+    "#cchd",
+    "#pediatriccardiology",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#neetss",
+    "#pediatricresidency",
+    "#medicalpg",
+    "#nicupostings",
+    "#pgexamination",
+    "#paediatrickortreats",
+    "#doctorslife",
+    "#meded"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 22nd Edition (Cyanotic Congenital Heart Disease)",
+    "Cloherty and Stark's Manual of Neonatal Care, 9th Edition (Cardiac Disorders)",
+    "IAP Standard Treatment Guidelines (STG) & IAP Textbook of Pediatrics",
+    "AAP Clinical Report: Strategies for Implementing Screening for Critical Congenital Heart Disease"
+  ],
+  "doctor_check": [
+    "Slide 4: Changed 'confirms a fixed R-to-L shunt (likely CCHD)' to 'points to a R-to-L shunt (CCHD or severe PPHN)' because severe PPHN is not a fixed anatomical shunt and can also yield PaO2 <100 mmHg.",
+    "Slide 5: Changed 'Normal differential' to 'Classic differential' so residents do not misinterpret differential cyanosis as physiologically normal.",
+    "Slide 6 highlight: Refined 'the one CCHD with severe respiratory distress' to 'Obstructed TAPVC mimics RDS: severe distress + pulmonary venous congestion!' since lesions like HLHS with restrictive atrial septum can also cause distress.",
+    "Slide 8: Qualified quiet tachypnea + failed hyperoxia test as 'likely CCHD' rather than an absolute equality.",
+    "References: Standardized edition and guideline titles (Nelson 22nd ed., Cloherty 9th ed., IAP STG, AAP CCHD screening report)."
+  ],
+  "slot": "evening",
+  "format": "Concept explained simply, with a worked example or real-life scenario",
+  "theme": "fresh",
+  "ist_date": "2026-12-17"
+}
