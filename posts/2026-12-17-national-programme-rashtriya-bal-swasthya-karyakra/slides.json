@@ -1,0 +1,153 @@
+{
+  "topic": "National programme: Rashtriya Bal Swasthya Karyakram (RBSK) and the 4 Ds",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🩺",
+      "title": "RBSK & the 4 Ds: PG Viva Guide",
+      "subtitle": "0–18 yrs screening, MHTs, DEIC & a real-life referral case",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🇮🇳",
+      "title": "What is RBSK? Core Framework",
+      "subtitle": "Child Health Screening & Early Intervention",
+      "points": [
+        "Launched in **Feb 2013** under NHM to screen children from **birth to 18 years**.",
+        "Covers **29 core + 3 optional** conditions under the **4 Ds** for early care.",
+        "Provides **free management**, including tertiary surgeries, via **DEICs**.",
+        "Aims to cut **preventable disability**, child mortality & **out-of-pocket** costs."
+      ],
+      "highlight": "Exam pearl: RBSK unified older school health programmes under one 0–18y umbrella"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🔎",
+      "title": "4 Ds",
+      "subtitle": "The 4 Domains Screened Under RBSK",
+      "points": [
+        "D - **Defects at birth**: NTD, CHD, cleft lip/palate, clubfoot, DDH, ROP, cataract",
+        "D - **Deficiencies**: Severe anaemia, SAM, Vitamin A, Vitamin D (rickets), goitre",
+        "D - **Diseases**: RHD, otitis media, skin conditions, RAD, dental caries, seizures",
+        "D - **Developmental delays**: Vision, hearing, motor, speech, autism, ADHD"
+      ],
+      "highlight": "Exam pearl: Congenital hypothyroidism & hemoglobinopathies are state-added options"
+    },
+    {
+      "kind": "points",
+      "emoji": "📅",
+      "title": "Screening Platforms & Schedule",
+      "subtitle": "Who screens whom, where, and how often?",
+      "points": [
+        "**0–48 hrs (Facility)**: MO/Nurse screens newborns at delivery points for defects.",
+        "**0–6 wks (Home)**: **ASHA** screens via HBNC (Days 3,7,14,21,28,42; +Day 1 home).",
+        "**6 wks–6 yrs (AWC)**: **Mobile Health Team** visits Anganwadis **twice a year**.",
+        "**6–18 yrs (School)**: **Mobile Health Team** visits Govt/aided schools **once a year**."
+      ],
+      "highlight": "Viva pearl: ASHA does HBNC (0-6w); MHT covers AWC (2x/yr) & Schools (1x/yr)"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🏥",
+      "title": "MHT vs DEIC: Roles Compared",
+      "subtitle": "Mobile Health Team (Block) || DEIC (District Hospital)",
+      "points": [
+        "Field screening & **first triage** || Specialist **confirmation & care**",
+        "**4 staff**: 2 MO, 1 ANM, 1 Pharm || **Multidisciplinary** (Paed, PT, Audio)",
+        "Visits **AWCs (2x/yr)** & Schools || Fixed referral **hub at DH**",
+        "Issues **RBSK referral card** || **Free therapy** & tertiary linkage"
+      ],
+      "highlight": "Exam pearl: MHT has 2 MOs (1 Male, 1 Female — AYUSH/MBBS), 1 ANM, 1 Pharmacist"
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Scenario: Screening at Anganwadi",
+      "subtitle": "Worked example — Step 1: Field Detection",
+      "points": [
+        "MHT screens a **4-year-old** during biannual **Anganwadi** visit.",
+        "Finds **speech delay**, toe-walking, pallor & a **grade 3 systolic murmur**.",
+        "Maps to **3 Ds**: Defect (CHD), Deficiency (anaemia), Delay (speech/motor).",
+        "MHT counsels parents, issues **RBSK card** & refers child to **District DEIC**."
+      ],
+      "highlight": "One child can map to multiple Ds — always screen systematically head-to-toe!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💙",
+      "title": "Scenario: DEIC Action & Free Care",
+      "subtitle": "Worked example — Step 2: Confirmation & Rx",
+      "points": [
+        "DEIC confirms **severe IDA** & facilitates **Echo** showing a **large ASD**.",
+        "**Speech therapist** & physiotherapist start early intervention plan.",
+        "Oral **iron 3 mg/kg/day** OD/BD; referred to **empaneled centre** for ASD.",
+        "**Zero cost** to family: diagnostics, meds & **surgery** covered under **NHM**."
+      ],
+      "highlight": "Free tertiary surgeries include CHD, cleft lip/palate, clubfoot & cataract"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "PG Exam & Viva Takeaways",
+      "subtitle": "High-yield points for MD/DNB",
+      "points": [
+        "**0–18 years** continuum: Delivery points → HBNC → Anganwadis → Schools.",
+        "Always structure your answer around the **4 Ds** + **MHT/DEIC** link.",
+        "High-yield link: **SNCU follow-up** feeds preterms into DEIC for **ROP/delay**."
+      ],
+      "highlight": "Exam pearl: ROP is under Defects at birth; Autism & ADHD are under Delays"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch & PSM group",
+        "Comment which National Programme you want next!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "RBSK & the 4 Ds is a guaranteed MD/DNB theory question and viva favourite — yet residents often mix up MHT vs DEIC roles!\n\nHere is a crisp, scenario-based breakdown covering:\n• The 0–18 years screening continuum (HBNC, Anganwadis & Schools)\n• All 4 Ds with commonly tested conditions like ROP, CHD & Autism\n• Exact Mobile Health Team (MHT) vs DEIC responsibilities\n• How a real-life Anganwadi detection gets free tertiary care\n\nHave you rotated in a DEIC during your residency? Drop your experience below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#pediatricresidency",
+    "#socialpediatrics",
+    "#communitymedicine",
+    "#rbsk",
+    "#4dsofrbsk",
+    "#nationalhealthmission",
+    "#nhmindia",
+    "#deic",
+    "#childhealth",
+    "#earlyintervention",
+    "#preventivepediatrics",
+    "#medicalpg",
+    "#mededindia",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Ministry of Health & Family Welfare (MoHFW), Government of India: Operational Guidelines — Rashtriya Bal Swasthya Karyakram (RBSK), Child Health Screening and Early Intervention Services under NRHM/NHM (2013 and subsequent DEIC operational updates)",
+    "Park's Textbook of Preventive and Social Medicine (K. Park), 27th Edition — National Health Programmes (RBSK)",
+    "Ghai Essential Pediatrics, 10th Edition — Community Pediatrics & National Programmes"
+  ],
+  "doctor_check": [
+    "Slide 2: Replaced '30+ selected conditions' with '29 core + 3 optional conditions' to match MoHFW RBSK operational tables (9 Defects + 5 Deficiencies + 6 Diseases + 9 Delays + 3 state-optional).",
+    "Slide 3: Updated 'skin infections, asthma, dental' to 'skin conditions, RAD, dental caries' per official RBSK terminology (which covers eczema and Reactive Airway Disease).",
+    "Slide 4: Added '+Day 1 home' for HBNC home deliveries and clarified 'Govt/aided schools'.",
+    "Slide 5: Changed DEIC role from 'tertiary surgery' to 'tertiary linkage', as DEIC facilitates free surgery at empaneled tertiary centres.",
+    "Slide 7: Clarified DEIC facilitates Echo, specified therapeutic oral iron dose (3 mg/kg/day elemental iron per AMB/IAP), and removed unconditional travel reimbursement claim for a 4-year-old since transport norms beyond JSSK (0–1 yr) vary by state."
+  ],
+  "slot": "evening",
+  "format": "Concept explained simply, with a worked example or real-life scenario",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
