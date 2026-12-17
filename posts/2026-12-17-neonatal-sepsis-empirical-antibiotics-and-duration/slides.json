@@ -1,0 +1,158 @@
+{
+  "topic": "Neonatal sepsis: empirical antibiotics and duration",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "👶",
+      "title": "Neonatal Sepsis: Empirical Abx & Duration",
+      "subtitle": "A case-based PG guide to NNF, IAP & AAP protocols",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Case: 36-hr-old with lethargy",
+      "subtitle": "NICU admission from postnatal ward",
+      "points": [
+        "Term neonate (37 wk, 2.6 kg) with **poor feeding** and lethargy since 4 hours",
+        "Perinatal history: **Maternal PROM >24 hours**, foul-smelling liquor, no intrapartum Abx",
+        "Vitals: HR 178/min, RR 72/min, temp 36.1°C, **CFT >3 seconds**, mild retractions",
+        "Provisional diagnosis: **Early-onset neonatal sepsis (EOS)** presenting <72 hours"
+      ],
+      "highlight": "Red flag: Hypothermia & tachypnea are often the earliest signs in neonates"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🦠",
+      "title": "EOS vs LOS: Indian NICU Profile",
+      "subtitle": "Early-Onset (<72h) || Late-Onset (≥72h)",
+      "points": [
+        "**Vertical** (maternal genital tract) || **Horizontal** (NICU / community)",
+        "Risk: **PROM >18h**, chorioamnionitis || Risk: **Central lines**, ventilation, LBW",
+        "India (DeNIS): **Klebsiella**, Acinetobacter || India: **Klebsiella**, Staph, CoNS",
+        "West (AAP): **GBS**, E. coli || West: **CoNS**, Staph aureus, E. coli"
+      ],
+      "highlight": "Exam pearl: Gram-negatives (Klebsiella, E. coli) dominate Indian EOS & LOS"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Workup Before Starting Antibiotics",
+      "subtitle": "Never delay Abx in an unstable neonate",
+      "points": [
+        "**Blood culture**: Gold standard; draw ≥1 mL aseptically before first dose",
+        "**Sepsis screen** (2+ positive): TLC <5000, ANC <1800, I:T >0.2, CRP >10 mg/L, μESR >15",
+        "**Lumbar puncture**: Do in all LOS, symptomatic EOS, or positive blood culture",
+        "**Urine culture**: Needed in LOS (>72h), NOT routinely in EOS (<72h)",
+        "**Chest X-ray**: If respiratory distress present to rule out pneumonia"
+      ],
+      "highlight": "Exam pearl: Serial normal sepsis screens have high NPV (~98%), aiding Abx stoppage"
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Empirical Abx: EOS & Community LOS",
+      "subtitle": "NNF India / WHO / AAP first-line regimens",
+      "points": [
+        "First-line EOS: **Ampicillin** 50 mg/kg/dose IV q12h (<7d) + **Gentamicin**",
+        "**Gentamicin** (term): 4–5 mg/kg/dose IV q24h (adjust by GA & postnatal age)",
+        "Suspected meningitis: **Ampicillin** 100 mg/kg/dose IV q8–12h (<7d) + **Cefotaxime**",
+        "**Cefotaxime** dose: 50 mg/kg/dose IV q12h (<7d), q8h (≥7d), q6h in >7d meningitis",
+        "Indian NICUs with high resistance may use **Piperacillin-Tazobactam + Amikacin**"
+      ],
+      "highlight": "Red flag: Avoid Ceftriaxone in neonates (kernicterus & Ca-precipitate risk)"
+    },
+    {
+      "kind": "points",
+      "emoji": "🏥",
+      "title": "Hospital-Acquired LOS & Escalation",
+      "subtitle": "Guided by local NICU antibiogram",
+      "points": [
+        "Gram-negative: **Pip-Tazo** 90–100 mg/kg/dose IV q8–12h + **Amikacin** 15 mg/kg q24h (term)",
+        "ESBL/MDR: **Meropenem** 20 mg/kg/dose IV q12h (<7d, q8h ≥7d); **40 mg/kg** q8h meningitis",
+        "MRSA / CoNS (central line): Add **Vancomycin** 10–15 mg/kg/dose IV q12h (<7d), q8h (≥7d)",
+        "Refractory shock / ELBW: Consider **empirical fluconazole** 12 mg/kg IV q24h (per IDSA)"
+      ],
+      "highlight": "Exam pearl: Narrow spectrum immediately once culture sensitivity is back"
+    },
+    {
+      "kind": "points",
+      "emoji": "⏱️",
+      "title": "Duration of Antibiotic Therapy",
+      "subtitle": "Know exact cut-offs for MD/DNB viva",
+      "points": [
+        "Suspected EOS, **sterile culture**, well child: Stop at **36–48 hours**",
+        "Culture-negative **clinical sepsis** (screen +ve/sick): **5–7 days**",
+        "Culture-positive **bacteremia** (no meningitis): **10–14 days** (14d for Gram-negatives)",
+        "Neonatal **meningitis**: **14 days** (GBS/Listeria) vs **21 days** (Gram-negatives)",
+        "**Osteomyelitis**: **4–6 weeks** IV; **septic arthritis**: **2–3 weeks** IV (Nelson/AAP)"
+      ],
+      "highlight": "Exam pearl: Repeat LP at 48–72h in Gram-negative meningitis to document sterility"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "NICU Sepsis Viva Takeaways",
+      "subtitle": "High-yield rules to remember",
+      "points": [
+        "Always take **≥1 mL blood culture** before starting empirical antibiotics",
+        "Choose **Ampicillin + Gentamicin** (EOS) or **Pip-Tazo + Amikacin** (hospital LOS)",
+        "Stop antibiotics at **36–48 hours** if cultures are sterile and baby is well",
+        "Extend therapy to **21 days** for Gram-negative neonatal meningitis"
+      ],
+      "highlight": "Exam pearl: Antibiotic stewardship prevents MDR sepsis & NEC in preterm neonates"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates before NICU posting",
+        "Comment which NICU topic you want next!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "A lethargic 36-hour-old neonate with maternal PROM — which antibiotic do you start first, and when do you stop? 👶🩺\n\nNeonatal sepsis is a guaranteed MD/DNB viva & NICU emergency. Here is your rapid case-based revision:\n• EOS vs LOS pathogens (Indian DeNIS data vs AAP)\n• Must-do workup & sepsis screen cut-offs\n• Empirical Abx doses for EOS, hospital LOS & meningitis\n• Exact duration rules from 48 hours to 21 days\n\nWhat is the first-line empirical regimen in your NICU for EOS? Drop it below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neonatology",
+    "#neonatalsepsis",
+    "#nicu",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#pediatricresidency",
+    "#medicalpg",
+    "#nnfindia",
+    "#iapguidelines",
+    "#antibioticstewardship",
+    "#medicaleducation",
+    "#pediatrician",
+    "#medstudentindia",
+    "#pgpreparation",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "National Neonatology Forum (NNF) India: Clinical Practice Guidelines on Diagnosis and Management of Neonatal Sepsis (2020)",
+    "AIIMS NICU Protocols (Deorari AK, Paul VK): Neonatal Sepsis",
+    "Nelson Textbook of Pediatrics: Infections of the Neonatal Infant",
+    "AAP Committee on Fetus and Newborn / Red Book: Management of Neonates With Suspected or Proven Early-Onset Bacterial Sepsis",
+    "Investigators of the Delhi Neonatal Infection Study (DeNIS) collaboration, Lancet Global Health 2016",
+    "WHO Pocket Book of Hospital Care for Children, 2nd Edition"
+  ],
+  "doctor_check": [
+    "Slide 4 highlight: Qualified sepsis screen high NPV (~98%) as applying to serial normal screens aiding antibiotic stoppage.",
+    "Slide 5 point 3: Updated neonatal meningitis ampicillin frequency from 'q12h' to 'q8–12h (<7d)' to cover AAP Red Book/Nelson (q8h in term neonates) alongside preterm/AIIMS q12h dosing.",
+    "Slide 6 points 1, 2 & 4: Specified '(term)' for Amikacin 15 mg/kg q24h, clarified Meropenem >=7d q8h and meningitis q8h dosing intervals, and attributed empirical fluconazole (12 mg/kg IV q24h) to IDSA.",
+    "Slide 7 point 5: Separated neonatal osteomyelitis (4–6 weeks IV) from septic arthritis (2–3 weeks IV) per Nelson/AAP instead of grouping both as 4–6 weeks.",
+    "References: Standardized NNF (2020) and Nelson citations."
+  ],
+  "slot": "evening",
+  "format": "Case-based: short case on slide 2, then approach, investigations, management",
+  "theme": "fresh",
+  "ist_date": "2026-12-17"
+}
