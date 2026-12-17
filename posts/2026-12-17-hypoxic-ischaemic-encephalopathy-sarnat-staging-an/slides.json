@@ -1,0 +1,159 @@
+{
+  "topic": "Hypoxic-ischaemic encephalopathy: Sarnat staging and therapeutic hypothermia",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧠",
+      "title": "Term baby, Apgar 4 & seizures: HIE?",
+      "subtitle": "Sarnat staging & therapeutic hypothermia for PG exams",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🚑",
+      "title": "NICU Case: Birth Asphyxia",
+      "subtitle": "Clinical scenario at 2 hours of life",
+      "points": [
+        "**Term neonate** (39 wks, 3.1 kg) via emergency LSCS for placental abruption.",
+        "**Resuscitation**: Apgar 2 at 1 min, 4 at 5 min; required PPV for 4 minutes.",
+        "**Cord ABG**: pH 6.95, base excess **-16 mmol/L** (severe metabolic acidosis).",
+        "**At 2 hrs**: Lethargic, mild hypotonia, weak Moro, constricted pupils, subtle seizures."
+      ],
+      "highlight": "Golden window: Initiate therapeutic hypothermia within 6 hours of birth."
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "Sarnat & Sarnat Clinical Staging",
+      "subtitle": "Bedside neurological grading",
+      "points": [
+        "**Stage 1 (Mild)**: Hyperalert, normal tone, hyperreflexia, dilated pupils, no seizures.",
+        "**Stage 2 (Mod)**: Lethargic, hypotonia, weak Moro, miosis, **focal/multifocal seizures**.",
+        "**Stage 3 (Severe)**: Stupor/coma, flaccid, absent Moro/suck, poor pupils, decerebrate.",
+        "**Autonomic**: Stage 1 sympathetic (tachycardia); Stage 2 parasympathetic (bradycardia).",
+        "**EEG**: Stage 1 normal; Stage 2 low voltage; Stage 3 **burst suppression**/isoelectric."
+      ],
+      "highlight": "Our case = Sarnat Stage 2 (lethargy, hypotonia, miosis, seizures)."
+    },
+    {
+      "kind": "compare",
+      "emoji": "❄️",
+      "title": "Therapeutic Hypothermia Criteria",
+      "subtitle": "Inclusion (AAP / NNF) || Exclusion / Caution",
+      "points": [
+        "**Age ≤6 hrs**, ≥36 wks, ≥1800–2000 g || Age >6 hrs or gestation <36 wks",
+        "**Cord/1h pH ≤7.0** or BE ≤-16 mmol/L || Lethal congenital or chromosomal anomalies",
+        "Or event + **Apgar ≤5** at 10m / PPV ≥10m || Severe uncorrectable bleeding / DIC",
+        "Plus **Sarnat Stage 2 or 3** (or seizures) || **Mild HIE (Stage 1)** – no routine cooling"
+      ],
+      "highlight": "NNF India: Cool only in Level III NICUs with servo-control (HELIX trial caution)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🔬",
+      "title": "Workup & Neuromonitoring",
+      "subtitle": "Baseline labs & imaging",
+      "points": [
+        "**ABG & glucose**: Prevent **hypoglycaemia** (<45 mg/dL) and hypocapnia.",
+        "**Renal, LFT & Ca/Mg**: Screen early for multiorgan dysfunction & AKI.",
+        "**CBC & PT/APTT**: Rule out DIC and thrombocytopenia before cooling.",
+        "**aEEG / continuous EEG**: Detects subclinical seizures & background recovery.",
+        "**Cranial USG** early; **Brain MRI (DWI)** on day 4–7 post-rewarming for prognosis."
+      ],
+      "highlight": "Avoid hyperoxia and hypocapnia—both worsen secondary cerebral injury."
+    },
+    {
+      "kind": "points",
+      "emoji": "🌡️",
+      "title": "Therapeutic Hypothermia Protocol",
+      "subtitle": "Whole-body servo-controlled cooling",
+      "points": [
+        "**Target temp**: Servo-controlled core (rectal/oesophageal) **33.5°C** (33–34°C).",
+        "**Duration**: Maintain for **72 hours**; avoid passive overcooling (<32°C).",
+        "**Rewarming**: Slow controlled rise at **≤0.5°C/hour** over 6–12 hrs to 36.5°C.",
+        "**Sedation**: Low-dose **morphine** or fentanyl if shivering; monitor HR & BP.",
+        "**Adverse effects**: Sinus bradycardia (HR 80–100), thrombocytopenia, PPHN, fat necrosis."
+      ],
+      "highlight": "Never rewarm rapidly (>0.5°C/hr)—risks hypotension, cerebral oedema & seizures."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Supportive Care & Seizures",
+      "subtitle": "Neuroprotective NICU bundle",
+      "points": [
+        "**1st-line AED**: IV **Phenobarbitone** 20 mg/kg over 20 min (max total 40 mg/kg).",
+        "**2nd-line AED**: IV **Levetiracetam** 40–60 mg/kg or **Phenytoin** 20 mg/kg slowly.",
+        "**Fluids**: Restrict to **40–60 mL/kg/day** (D10W) initially for SIADH/AKI risk.",
+        "**Haemodynamics**: Maintain MAP ≥40–45 mmHg; use dopamine/dobutamine if needed.",
+        "**Ventilation**: Keep PaCO2 **35–45 mmHg**; avoid hyperoxia (target SpO2 90–95%)."
+      ],
+      "highlight": "Hypothermia slows hepatic drug clearance—watch for phenobarbitone toxicity."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Prognosis & PG Viva Pearls",
+      "subtitle": "High-yield exam takeaways",
+      "points": [
+        "**Outcomes**: Stage 1 mostly good; Stage 2 ~20–30% NDD; Stage 3 high mortality/CP.",
+        "**MRI patterns**: Basal ganglia/thalamus -> dyskinetic CP; **watershed** -> cognitive.",
+        "**Poor signs**: Stage 3 >7 days, absent suck/swallow at 2 wks, burst suppression.",
+        "**HELIX trial**: Cooling didn't reduce death/NDD in South Asian tertiary NICUs."
+      ],
+      "highlight": "Early cooling (<6h) reduces death or disability in high-income trials (NNT ~7–9)."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your NICU rounds 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share this with your PG batchmates",
+        "Comment which NICU topic you want next",
+        "Save for MD/DNB practicals & viva"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "A term newborn with Apgar 4 at 5 min, cord pH 6.95 & subtle seizures at 2 hours — how fast can you stage and start neuroprotection?\n\nHere is your rapid MD/DNB revision on Hypoxic-Ischaemic Encephalopathy:\n• Bedside Sarnat & Sarnat staging (Stages 1, 2 & 3)\n• Cooling inclusion criteria, 72-hour protocol & slow rewarming\n• Seizure drugs, fluid restriction & MRI prognosis patterns\n• The HELIX trial nuance every Indian PG examiner asks!\n\nWhat is your NICU's go-to 2nd-line drug for neonatal seizures after phenobarbitone — levetiracetam or phenytoin? Drop it below!\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neonatology",
+    "#nicu",
+    "#hie",
+    "#birthasphyxia",
+    "#therapeutichypothermia",
+    "#sarnatstaging",
+    "#neonatalseizures",
+    "#paediatricspg",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#iniss",
+    "#pediatricresidency",
+    "#nnfindia",
+    "#iapediatrics",
+    "#medicaleducation",
+    "#meded",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 22nd Edition (Hypoxic-Ischemic Encephalopathy)",
+    "Cloherty and Stark's Manual of Neonatal Care, 9th Edition (Perinatal Asphyxia & Therapeutic Hypothermia)",
+    "National Neonatology Forum (NNF) India Clinical Practice Guidelines: Management of Perinatal Asphyxia & Therapeutic Hypothermia",
+    "AAP Committee on Fetus and Newborn: Hypothermia and Neonatal Encephalopathy",
+    "Thayyil S et al. Hypothermia for moderate or severe neonatal encephalopathy in low-income and middle-income countries (HELIX trial). Lancet Glob Health. 2021"
+  ],
+  "doctor_check": [
+    "Slide 4: Standardized cooling age to ≤6 hrs and exclusion cut-off to <36 wks to match the ≥36 wks inclusion threshold.",
+    "Slide 7: Clarified IV phenobarbitone ceiling as 'max total 40 mg/kg' to avoid misreading as an extra 40 mg/kg repeat dose, and added 'slowly' for IV phenytoin.",
+    "Slide 8: Softened Stage 1 outcome from '~100% normal' to 'mostly good' (reflecting subtle NDD risk in mild HIE) and adjusted Stage 2 NDD to '~20–30%'.",
+    "Slide 8: Corrected HELIX trial setting from 'LMIC Level II/III NICUs' to 'South Asian tertiary NICUs' for accuracy."
+  ],
+  "slot": "evening",
+  "format": "Case-based: short case on slide 2, then approach, investigations, management",
+  "theme": "sunny",
+  "ist_date": "2026-12-17"
+}
