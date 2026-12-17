@@ -1,0 +1,142 @@
+{
+  "topic": "Dengue: WHO warning signs and fluid management",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🦟",
+      "title": "Dengue Viva: Warning Signs & Fluids",
+      "subtitle": "High-yield WHO & IAP fluid regimens for PG bedside viva & theory",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "Q1: 7 WHO Dengue Warning Signs",
+      "subtitle": "Appear during transition from febrile to critical phase (Days 3-7)",
+      "points": [
+        "**Severe abdominal pain** or persistent tenderness",
+        "**Persistent vomiting** (>=3 episodes/24h or cannot tolerate feeds)",
+        "**Clinical fluid accumulation** (ascites, pleural effusion, GB edema)",
+        "**Mucosal bleed** (epistaxis, gum bleed, melena, or menorrhagia)",
+        "**Lethargy or restlessness** / altered sensorium",
+        "**Hepatomegaly >2 cm** and **rising Hct with rapid platelet drop**"
+      ],
+      "highlight": "Exam pearl: Warning signs herald plasma leakage; admit for monitoring!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Q2: Compensated vs Hypotensive Shock?",
+      "subtitle": "Compensated Shock || Hypotensive (Decompensated) Shock",
+      "points": [
+        "Systolic BP normal || Systolic BP low for age",
+        "Narrow pulse pressure (<=20 mmHg) || Narrow pulse pressure or unrecordable BP",
+        "Tachycardia with feeble pulses || Weak/absent peripheral pulses",
+        "Delayed CFT (>2 seconds) || Cold, clammy extremities, CFT >3s",
+        "Urine output borderline low || Oliguria (<0.5 mL/kg/h) or anuria"
+      ],
+      "highlight": "Tachycardia + narrow pulse pressure (<=20 mmHg) = dengue shock until proven otherwise."
+    },
+    {
+      "kind": "points",
+      "emoji": "💧",
+      "title": "Q3: Fluids for Dengue Warning Signs?",
+      "subtitle": "Group B: admit, isotonic crystalloids (RL or Plasmalyte)",
+      "points": [
+        "Start with **5-7 mL/kg/h** for 1-2 hours; reassess vitals and clinical status",
+        "Reduce to **3-5 mL/kg/h** for 2-4 hours if clinically improving",
+        "Further taper to **2-3 mL/kg/h** for 2-4 hours based on Hct and urine output",
+        "Target **urine output >=1 mL/kg/h** in children (>=0.5 mL/kg/h in adolescents)",
+        "Total IV fluid duration should **not exceed 24-48 hours** in critical phase"
+      ],
+      "highlight": "Never give 0.18% saline or hypotonic fluids; always use isotonic crystalloids."
+    },
+    {
+      "kind": "points",
+      "emoji": "⚡",
+      "title": "Q4: Fluid Plan: Compensated Shock?",
+      "subtitle": "Stepwise resuscitation protocol per WHO guidelines",
+      "points": [
+        "Give **10 mL/kg isotonic crystalloid** bolus over 1 hour",
+        "If improving: taper gradually: **5-7 mL/kg/h** (1-2h) -> 3-5 -> 2-3 mL/kg/h",
+        "If unstable + **rising Hct**: repeat 2nd crystalloid bolus **10 mL/kg** over 1h",
+        "If still unstable after 2nd bolus: switch to **colloid 10-20 mL/kg** over 30-60m",
+        "If unstable + **falling Hct**: suspect occult hemorrhage; give **PRBC 10 mL/kg**"
+      ],
+      "highlight": "Rising Hct + shock = plasma leakage; Falling Hct + shock = occult internal hemorrhage!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Q5: Fluid Plan: Hypotensive Shock?",
+      "subtitle": "Emergency resuscitation pathway for decompensated shock",
+      "points": [
+        "Rapid resuscitation: **20 mL/kg isotonic crystalloid** bolus over 15 minutes",
+        "If improves: give **10 mL/kg/h** for 1h, then step down fluids gradually",
+        "If shock persists: repeat **crystalloid 20 mL/kg** or **colloid 10-20 mL/kg**",
+        "Check **ABG, Ca2+, glucose**: aggressively correct acidosis & hypocalcemia",
+        "Refractory shock despite adequate fluids: initiate **vasoactive inotropes**"
+      ],
+      "highlight": "Avoid overzealous fluid boluses once vitals stabilise to prevent pulmonary edema."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Q6: When Do You Stop IV Fluids?",
+      "subtitle": "Recognising recovery phase is critical to prevent fluid overload",
+      "points": [
+        "Completion of **24-48 hours** of the critical (plasma leak) phase",
+        "Stable vitals with **normal pulse pressure** and warm extremities",
+        "Hct stable or falling with a **rising platelet count** (>50,000/uL)",
+        "Return of appetite and appearance of **convalescent rash** (isles of white)"
+      ],
+      "highlight": "Exam pearl: Diuresis + stable vitals = STOP IV fluids immediately; switch to enteral."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates & interns",
+        "Save for quick reference during emergency postings",
+        "Comment what topic you want next!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Dengue fluid management is one of the most frequently asked viva topics and bedside emergency skills for every paediatric PG resident.\n\nThe secret lies in recognising WHO warning signs early, distinguishing compensated from hypotensive shock, and knowing exactly when to step down or STOP fluids.\n\nKey viva highlights:\n- 7 warning signs indicate ongoing plasma leakage\n- Always use isotonic crystalloids (Ringer's Lactate / Plasmalyte), never hypotonic solutions\n- Rising Hct with worsening vitals indicates plasma leakage; falling Hct indicates internal bleeding requiring PRBCs\n- Stop fluids once the critical 24-48h window passes and diuresis sets in\n\nWhat is your go-to inotrope in fluid-refractory dengue shock? Drop your thoughts below!\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#dengue",
+    "#denguefever",
+    "#severedengue",
+    "#picu",
+    "#pediatricemergency",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#pediatricresident",
+    "#whoguidelines",
+    "#fluidmanagement",
+    "#clinicalpediatrics",
+    "#pediatricviva"
+  ],
+  "references": [
+    "WHO Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever (Revised and Expanded Edition, 2011)",
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter on Dengue Fever)",
+    "IAP Standard Treatment Guidelines: Dengue Fever in Children (2022)"
+  ],
+  "doctor_check": [
+    "Combined warning signs hepatomegaly and lab changes into point 6 on Slide 2 to adhere to the 3-6 points limit.",
+    "Shortened cover subtitle from 73 to 64 chars to stay strictly within the <=70 chars rule.",
+    "Shortened Slide 3 highlight to 86 chars to respect the <=90 chars limit.",
+    "Verified isotonic crystalloid tapering steps (5-7 -> 3-5 -> 2-3 mL/kg/h) and shock bolus regimens (10 mL/kg/1h for compensated, 20 mL/kg/15m for hypotensive) against WHO 2011 & IAP 2022 guidelines."
+  ],
+  "slot": "evening",
+  "format": "Viva questions with crisp model answers",
+  "theme": "fresh",
+  "ist_date": "2026-12-17"
+}
