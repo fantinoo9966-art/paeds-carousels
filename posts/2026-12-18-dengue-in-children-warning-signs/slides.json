@@ -1,0 +1,162 @@
+{
+  "topic": "Dengue in children: warning signs",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🦟",
+      "title": "Dengue Warning Signs: Exam PYQs",
+      "subtitle": "High-yield WHO/IAP one-liners for NEET-PG & INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "The Critical Phase Trap",
+      "subtitle": "When do warning signs appear?",
+      "points": [
+        "Warning signs appear at **defervescence** (days 3–7 of illness).",
+        "Driven by **plasma leakage** & endothelial dysfunction, not viral load.",
+        "**Afebrile + worsening child** = classic dengue shock exam trap!",
+        "Critical phase lasts **24–48 hours**; timely fluids save lives."
+      ],
+      "highlight": "Exam Pearl: Fever drops, platelets drop, hematocrit rises = Critical Phase!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "HARMFUL",
+      "subtitle": "7 WHO Warning Signs (Admit immediately)",
+      "points": [
+        "H - **Hematocrit rise** with rapid platelet count drop",
+        "A - **Abdominal pain** or tenderness",
+        "R - **Restlessness** or lethargy",
+        "M - **Mucosal bleeding** (epistaxis, gums)",
+        "F - **Fluid accumulation** (ascites, pleural effusion)",
+        "U - **Unrelenting** (persistent) vomiting",
+        "L - **Liver enlargement** > 2 cm below costal margin"
+      ],
+      "highlight": "Even ONE warning sign mandates inpatient care (WHO Group B)."
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "Lab & Clinical PYQ Cut-offs",
+      "subtitle": "Numbers tested every year",
+      "points": [
+        "Hepatomegaly **> 2 cm** below costal margin is a key warning sign.",
+        "**HCT rise ≥ 20%** from baseline signals significant plasma leakage.",
+        "**Platelets ≤ 1,00,000/mm³** & rapid fall precede plasma leakage.",
+        "Narrow pulse pressure **≤ 20 mmHg** defines compensated dengue shock.",
+        "Tachycardia + **CRT > 2 sec** marks early shock; **hypotension** is late."
+      ],
+      "highlight": "Exam Pearl: Narrow pulse pressure (≤20 mmHg) precedes hypotension!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Compensated vs Hypotensive Shock",
+      "subtitle": "Compensated Shock || Hypotensive Shock",
+      "points": [
+        "Pulse pressure ≤ 20 mmHg || SBP < 5th centile for age",
+        "Normal systolic BP || Unrecordable or very low BP",
+        "CRT > 2 sec, cool limbs || Cold clammy skin, feeble pulse",
+        "Tachycardia & tachypnea || Severe tachycardia; late bradycardia",
+        "Initial IV: 5–10 mL/kg/hr || IV bolus: 20 mL/kg over 15 min"
+      ],
+      "highlight": "Start isotonic crystalloids (RL/NS); colloids if shock persists."
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Severe Dengue: Red Flags",
+      "subtitle": "WHO Group C emergencies",
+      "points": [
+        "**Severe plasma leakage**: shock (DSS) or fluid with dyspnoea.",
+        "**Severe bleeding**: hematemesis, melena, or need for PRBC.",
+        "**Severe organ injury**: AST or ALT **≥ 1000 U/L** (hepatitis).",
+        "CNS: **impaired consciousness**; **myocarditis**, or **AKI**.",
+        "Shock + **falling HCT** = occult internal bleed (give PRBC!)."
+      ],
+      "highlight": "Red Flag: Shock + falling hematocrit = hidden bleed, NOT recovery!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Management & Exam Traps",
+      "subtitle": "High-yield clinical dos & don'ts",
+      "points": [
+        "Avoid **NSAIDs & aspirin** (risk of GI bleed & Reye syndrome).",
+        "Give **paracetamol** (10–15 mg/kg/dose PO q6h) for fever.",
+        "No routine **prophylactic platelets** without bleeding (per WHO).",
+        "Calculate fluid volume using **ideal body weight** in obese kids.",
+        "Taper/stop IV fluids at **recovery** to avoid pulmonary edema."
+      ],
+      "highlight": "Watch for fluid overload in recovery phase as fluid reabsorbs!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Summary",
+      "subtitle": "Last-minute NEET-PG / INI-CET revision",
+      "points": [
+        "Warning signs appear at **defervescence** (days 3–7); admit early.",
+        "Rising **HCT** + falling **platelets** = active plasma leakage.",
+        "Tachycardia, **CRT > 2 s** & **PP ≤ 20 mmHg** precede hypotension.",
+        "Shock + **falling HCT** = hidden haemorrhage; transfuse PRBC."
+      ],
+      "highlight": "Exam Pearl: Treat the patient & hematocrit, NOT the platelet count!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates & study group",
+        "Comment the next topic you want covered!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Fever is dropping in a child with dengue—time to relax? THINK AGAIN! 🚨\n\nDefervescence (days 3–7) is actually when the deadly Critical Phase begins.\nHere are the highest-yield NEET-PG & INI-CET one-liners on Dengue warning signs:\n• All 7 WHO warning signs (HARMFUL mnemonic)\n• Compensated vs hypotensive shock cut-offs & fluid rates\n• Classic exam traps like shock + falling hematocrit\n\nQuick PYQ check: Which BP change appears FIRST in pediatric dengue shock—narrow pulse pressure or hypotension? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#mbbs",
+    "#dengue",
+    "#denguefever",
+    "#paediatrics",
+    "#medicalstudent",
+    "#meded",
+    "#neetpgpreparation",
+    "#pediatricresident",
+    "#medicalnotes",
+    "#examrevision",
+    "#clinicalpearls",
+    "#warningsigns",
+    "#dengueshock",
+    "#indianmedicalstudent",
+    "#doctorslife",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "World Health Organization (WHO). Dengue: Guidelines for Diagnosis, Treatment, Prevention and Control. 2009.",
+    "National Vector Borne Disease Control Programme (NVBDCP), India. National Guidelines for Clinical Management of Dengue Fever.",
+    "Nelson Textbook of Pediatrics, 21st Edition."
+  ],
+  "doctor_check": [
+    "Slide 4: Updated platelet point to '≤ 1,00,000/mm³ & rapid fall precede plasma leakage' to align WHO 2009 and NVBDCP/WHO 1997 terminology.",
+    "Slide 5: Changed 'IV bolus: 5–10 mL/kg/hr' to 'Initial IV: 5–10 mL/kg/hr' (1-hour infusion, not a rapid bolus) and clarified hypotensive shock heart rate as 'Severe tachycardia; late bradycardia'.",
+    "Slide 6: Separated AKI from cardiac involvement ('CNS: impaired consciousness; myocarditis, or AKI').",
+    "Slide 7: Qualified routine prophylactic platelet avoidance with '(per WHO)' since NVBDCP allows consideration at <10,000/mm³.",
+    "Slide 8 & Caption: Clarified that tachycardia, CRT > 2 s, and PP ≤ 20 mmHg precede hypotension (rather than calling PP ≤ 20 mmHg the single earliest shock sign) and refined the caption question accordingly.",
+    "References: Removed unverified parenthetical chapter/guideline subtitles from Nelson and IAP references."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "notebook",
+  "ist_date": "2026-12-18"
+}
