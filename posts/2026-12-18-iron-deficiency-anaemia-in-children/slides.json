@@ -1,0 +1,138 @@
+{
+  "topic": "Iron deficiency anaemia in children",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🩸",
+      "title": "Red flags in paediatric iron deficiency",
+      "subtitle": "Must-not-miss signs, labs & traps for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Clinical red flags to catch early",
+      "subtitle": "Don't wait for severe pallor",
+      "points": [
+        "**Pica / pagophagia** (ice craving) — classic early clue before severe anaemia",
+        "**Breath-holding spells** (cyanotic/pallid) — screen every child for IDA",
+        "**Neurodevelopmental delay** & irritability — may persist even after correction",
+        "**Cow's milk >700 mL/day** (24 oz) — occult GI blood loss + poor iron intake",
+        "**Koilonychia & angular stomatitis** — late epithelial signs of chronicity"
+      ],
+      "highlight": "Red flag: Resting tachycardia, gallop or CCF means urgent transfusion review"
+    },
+    {
+      "kind": "points",
+      "emoji": "🔍",
+      "title": "Red flags for non-dietary IDA",
+      "subtitle": "Look beyond poor intake",
+      "points": [
+        "Age **<6 months in term** infants — suggests perinatal blood loss or low stores",
+        "**Refractory IDA** despite adherent oral iron — think celiac, H. pylori, IBD",
+        "**Melena, haematochezia** or hookworm — rule out chronic GI bleeding",
+        "**Faltering growth** or chronic diarrhoea — screen tTG-IgA for celiac disease"
+      ],
+      "highlight": "Exam pearl: Screen all toddlers for IDA at 12 months per AAP guidelines"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "WHO Hb cut-offs & lab traps",
+      "subtitle": "Spot the false negatives",
+      "points": [
+        "WHO anaemia: **Hb <11 g/dL** (6–59 mo), <11.5 g/dL (5–11 y), <12 g/dL (12–14 y)",
+        "Serum **ferritin <12 ng/mL** (<15 if ≥5 y) is most specific in healthy children",
+        "Trap: Ferritin is an **acute phase reactant** — normal doesn't rule out IDA in infection",
+        "Early **RDW >14.5%** + Mentzer index **(MCV/RBC) >13** favours IDA"
+      ],
+      "highlight": "Red flag: Always check CRP/ESR with ferritin if the child is febrile/ill"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "IDA vs Thalassaemia trait",
+      "subtitle": "Iron deficiency || Beta-thal trait",
+      "points": [
+        "**Mentzer index >13** || **Mentzer index <13**",
+        "**RDW elevated** (anisocytosis) || **RDW normal**",
+        "**RBC count low** || **RBC count normal/high**",
+        "**Ferritin low**, TIBC high || **Ferritin normal**, HbA2 >3.5%"
+      ],
+      "highlight": "Exam pearl: Coexistent IDA can falsely lower HbA2 — treat IDA before HPLC"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Treatment & response checkpoints",
+      "subtitle": "IAP / Nelson standard dosing",
+      "points": [
+        "Oral **elemental iron 3–6 mg/kg/day** OD or divided (with vitamin C, away from milk)",
+        "**Reticulocyte peak at 5–10 days** — earliest lab sign of response",
+        "Hb should rise **≥1 g/dL by 4 weeks**; failure = red flag for non-adherence/wrong Dx",
+        "Continue iron for **2–3 months after** Hb normalises to replenish marrow stores"
+      ],
+      "highlight": "Red flag: Avoid routine PRBC transfusion unless CCF or haemodynamic instability"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Must-not-miss exam takeaways",
+      "subtitle": "High-yield revision checklist",
+      "points": [
+        "**First sign** of deficiency: ↓ ferritin (stores); **earliest smear/CBC**: ↑ RDW",
+        "**Breath-holding spells** + **pica** + excess **cow's milk** = classic vignette",
+        "**Hb rise <1 g/dL at 4 wk** despite compliance → evaluate for malabsorption/thalassaemia"
+      ],
+      "highlight": "Exam pearl: Ferritin is best single test; bone marrow iron stain is gold standard"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share this with your MBBS / PG study group",
+        "Comment which haematology topic you want next"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Iron deficiency anaemia is the most common nutritional deficiency in children — yet classic red flags and lab traps still trip students up in exams and wards.\n\nSwipe through for:\n- Early clinical red flags (beyond pallor)\n- When to suspect non-dietary / refractory IDA\n- WHO Hb cut-offs & why normal ferritin can mislead you\n- IDA vs beta-thalassaemia trait (PYQ favourite)\n- Standard oral iron dosing & 4-week response checkpoints\n\nWhich clinical clue shows up most often in your NEET-PG / INI-CET mocks — pica, breath-holding spells, or Mentzer index? Comment below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#mbbsstudent",
+    "#medicalstudent",
+    "#fmge",
+    "#nextpg",
+    "#pediatrichematology",
+    "#irondeficiencyanemia",
+    "#anemia",
+    "#pediatricsmadesimple",
+    "#meded",
+    "#neetpgpreparation",
+    "#medschool",
+    "#pgaspirant",
+    "#highyield",
+    "#clinicalpearls",
+    "#redflags"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter on Iron-Deficiency Anemia)",
+    "Indian Academy of Pediatrics (IAP) Standard Treatment Guidelines: Iron Deficiency Anemia in Children",
+    "WHO Guidelines on Haemoglobin Cutoffs to Define Anaemia in Individuals and Populations",
+    "American Academy of Pediatrics (AAP) Clinical Report: Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children"
+  ],
+  "doctor_check": [
+    "No changes needed. Verified all standard metrics against Nelson 21st ed, IAP guidelines, and WHO: elemental iron dose (3–6 mg/kg/day), reticulocyte peak (5–10 days), 4-week Hb rise (≥1 g/dL), continuation duration (2–3 months post-normalisation), WHO cut-offs (<11, <11.5, <12 g/dL), ferritin cut-offs (<12 and <15 ng/mL), Mentzer index threshold (>13 vs <13), and milk limit (>700 mL/day)."
+  ],
+  "slot": "morning",
+  "format": "Red flags and must-not-miss signs",
+  "theme": "notebook",
+  "ist_date": "2026-12-18"
+}
