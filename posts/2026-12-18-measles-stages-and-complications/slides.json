@@ -1,0 +1,161 @@
+{
+  "topic": "Measles: stages and complications",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🔴",
+      "title": "Measles: Rapid-Fire PYQ Revision",
+      "subtitle": "Stages, Koplik spots & complications for NEET-PG / INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🦠",
+      "title": "Virology & Incubation Period",
+      "subtitle": "High-yield transmission facts",
+      "points": [
+        "Caused by **Morbillivirus** (ssRNA Paramyxovirus); single serotype.",
+        "Secondary attack rate is **>90%** in susceptible household contacts.",
+        "Incubation period: **8–12 days** to prodrome (~14 days to rash).",
+        "Infective period: **4 days before** to **4 days after** rash onset."
+      ],
+      "highlight": "Exam pearl: No carrier state exists; humans are the only natural host."
+    },
+    {
+      "kind": "points",
+      "emoji": "🤒",
+      "title": "Stage 1: Prodromal (Catarrhal)",
+      "subtitle": "Lasts 3–4 days before rash",
+      "points": [
+        "Classic **3 Cs**: Cough, Coryza (profuse) & Conjunctivitis + high fever.",
+        "**Koplik spots**: grey-white grains on erythematous buccal mucosa.",
+        "Site of Koplik spots: opposite **lower 2nd molars**; pathognomonic.",
+        "Appear **1–2 days before** rash and fade rapidly after rash onset.",
+        "Histology shows **Warthin-Finkeldey** multinucleated giant cells."
+      ],
+      "highlight": "Exam pearl: Koplik spots appear in prodrome & vanish as rash spreads."
+    },
+    {
+      "kind": "points",
+      "emoji": "🌡️",
+      "title": "Stage 2 & 3: Exanthem & Recovery",
+      "subtitle": "Classic rash progression",
+      "points": [
+        "Erythematous **maculopapular rash** begins behind ears & hairline.",
+        "Spreads **cephalocaudally** (face → trunk → limbs) over 3 days.",
+        "Lesions **coalesce** on face/upper trunk; fever peaks with rash.",
+        "Fades in **same order**, leaving brownish staining & fine desquamation."
+      ],
+      "highlight": "Red flag: Fever persisting >3–4 days after rash signals a complication."
+    },
+    {
+      "kind": "points",
+      "emoji": "🫁",
+      "title": "Systemic Complications (PYQs)",
+      "subtitle": "Know the 'Most Common' traps",
+      "points": [
+        "**Acute otitis media** is the most common complication overall.",
+        "**Pneumonia** is the most common cause of measles-related death.",
+        "**Hecht giant cell pneumonia** occurs in immunocompromised children.",
+        "Precipitates **Vitamin A deficiency**, leading to keratomalacia.",
+        "Causes **transient anergy** (false-negative Mantoux) for 4–6 weeks."
+      ],
+      "highlight": "Exam pearl: Leading cause of vaccine-preventable blindness in children."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🧠",
+      "title": "CNS Complications: Early vs Late",
+      "subtitle": "Acute Encephalitis || SSPE (Late)",
+      "points": [
+        "Timing: **Within 1 week** of rash || **7–10 years** post-infection",
+        "Risk: **~1 in 1,000** cases || **Rare** (highest if infected <2 yrs)",
+        "Cause: **Immune-mediated** demyelination || Persistent **defective virus**",
+        "Signs: Fever, seizures, coma || **Myoclonic jerks** & regression",
+        "Key test: CSF pleocytosis; ~15% fatal || **Radermecker EEG**; 100% fatal"
+      ],
+      "highlight": "Exam pearl: High anti-measles IgG in CSF is diagnostic of SSPE."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Vitamin A & PEP (WHO/IAP)",
+      "subtitle": "Exact doses for exams",
+      "points": [
+        "Vit A (Day 1 & 2): **50,000 IU** PO (<6 mo); **100,000 IU** PO (6–11 mo).",
+        "Vit A (Day 1 & 2): **200,000 IU** PO (≥12 mo); repeat at 2–4 wks if eye signs.",
+        "PEP Vaccine: **Measles/MMR** within **72 hours** of exposure (≥6 mo age).",
+        "PEP Immunoglobulin: **0.5 mL/kg IM** (max 15 mL) within **6 days**."
+      ],
+      "highlight": "Exam pearl: Give IG to <6 mo, pregnant & immunocompromised contacts."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Summary",
+      "subtitle": "Last-minute rapid recall",
+      "points": [
+        "**Koplik spots** (opposite lower 2nd molars) = pathognomonic prodrome.",
+        "MC complication = **Otitis media**; MC cause of death = **Pneumonia**.",
+        "**Vitamin A** reduces measles morbidity & mortality significantly."
+      ],
+      "highlight": "Infective 4d before to 4d after rash; rash spreads behind ears down."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your NEET-PG / INI-CET batchmates",
+        "Comment the next infectious disease topic you want!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Measles is a guaranteed 1-2 questions in every NEET-PG & INI-CET paper—don't lose marks on the timelines or numbers!\n\nHere is a crisp, rapid-fire revision covering:\n- Exact infectivity & incubation windows\n- Prodromal vs exanthematous stage clues (Koplik spots & rash spread)\n- Most common complications vs most common cause of death\n- Early vs late CNS sequelae (Acute encephalitis vs SSPE)\n- WHO/IAP Vitamin A doses & post-exposure prophylaxis cut-offs\n\nQuick PYQ check: Which classic EEG pattern is seen in SSPE? Drop your answer below!\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#measles",
+    "#paediatrics",
+    "#medicalstudent",
+    "#neetpgpreparation",
+    "#inicetpreparation",
+    "#fmge",
+    "#nextexam",
+    "#pediatricinfectiousdisease",
+    "#koplikspots",
+    "#sspe",
+    "#vitamina",
+    "#medicalnotes",
+    "#highyield",
+    "#pyq",
+    "#indianmedicalstudent",
+    "#medschool"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st/22nd Edition (Chapter on Measles)",
+    "WHO Guidelines for the Prevention, Surveillance and Control of Measles",
+    "IAP Textbook of Pediatrics & IAP Advisory Committee on Vaccines and Immunization Practices (ACVIP) Guidelines"
+  ],
+  "doctor_check": [
+    "Secondary attack rate: >90% in susceptible household contacts.",
+    "Incubation period: 8–12 days to prodrome, ~14 days to rash onset.",
+    "Infective period: 4 days before to 4 days after rash onset.",
+    "Prodrome duration: 3–4 days; Koplik spots appear 1–2 days before rash and fade after rash onset.",
+    "Post-measles anergy (false-negative Mantoux): lasts 4–6 weeks.",
+    "Acute encephalitis incidence: ~1 in 1,000 cases; ~15% mortality; onset within 1 week of rash.",
+    "SSPE timing: 7–10 years post-infection.",
+    "Vitamin A (WHO/IAP) oral doses on Day 1 and Day 2: 50,000 IU (<6 months), 100,000 IU (6–11 months), 200,000 IU (>=12 months); 3rd dose at 2–4 weeks if ophthalmologic signs of deficiency are present.",
+    "PEP Vaccine: Measles/MMR within 72 hours of exposure (for eligible contacts >=6 months; note IAP/National UIP nuances on MR vs MMR).",
+    "PEP Immunoglobulin: IM IG 0.5 mL/kg (max 15 mL) within 6 days of exposure (note: Nelson/AAP also specify IVIG 400 mg/kg for severely immunocompromised or pregnant contacts without evidence of immunity—verify local availability of IM IG vs IVIG)."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "pastel",
+  "ist_date": "2026-12-18"
+}
