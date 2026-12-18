@@ -1,0 +1,8 @@
+{
+  "slot": "reel_morning",
+  "thumb_ms": 2000,
+  "source": "Diaper Rash Reel - Parents.mp4",
+  "script": "reels/scripts/parents/08-diaper-rash.json",
+  "auto_script": false,
+  "queued_at": "2026-12-18T23:58:03"
+}
