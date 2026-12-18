@@ -1,0 +1,138 @@
+{
+  "topic": "Down syndrome: features and associations",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧬",
+      "title": "Down Syndrome: High-Yield Revision",
+      "subtitle": "Dysmorphic signs, cardiac defects & key associations for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Neonatal Dysmorphic Hallmarks",
+      "subtitle": "Hallmark clinical signs in newborns",
+      "points": [
+        "**Marked hypotonia** and poor Moro reflex: hallmark neonatal signs (~80%)",
+        "**Excess nuchal skin** folds and flattened facial profile/occiput",
+        "**Upslanting palpebral fissures** with prominent bilateral epicanthal folds",
+        "**Brushfield spots**: pale speckles along the outer periphery of the iris",
+        "**Single transverse palmar crease** (simian crease) & wide **sandal gap**"
+      ],
+      "highlight": "Marked hypotonia + excess nuchal skin in a neonate warrants karyotyping."
+    },
+    {
+      "kind": "points",
+      "emoji": "❤️",
+      "title": "Cardiac & Structural Lesions",
+      "subtitle": "40-50% have congenital heart disease",
+      "points": [
+        "**AV septal defect (AVSD)**: most common cardiac lesion (~40-45%)",
+        "**Ventricular septal defect (VSD)**: second most common lesion (~35%)",
+        "**Mandatory echocardiogram** for all newborns in the 1st month (AAP)",
+        "**Early pulmonary hypertension** develops rapidly; early repair is crucial"
+      ],
+      "highlight": "Echo is mandatory in every newborn with Down syndrome, even without a murmur!"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "GI & Endocrine Associations",
+      "subtitle": "Critical gastrointestinal and hormonal risks",
+      "points": [
+        "**Duodenal atresia**: bilious emesis; double-bubble sign on abdominal X-ray",
+        "**Hirschsprung disease** & imperforate anus: watch for delayed meconium",
+        "**Hypothyroidism**: screen TSH at birth, 6 mo, 12 mo & **annually** (AAP)",
+        "**Celiac disease**: higher risk; test **tTG-IgA + total IgA** if symptomatic"
+      ],
+      "highlight": "Double-bubble sign on X-ray + Down syndrome = Duodenal atresia until ruled out."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩸",
+      "title": "Hematology & Ortho Red Flags",
+      "subtitle": "Malignancy and spine instability risks",
+      "points": [
+        "**Transient myeloproliferative disorder**: resolves spontaneously; **GATA1**",
+        "**AML-M7 (megakaryoblastic)**: peak incidence in early childhood (**<4 yrs**)",
+        "**Acute lymphoblastic leukemia (ALL)**: predominates in children **>4 yrs**",
+        "**Atlantoaxial instability (AAI)**: lax transverse ligament; cord risk"
+      ],
+      "highlight": "Gait change, neck pain, or hyperreflexia? Urgent eval + neutral C-spine X-ray!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "📊",
+      "title": "Down Syndrome: Genetics Breakdown",
+      "subtitle": "Variant || Key Exam Fact",
+      "points": [
+        "Free Trisomy 21 (95%) || Mostly maternal meiosis I; ~1% recurrence (<35 yrs)",
+        "Robertsonian Translocation (4%) || Usually rob(14;21); maternal risk ~10-15%",
+        "Balanced rob(21;21) || 100% risk of Down syndrome in liveborn offspring",
+        "Mosaicism (1%) || Post-zygotic mitotic nondisjunction; milder phenotype"
+      ],
+      "highlight": "Balanced rob(21;21) carrier has 100% recurrence in liveborn offspring!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "💡",
+      "title": "NEET-PG / INI-CET Pearls",
+      "subtitle": "Quick revision pearls to lock in",
+      "points": [
+        "**Early-onset Alzheimer** (**APP gene**): neuropathology develops by ~40 yrs",
+        "**Congenital heart disease** is the #1 cause of early childhood mortality",
+        "**Annual thyroid screening** is mandatory even in asymptomatic patients"
+      ],
+      "highlight": "Quadruple screen in Trisomy 21: ↓AFP, ↓uE3, ↑hCG, ↑Inhibin A!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Save this post for your high-yield genetics revision",
+        "Share with your clinical posting and NEET-PG batchmates",
+        "Comment below: which syndrome should we cover next?"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Down syndrome (Trisomy 21) is one of the most frequently tested genetics topics in NEET-PG, INI-CET, and MBBS viva.\n\nFrom hallmark neonatal features like hypotonia and Brushfield spots, to structural cardiac lesions like AVSD, these points repeat across exam question banks.\n\nKey reminders:\n- AV septal defect (AVSD) is the #1 congenital heart lesion, followed by VSD.\n- Always order an echocardiogram in the newborn period and follow serial thyroid screening (birth, 6 mo, 12 mo, then annually).\n- Watch out for transient myeloproliferative disorder (GATA1 mutation) and AML-M7 in early childhood (<4 years).\n\nWhat other genetic condition do you want broken down next?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#downsyndrome",
+    "#trisomy21",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#pediatricgenetics",
+    "#pediatriccardiology",
+    "#medstudentindia",
+    "#fmge",
+    "#neetpgpreparation",
+    "#highyieldnotes",
+    "#medicalnotes",
+    "#paediatricsresident",
+    "#nextpg"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chromosomal Clinical Abnormalities: Trisomy 21)",
+    "AAP Clinical Report: Health Supervision for Children and Adolescents With Down Syndrome (Pediatrics, 2022)",
+    "IAP Textbook of Pediatrics, 7th Edition"
+  ],
+  "doctor_check": [
+    "Slide 2: Changed 'most consistent early neonatal sign' for hypotonia to 'hallmark neonatal signs (~80%)' (flat facial profile is ~90% in Hall's criteria) and corrected 'sandalgap' to 'sandal gap'.",
+    "Slide 3: Specified AVSD (~40-45%) and AAP timing for newborn echocardiogram (within the 1st month of life).",
+    "Slide 4: Updated hypothyroidism screening to birth, 6 mo, 12 mo, and annually per AAP 2022; corrected celiac screening to symptomatic testing only (tTG-IgA + total IgA) rather than routine screening >2 years.",
+    "Slide 5: Refined AML-M7 peak age to <4 years (ALL predominates >4 years) and specified urgent evaluation + neutral cervical spine radiograph for symptomatic AAI.",
+    "Slide 6: Qualified free trisomy 21 recurrence (~1% for maternal age <35 yrs) and rob(21;21) 100% risk in liveborn offspring.",
+    "Slide 7: Clarified Alzheimer neuropathology by ~40 years (clinical dementia develops later) and added quadruple screen highlight pearl."
+  ],
+  "slot": "morning",
+  "format": "Red flags and must-not-miss signs",
+  "theme": "sunset",
+  "ist_date": "2026-12-18"
+}
