@@ -34,7 +34,7 @@ def pending(slot: str) -> Path | None:
         return None
     for d in sorted(p for p in REELS.iterdir() if p.is_dir() and not p.name.startswith("_")):
         meta = d / "reel.json"
-        if not meta.exists() or (d / "published.json").exists():
+        if not meta.exists() or (d / "published.json").exists() or (d / "delivered.json").exists():
             continue
         try:
             if json.loads(meta.read_text(encoding="utf-8")).get("slot") == slot:

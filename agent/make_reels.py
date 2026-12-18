@@ -33,7 +33,7 @@ def git(*args, cwd=ROOT, check=True):
 def waiting(aud: str) -> int:
     n = 0
     for meta in REELS.glob("*/reel.json"):
-        if meta.parent.name.startswith("_") or (meta.parent / "published.json").exists():
+        if meta.parent.name.startswith("_") or (meta.parent / "published.json").exists() or (meta.parent / "delivered.json").exists():
             continue
         if json.loads(meta.read_text(encoding="utf-8")).get("slot") == SLOT[aud]:
             n += 1

@@ -1,5 +1,7 @@
 name: Auto post (1 carousel + 1 reel daily)
 
+# 19 Dec 2026: MANUAL_MODE in agent/due.py is on: this only MAKES one carousel a day; nothing is uploaded.
+
 # Fully automatic: writes, fact-checks, designs and posts with no approval step.
 # Posting times (IST): 10:30 one carousel (MBBS / PG on alternate days), 18:30 one Reel. No Drug of the Day.
 # Reels are finished videos queued in reels/ (see agent/publish_reel.py); a Reel slot is skipped if none is waiting.
@@ -68,6 +70,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           SLOT: ${{ steps.slot.outputs.slot }}
         run: |
+          if python3 -c "import sys; sys.path.insert(0, 'agent'); import due; sys.exit(0 if due.MANUAL_MODE else 1)"; then
+            echo "Manual mode: made only, not uploaded (the user posts by hand)"; exit 0
+          fi
           pip install requests
           git config user.name "carousel-bot"
           git config user.email "carousel-bot@users.noreply.github.com"
@@ -145,6 +150,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           SLUG: ${{ steps.gen.outputs.slug }}
         run: |
+          if python3 -c "import sys; sys.path.insert(0, 'agent'); import due; sys.exit(0 if due.MANUAL_MODE else 1)"; then
+            echo "Manual mode: made only, not uploaded (the user posts by hand)"; exit 0
+          fi
           python agent/publish.py "posts/$SLUG"
           git add "posts/$SLUG/published.json"
           git commit -m "Published $SLUG"

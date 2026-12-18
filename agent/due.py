@@ -24,6 +24,11 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 # ---------------- Schedule (24 Nov 2026, user: "1 carousel and one reel per day", no Drug of the Day) ----------------
 # One carousel a day at CAROUSEL_TIME: MBBS ("morning" slot, notebook style) and PG ("evening" slot) on alternate days.
 # One Reel a day at REEL_TIME: Parents and PG Reels on alternate days (falls back to the other if none is waiting).
+# MANUAL_MODE (user, 19 Dec 2026: "just make videos and carousels, I will upload manually"):
+# the robot only MAKES one carousel a day (never uploads, never retries) and Reels stay queued until the user
+# collects them with tools/get_todays_posts.py (Desktop button "Get today's posts").
+MANUAL_MODE = True
+
 CAROUSEL_TIME = (10, 30)
 REEL_TIME = (18, 30)
 MIN_GAP_MINUTES = 240    # never post within 4 hours of the last post
@@ -100,10 +105,26 @@ def reel_due(slot: str, today: str) -> bool:
             and publish_reel.failures_today(reel, today) < 2)
 
 
+def made_today(today: str) -> bool:
+    """Manual mode: a carousel was already MADE today (posted or not)."""
+    for f in POSTS.glob("*/slides.json"):
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if data.get("slot") in ("morning", "evening") and data.get("ist_date") == today:
+            return True
+    return False
+
+
 def due(now: datetime.datetime | None = None) -> str:
     now = now or datetime.datetime.now(IST)
     today = now.date().isoformat()
     minutes = now.hour * 60 + now.minute
+    if MANUAL_MODE:  # make one carousel a day; Reels are collected by hand
+        if minutes >= CAROUSEL_TIME[0] * 60 + CAROUSEL_TIME[1] and not made_today(today):
+            return carousel_slot(now.date())
+        return ""
     if not (NO_POST_BEFORE[0] * 60 + NO_POST_BEFORE[1] <= minutes < NO_POST_AFTER[0] * 60 + NO_POST_AFTER[1]):
         return ""  # night time: never post
     if minutes_since_last_post(now) < MIN_GAP_MINUTES:
