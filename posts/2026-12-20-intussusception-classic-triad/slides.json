@@ -1,0 +1,125 @@
+{
+  "topic": "Intussusception: classic triad",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🌀",
+      "title": "Intussusception High-Yield Notes",
+      "subtitle": "Classic Triad, Diagnostic Signs & Exam Pearls for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Basics & Epidemiology",
+      "subtitle": "High-yield demographics & etiology",
+      "points": [
+        "**Most common cause** of intestinal obstruction in infants (6-36 mo).",
+        "**Ileocolic region** is the most frequent site involved (~90% cases).",
+        "Under 2 yrs, >90% cases are **idiopathic** (Peyer patch hyperplasia).",
+        "In children >2 yrs, evaluate for a **pathologic lead point**."
+      ],
+      "highlight": "Peak age: **5 to 9 months**; male-to-female ratio is ~3:1."
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "The Classic Triad",
+      "subtitle": "Present together in < 50% of cases",
+      "points": [
+        "**Colicky abdominal pain**: Episodic screaming with knees drawn up.",
+        "**Sausage-shaped mass**: Palpable in right upper abdomen/epigastrium.",
+        "**Red currant jelly stool**: Mucus and blood (sign of ischemia).",
+        "Full triad seen in **<50% cases**; severe **lethargy** can be isolated."
+      ],
+      "highlight": "**Signe de Dance**: Empty right lower quadrant due to cecal displacement."
+    },
+    {
+      "kind": "points",
+      "emoji": "🖼️",
+      "title": "Diagnostic Imaging Signs",
+      "subtitle": "USG is the investigation of choice",
+      "points": [
+        "USG abdomen is the **investigation of choice** (sensitivity ~100%).",
+        "**Target sign** (or Doughnut sign) seen on transverse sonogram.",
+        "**Pseudokidney sign** (sandwich sign) on longitudinal sonogram.",
+        "X-ray may show a **crescent sign** or soft-tissue mass."
+      ],
+      "highlight": "Exam classic: USG shows **concentric alternating rings**."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Management Principles",
+      "subtitle": "Non-surgical vs surgical approach",
+      "points": [
+        "First step: **IV fluid resuscitation** + nasogastric decompression.",
+        "**Pneumatic (air) enema** is preferred over hydrostatic enema.",
+        "Safe pneumatic pressure limit is **120 mmHg** during reduction.",
+        "**Contraindications to enema**: Peritonitis, perforation, septic shock.",
+        "**Surgery indicated** if enema fails or peritonitis is present."
+      ],
+      "highlight": "Pneumatic reduction has **higher success** and faster procedure times."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "⚡",
+      "title": "High-Yield Exam Pearls",
+      "subtitle": "Must-remember points for NEET-PG & INI-CET",
+      "points": [
+        "**Meckel diverticulum** is the most common pathological lead point.",
+        "**5% to 10% recurrence** occurs after non-operative reduction.",
+        "**Prior intussusception** is a contraindication to rotavirus vaccine."
+      ],
+      "highlight": "Peritonitis or bowel perforation = Immediate laparotomy, enema contraindicated!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MBBS & PG batchmates",
+        "Save to your high-yield pediatric revision folder",
+        "Drop a comment with your next topic request!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Intussusception is one of the most repeatedly tested pediatric surgical emergencies in NEET-PG, INI-CET, and FMGE!\n\nHere is a rapid, high-yield breakdown of the classic triad, key ultrasound signs, management contraindications, and exam one-liners.\n\nQuick Question: What is the single most common pathological lead point for intussusception in children over 2 years of age?\n\nSave 🔖 & share with a batchmate!\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#mbbs",
+    "#medicalnotes",
+    "#pediatricsurgery",
+    "#intussusception",
+    "#targetsign",
+    "#usgsigns",
+    "#radiology",
+    "#pediatricresident",
+    "#meded",
+    "#doctorsofindia",
+    "#highyieldpediatrics",
+    "#neetpgrevision"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter 358: Intussusception)",
+    "IAP Textbook of Pediatrics, 7th Edition",
+    "Ghai Essential Pediatrics, 9th/10th Edition"
+  ],
+  "doctor_check": [
+    "Corrected hashtags: removed spaces from '#pediatric surgery' and '#usg signs'.",
+    "Added specific pneumatic enema pressure cutoff (safe maximum 120 mmHg) to Management slide for NEET-PG surgical questions.",
+    "Refined age demographics: broad range 6 to 36 months, peak 5 to 9 months per Nelson 21st ed.",
+    "Clarified rotavirus pearl: documented prior history of intussusception is an absolute contraindication to current rotavirus vaccines.",
+    "Added note that red currant jelly stool is a late sign of bowel ischemia and mucosal sloughing."
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "sunset",
+  "ist_date": "2026-12-20"
+}
