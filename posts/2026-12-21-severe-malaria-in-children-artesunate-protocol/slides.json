@@ -1,0 +1,140 @@
+{
+  "topic": "Severe malaria in children: artesunate protocol",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🦟",
+      "title": "Severe Malaria: Artesunate Protocol",
+      "subtitle": "WHO weight-based dosing, reconstitution steps & critical PICU pearls",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Case: 4-Year-Old with Coma",
+      "subtitle": "Emergency presentation in casualty",
+      "points": [
+        "4yo presents with **fever for 4 days**, repeated seizures & deep coma (GCS 7/15)",
+        "Marked **severe pallor & jaundice**; hepatosplenomegaly noted on exam",
+        "Smear: **P. falciparum ring forms 8%**, RBS: 32 mg/dL (hypoglycemia)",
+        "Arterial blood gas shows **severe metabolic acidosis** with lactate 6.2 mmol/L"
+      ],
+      "highlight": "Always rule out and correct hypoglycemia before diagnosing cerebral malaria!"
+    },
+    {
+      "kind": "points",
+      "emoji": "📋",
+      "title": "WHO Severe Malaria Criteria",
+      "subtitle": "Clinical & laboratory red flags",
+      "points": [
+        "**Impaired consciousness**: Blantyre score ≤ 2 or Glasgow Coma Scale < 11",
+        "**Severe anemia**: Hb < 5 g/dL (Hct < 15%) in children < 12 years",
+        "**Metabolic acidosis**: base deficit > 8 mmol/L or plasma lactate > 5 mmol/L",
+        "**Hypoglycemia**: blood glucose < 40 mg/dL (< 2.2 mmol/L)",
+        "**Hyperparasitemia**: > 10% infected red blood cells on blood smear"
+      ],
+      "highlight": "Deep 'Kussmaul' breathing reflects severe metabolic acidosis—a major killer."
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "IV Artesunate: Exact Regimen",
+      "subtitle": "WHO weight-tiered dosing schedule",
+      "points": [
+        "**Child < 20 kg**: dose is **3.0 mg/kg/dose** IV (due to higher clearance)",
+        "**Child ≥ 20 kg**: dose is **2.4 mg/kg/dose** IV (or IM if IV access fails)",
+        "**Schedule**: give doses at **0, 12, and 24 hours**, then once daily",
+        "**Minimum duration**: at least **3 parenteral doses** before oral switch"
+      ],
+      "highlight": "Weight cut-off is 20 kg! Under-20 kg children need 3.0 mg/kg, not 2.4 mg/kg."
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Reconstitution & Administration",
+      "subtitle": "Bedside nursing and preparation protocol",
+      "points": [
+        "Vials contain **60 mg dry powder** of artesunic acid",
+        "Step 1: Dissolve powder in **1 mL 5% NaHCO3** (provided) to activate drug",
+        "Step 2: Dilute with **5 mL Normal Saline** (or 5% Dextrose) to get 10 mg/mL",
+        "Administer as a **slow IV bolus** over 1-2 minutes; never a slow drip",
+        "Solution is unstable: **use within 1 hour** of preparation; discard residue"
+      ],
+      "highlight": "Never mix artesunate with other IV infusions or administer as a slow infusion."
+    },
+    {
+      "kind": "points",
+      "emoji": "🛏️",
+      "title": "PICU Supportive Management",
+      "subtitle": "Avoiding fatal fluid and metabolic traps",
+      "points": [
+        "**Restrictive fluids**: maintain at 2-3 mL/kg/h; avoid rapid crystalloid boluses",
+        "**Hypoglycemia correction**: 2 mL/kg of **10% Dextrose** bolus, then 10% D infusion",
+        "**Blood transfusion**: packed RBCs (10 mL/kg) if **Hb < 5 g/dL** or severe distress",
+        "**Seizure control**: IV Lorazepam (0.1 mg/kg); avoid prophylactic phenobarbitone"
+      ],
+      "highlight": "Overzealous fluid boluses precipitate fatal pulmonary or cerebral edema."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "⚠️",
+      "title": "Oral Switch & Delayed Hemolysis",
+      "subtitle": "Post-stabilization vigilance",
+      "points": [
+        "Once patient tolerates oral feeds, give a **full 3-day oral ACT** course",
+        "Do NOT give oral artesunate monotherapy; use **Artemether-Lumefantrine**",
+        "Watch for **Post-Artesunate Delayed Hemolysis (PADH)** 1-3 weeks later",
+        "Monitor **Hb and reticulocyte count** weekly for up to 4 weeks after discharge"
+      ],
+      "highlight": "PADH causes delayed hemolytic anemia up to 3 weeks later—warn families!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Save this post for emergency ward calls and clinical viva",
+        "Share with your paediatric MD/DNB batchmates",
+        "Comment your go-to management pearl for severe malaria!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Artesunate is the undisputed gold standard for severe malaria in children—reducing mortality significantly over quinine. But are you using the correct weight-based dosing?\n\nKey takeaways for pediatric residents:\n• Weight < 20 kg requires 3.0 mg/kg/dose (not 2.4 mg/kg) because younger children clear the active metabolite dihydroartemisinin faster.\n• Dosing intervals: 0, 12, and 24 hours, followed by once daily until oral feeds are tolerated (minimum 3 parenteral doses).\n• Reconstitution: 60 mg powder + 1 mL 5% sodium bicarbonate, then dilute with 5 mL NS or D5W (yielding 10 mg/mL).\n• Beware of fluid overload! Children with cerebral malaria are prone to fatal pulmonary and cerebral edema. Maintain restrictive maintenance.\n• Always monitor for Post-Artesunate Delayed Hemolysis (PADH) 1 to 3 weeks post-treatment.\n\nWhat is your PICU threshold for PRBC transfusion in severe malaria?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#severemalaria",
+    "#artesunate",
+    "#picu",
+    "#pediatricemergency",
+    "#neetpg",
+    "#inicet",
+    "#pediatricresident",
+    "#medicaleducation",
+    "#cerebralmalaria",
+    "#dnbpediatrics",
+    "#whoguidelines",
+    "#pediatricinfectiousdiseases",
+    "#clinicalpearls",
+    "#iapguidelines"
+  ],
+  "references": [
+    "WHO Guidelines for Malaria (2022/2023 update)",
+    "National Center for Vector Borne Diseases Control (NCVBDCP), MoHFW, Government of India: Guidelines for Diagnosis and Management of Malaria",
+    "Nelson Textbook of Pediatrics, 21st Edition (Chapter 295: Malaria)",
+    "IAP Standard Treatment Guidelines: Severe Malaria in Children"
+  ],
+  "doctor_check": [
+    "Verified WHO 2022/2023 & IAP severe malaria weight cutoff: <20 kg requires 3.0 mg/kg/dose IV; >=20 kg requires 2.4 mg/kg/dose IV.",
+    "Verified parenteral schedule: 0, 12, 24h, then once daily (minimum 3 parenteral doses = 24h minimum).",
+    "Verified reconstitution protocol: 60 mg vial reconstituted with 1 mL 5% NaHCO3, diluted with 5 mL NS/D5W to 10 mg/mL for IV injection over 1-2 min.",
+    "Verified hypoglycemia correction: 2 mL/kg 10% Dextrose IV bolus.",
+    "Verified contraindication of prophylactic phenobarbital per WHO guidelines due to increased mortality in cerebral malaria."
+  ],
+  "slot": "evening",
+  "format": "Case-based: short case on slide 2, then approach, investigations, management",
+  "theme": "fresh",
+  "ist_date": "2026-12-21"
+}
