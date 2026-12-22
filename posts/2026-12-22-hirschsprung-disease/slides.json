@@ -1,0 +1,161 @@
+{
+  "topic": "Hirschsprung disease",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "👶",
+      "title": "Delayed Meconium? Think Hirschsprung!",
+      "subtitle": "NEET-PG & INI-CET high-yield notes + 1 killer mnemonic",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🧬",
+      "title": "Pathology & Genetics",
+      "subtitle": "Why aganglionosis happens",
+      "points": [
+        "Failure of **neural crest cell** migration (weeks 5–12 of gestation).",
+        "Absent **Meissner** (submucosal) & **Auerbach** (myenteric) plexuses.",
+        "**Rectosigmoid** colon affected in ~75–80% of cases.",
+        "**RET proto-oncogene** (10q11.2) is the most common mutation.",
+        "Strong association with **Down syndrome** (Trisomy 21, ~10% cases)."
+      ],
+      "highlight": "Exam pearl: Ganglion cells are absent, while extrinsic nerve trunks hypertrophy."
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "ABSENT",
+      "subtitle": "6 must-know Hirschsprung buzzwords",
+      "points": [
+        "A - **Auerbach & Meissner** plexuses absent; **AChE** staining increased",
+        "B - **Biopsy** (rectal suction or full-thickness) is the **gold standard**",
+        "S - **Squirt sign** (explosive stool & gas on finger withdrawal)",
+        "E - **Empty rectum** on PR & **Enterocolitis** (HAEC = #1 cause of death)",
+        "N - **Neural crest** arrest & **No meconium** within 48 hours",
+        "T - **Transition zone** on contrast enema & **Trisomy 21** link"
+      ],
+      "highlight": "Exam pearl: Think 'ABSENT' for aganglionosis, absent RAIR & absent meconium!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Clinical Features & Red Flags",
+      "subtitle": "From neonate to older child",
+      "points": [
+        "Most term cases fail to pass **meconium** within 24–48 hours.",
+        "Bilious vomiting, **abdominal distension**, and feeding intolerance.",
+        "**Empty rectal vault** + explosive **squirt sign** on PR exam.",
+        "Older child: chronic **constipation**, FTT, rare encopresis.",
+        "**HAEC** (enterocolitis): fever, foul explosive diarrhoea, lethargy."
+      ],
+      "highlight": "Red flag: Fever + explosive foul stools + shock = HAEC (medical emergency!)"
+    },
+    {
+      "kind": "points",
+      "emoji": "🔬",
+      "title": "Diagnostic Workup (PYQs)",
+      "subtitle": "Sequence & biopsy rules",
+      "points": [
+        "**Unprepared contrast enema**: funnel **transition zone**; RS ratio <1.",
+        "**Anorectal manometry**: absent **RAIR** (rectoanal inhibitory reflex).",
+        "**Rectal suction biopsy**: **gold standard** (absent ganglion cells).",
+        "IHC: absent **calretinin**; increased **acetylcholinesterase** (AChE).",
+        "Biopsy **≥1.5–2 cm above** dentate line (avoids hypoganglionosis zone)."
+      ],
+      "highlight": "Exam pearl: Avoid bowel prep or PR before enema—it obscures transition zone!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Hirschsprung vs Functional",
+      "subtitle": "Hirschsprung Disease || Functional Constipation",
+      "points": [
+        "Onset at birth / neonatal || Usually >1–2 years (after infancy)",
+        "Delayed meconium (>48 hours) || Normal meconium passage",
+        "Empty rectum + squirt sign || Stool-filled dilated rectum",
+        "Soiling / encopresis rare || Overflow soiling very common",
+        "Failure to thrive common || Normal growth & thriving",
+        "Absent RAIR on manometry || Normal RAIR present"
+      ],
+      "highlight": "Exam pearl: Empty rectum + FTT = Hirschsprung; Loaded rectum + soiling = Functional."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Management & Surgery",
+      "subtitle": "Stabilize first, operate next",
+      "points": [
+        "Initial stabilization: **NPO**, NG decompression, IV fluids.",
+        "**Rectal washouts** (warm saline) to decompress dilated bowel.",
+        "**HAEC**: broad-spectrum IV antibiotics (include **metronidazole**) + washouts.",
+        "Definitive **pull-through**: Swenson, Duhamel, or Soave procedure.",
+        "Temporary **levelling colostomy** if severe HAEC or perforation."
+      ],
+      "highlight": "Exam pearl: Swenson (end-to-end), Duhamel (retrorectal), Soave (endorectal)."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Last-Minute Exam Pearls",
+      "subtitle": "High-yield numbers & facts",
+      "points": [
+        "**4:1 male predominance** (classic short-segment rectosigmoid disease).",
+        "Involves **rectosigmoid** in ~75–80%; total colonic in ~5–10%.",
+        "**Rectal biopsy** (absent ganglion cells + negative calretinin) = gold standard.",
+        "Delayed meconium >48h in a term neonate = **rule out Hirschsprung**."
+      ],
+      "highlight": "Exam pearl: 99% of term neonates pass meconium within 48 hours of birth!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG study batch",
+        "Comment the next topic you want",
+        "Tap bookmark to revise before exams"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "A term newborn who hasn't passed meconium in 48 hours is a classic NEET-PG & INI-CET vignette! 🚨\n\nHere is your complete high-yield revision on Hirschsprung disease:\n✅ Pathology, RET mutation & Down syndrome link\n✅ The ABSENT mnemonic to lock in every PYQ buzzword\n✅ Biopsy vs Contrast Enema vs Manometry pearls\n✅ Hirschsprung vs Functional constipation table + surgical procedures\n\nQuick question to test yourself 👇\nWhich is the MOST common site affected in Hirschsprung disease, and what is the gold standard diagnostic test? Drop your answer in the comments!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#fmge",
+    "#nextexam",
+    "#hirschsprungdisease",
+    "#pediatricsurgery",
+    "#neonatology",
+    "#medicalstudent",
+    "#medschoolindia",
+    "#neetpgpreparation",
+    "#pediatrician",
+    "#mednotes",
+    "#highyield",
+    "#medicalmnemonics",
+    "#constipation",
+    "#residency",
+    "#pediatricsmadesimple"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Hirschsprung Disease)",
+    "Bailey & Love's Short Practice of Surgery, 28th Edition (Pediatric Surgery section)",
+    "Sabiston Textbook of Surgery, 21st Edition (Pediatric Surgery - Hirschsprung Disease)"
+  ],
+  "doctor_check": [
+    "Slide 4: Revised delayed meconium wording to 'Most term cases fail to pass meconium within 24–48 hours' (per Nelson, >90% fail within 24 hours; >48 hours is the key screening cut-off).",
+    "Slide 5: Clarified rectal biopsy site as '≥1.5–2 cm above dentate line' to avoid the physiologic hypoganglionosis zone.",
+    "Slide 6: Refined functional constipation onset from '>2 years' to 'Usually >1–2 years (after infancy)' as it can start around weaning or toilet training.",
+    "References: Simplified Nelson chapter descriptor for accuracy."
+  ],
+  "slot": "morning",
+  "format": "Mnemonic-led revision (one strong mnemonic slide plus supporting facts)",
+  "theme": "pastel",
+  "ist_date": "2026-12-22"
+}
