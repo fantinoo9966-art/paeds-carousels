@@ -1,0 +1,158 @@
+{
+  "topic": "National programme: Anaemia Mukt Bharat - the 6x6x6 strategy",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🩸",
+      "title": "Anaemia Mukt Bharat: The 6x6x6 Strategy",
+      "subtitle": "High-yield MD/DNB revision with IFA doses & a worked case",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "What is AMB & Who are the 6?",
+      "subtitle": "Launched 2018 by MoHFW under POSHAN Abhiyaan",
+      "points": [
+        "**6–59 months** & **5–9 years** children (Anganwadi & school)",
+        "**10–19 years** adolescent boys & girls (school/out-of-school)",
+        "**Pregnant women** & **lactating mothers** (0–6 mos postpartum)",
+        "**Women of reproductive age** (WRA: 20–24y per AMB '18; up to 49y)"
+      ],
+      "highlight": "Exam pearl: Target is 3 percentage points/yr reduction in anaemia."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "The 6 Core Interventions",
+      "subtitle": "From prophylaxis to T3 (Test, Treat, Talk)",
+      "points": [
+        "**Prophylactic IFA** supplementation across all 6 beneficiary groups",
+        "**Biannual deworming** with Albendazole (National Deworming Day)",
+        "**Intensified BCC** (delayed cord clamping, IYCF, iron-rich diet)",
+        "**T3 strategy**: Digital Hb testing & point-of-care treatment",
+        "**IFA-fortified foods** mandated in govt public health programmes",
+        "**Non-nutritional causes**: Screen malaria, fluorosis, Hb-pathies"
+      ],
+      "highlight": "Exam pearl: Digital hemoglobinometer is preferred over Sahli's under AMB."
+    },
+    {
+      "kind": "compare",
+      "emoji": "📋",
+      "title": "Prophylactic IFA Schedule",
+      "subtitle": "Beneficiary Group || Dose & Formulation",
+      "points": [
+        "**6–59 months** || Biweekly 1 mL syrup (20 mg Fe + 100 mcg FA)",
+        "**5–9 years** || Weekly 1 Pink tab (45 mg Fe + 400 mcg FA)",
+        "**10–19 years** || Weekly 1 Blue tab (60 mg Fe + 500 mcg FA)",
+        "**WRA (non-pregnant)** || Weekly 1 Red tab (60 mg Fe + 500 mcg FA)",
+        "**Pregnant/Lactating** || Daily 1 Red tab (60 mg Fe + 500 mcg FA)"
+      ],
+      "highlight": "Viva trap: 5–9 yrs gets PINK (45 mg); 10–19 yrs gets BLUE (60 mg)!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🏛️",
+      "title": "The 6 Institutional Mechanisms",
+      "subtitle": "How MoHFW executes AMB on the ground",
+      "points": [
+        "**Intra-ministerial** coordination within MoHFW",
+        "**Inter-ministerial** convergence (WCD, Education, Jal Shakti, etc.)",
+        "**NAMBU**: National Anaemia Mukt Bharat Unit at MoHFW",
+        "**NCEAR-A** at **AIIMS New Delhi** for research & capacity building",
+        "**Supply chain** strengthening & uninterrupted last-mile logistics",
+        "**AMB Dashboard** & Digital Portal for real-time monitoring"
+      ],
+      "highlight": "Exam pearl: NCEAR-A (National Centre of Excellence) is at AIIMS New Delhi."
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Worked Case: 3-Yr-Old in AWC",
+      "subtitle": "12 kg boy, Hb 8.5 g/dL on digital hemoglobinometer",
+      "points": [
+        "**Classify**: Hb 7.0–9.9 g/dL = **Moderate anaemia** (6–59 mos)",
+        "**Treat**: **3 mg/kg/day** Fe = 36 mg/day (~1.8 mL; 1.5 mL in AMB band)",
+        "**Duration**: Give daily for **2 months**, then recheck Hb",
+        "**Deworm**: **Albendazole 400 mg** PO once (age >=2y, if due)",
+        "**Talk (BCC)**: Vitamin C-rich foods; avoid tea/milk with IFA"
+      ],
+      "highlight": "Red flag: If Hb < 7.0 g/dL (severe), refer urgently to FRU/DH!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Prophylaxis vs Treatment (6–59m)",
+      "subtitle": "Prophylaxis (Hb >=11) || Treatment (Hb 7–10.9)",
+      "points": [
+        "Hb **>=11.0 g/dL** || Hb **7.0–10.9 g/dL** (mild/moderate)",
+        "**1 mL** IFA syrup biweekly PO || **3 mg/kg/day** Fe daily PO x 2 mos",
+        "**Deworm**: 200mg (12–23m) / 400mg (>=2y) || **Same** age-based Albendazole if due",
+        "Routine AWC growth monitoring || **Follow up** q14d; recheck Hb at 2m"
+      ],
+      "highlight": "Note: Pregnant women get Albendazole 400 mg PO once in 2nd trimester."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🧠",
+      "title": "PG Exam & Viva Takeaways",
+      "subtitle": "Must-know facts for MD/DNB & NEET-PG",
+      "points": [
+        "**6x6x6**: 6 beneficiaries, 6 interventions, 6 institutional mechanisms",
+        "**IFA colours**: Pink (5–9y), Blue (10–19y), Red (WRA & ANC/PNC)",
+        "**ANC/PNC**: 180 Red tabs from 2nd trimester + 180 tabs postpartum"
+      ],
+      "highlight": "Exam pearl: T3 = Test (digital Hb), Treat (IFA), Talk (BCC)."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch before PSM or Paeds viva",
+        "Comment the next National Programme you want covered",
+        "Save the IFA tablet colour & dose chart for revision"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Confused between Pink, Blue, and Red IFA tablets in your Paeds or PSM viva? 🩸\n\nAnaemia Mukt Bharat (AMB) and its 6x6x6 strategy is a guaranteed MD/DNB theory, OSCE, and NEET-PG favourite.\n\nSwipe through for:\n- The 6 beneficiaries, 6 interventions & 6 institutional mechanisms\n- Exact prophylactic IFA tablet colours & elemental iron doses\n- A worked-out Anganwadi field case applying T3 (Test, Treat, Talk)\n- Prophylaxis vs treatment cut-offs & Albendazole dosing\n\nWhich colour IFA tablet is given to a 7-year-old child under AMB? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#anaemiamuktbharat",
+    "#anemiamuktbharat",
+    "#nationalhealthprogramme",
+    "#socialpediatrics",
+    "#communitymedicine",
+    "#pediatricresidency",
+    "#medstudentindia",
+    "#pgmedical",
+    "#vivaprep",
+    "#irondeficiencyanemia",
+    "#poshanabhiyaan",
+    "#nhmindia",
+    "#paediatrickortreats"
+  ],
+  "references": [
+    "MoHFW, Government of India. Anaemia Mukt Bharat: Operational Guidelines for Programme Managers (2018).",
+    "National Health Mission (NHM) - National Deworming Day (NDD) Operational Guidelines.",
+    "Nelson Textbook of Pediatrics & IAP Standard Treatment Guidelines - Iron Deficiency Anemia."
+  ],
+  "doctor_check": [
+    "Slide 2: Qualified WRA age group to show both AMB 2018 (20–24 years) and subsequent updates (up to 49 years), and corrected the reduction target wording from '3%' to '3 percentage points/yr'.",
+    "Slide 6: Added the AMB weight-band syrup dose (1.5 mL/day) alongside the 3 mg/kg/day (36 mg/day) calculation, and specified 'if due' for biannual Albendazole.",
+    "Slide 7: Fixed the misleading comparison row that placed 200 mg Albendazole under Prophylaxis and 400 mg under Treatment; clarified age-based Albendazole (12–23m vs >=2y) applies to both, and added AMB's 14-day follow-up and 2-month Hb recheck.",
+    "References: Removed guessed Nelson edition numbers."
+  ],
+  "slot": "evening",
+  "format": "Concept explained simply, with a worked example or real-life scenario",
+  "theme": "sunny",
+  "ist_date": "2026-12-23"
+}
