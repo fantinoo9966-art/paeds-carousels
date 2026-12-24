@@ -1,0 +1,144 @@
+{
+  "topic": "Cerebral palsy: types",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧠",
+      "title": "Cerebral Palsy: Types Compared",
+      "subtitle": "NEET-PG high-yield tables: Spastic, Dyskinetic & Ataxic CP",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "CP Classification at a Glance",
+      "subtitle": "Non-progressive lesion of the developing brain",
+      "points": [
+        "**Spastic CP (70–80%)**: Most common; corticospinal tract lesion",
+        "**Dyskinetic CP (10–15%)**: Extrapyramidal; basal ganglia or thalamus injury",
+        "**Ataxic CP (~5%)**: Cerebellar involvement; hypotonia & intention tremor",
+        "**Mixed CP**: Features of >1 type (commonly spastic + dyskinetic)"
+      ],
+      "highlight": "Exam pearl: Brain lesion is static, but clinical features evolve with age."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Spastic Diplegia vs Quadriplegia",
+      "subtitle": "Spastic Diplegia || Spastic Quadriplegia",
+      "points": [
+        "Preterm birth & PVL || Term severe HIE / diffuse injury",
+        "Lower limbs >> Upper limbs || All 4 limbs affected",
+        "Scissoring gait, toe-walking || Pseudobulbar & feeding issues",
+        "Cognition often preserved || Severe ID & epilepsy common",
+        "Strabismus frequent || Microcephaly & contractures"
+      ],
+      "highlight": "Exam pearl: Preterm + scissoring gait = Periventricular leukomalacia (PVL)."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🔀",
+      "title": "Spastic Hemiplegia vs Dyskinetic",
+      "subtitle": "Spastic Hemiplegia || Dyskinetic CP",
+      "points": [
+        "Unilateral; UL > LL || Bilateral; involuntary movements",
+        "Perinatal MCA stroke || Kernicterus / deep gray HIE",
+        "Hand preference <12 months || Persistent ATNR & Moro reflex",
+        "Circumductive gait || Dystonia & choreoathetosis",
+        "Focal seizures common || SNHL & upward gaze palsy (kernicterus)"
+      ],
+      "highlight": "Red flag: Hand dominance before 12 months suggests hemiplegic CP!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🩺",
+      "title": "Pyramidal vs Extrapyramidal CP",
+      "subtitle": "Spastic (Pyramidal) || Dyskinetic (Extrapyramidal)",
+      "points": [
+        "Corticospinal tract || Basal ganglia & thalamus",
+        "Velocity-dependent hypertonia || Fluctuating muscle tone",
+        "Clasp-knife spasticity || Dystonia & choreoathetosis",
+        "Hyperreflexia & Babinski + || Normal or variable DTRs",
+        "Contractures & deformities common || Dysarthria prominent, IQ often spared"
+      ],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "Ataxic CP & Functional Grading",
+      "subtitle": "Don't miss these PYQ concepts",
+      "points": [
+        "**Ataxic CP**: Cerebellar lesion causing hypotonia, dysmetria & wide gait",
+        "**Intention tremor**: Worsens near target; classic in ataxic CP",
+        "**GMFCS (Levels I–V)**: Standard scale for gross motor function",
+        "**Level I vs V**: Walks without limits (I) vs transported in wheelchair (V)"
+      ],
+      "highlight": "Exam pearl: Brain MRI is the preferred neuroimaging modality in CP."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🏆",
+      "title": "High-Yield NEET-PG Takeaways",
+      "subtitle": "4 one-liners to lock in your score",
+      "points": [
+        "**Prematurity + PVL** classically causes spastic diplegia",
+        "**Kernicterus** causes dyskinetic CP + SNHL + upward gaze palsy",
+        "**Early hand preference** (<12 mo) is an early clue to hemiplegia",
+        "**Spastic quadriplegia** has the highest risk of epilepsy & ID"
+      ],
+      "highlight": "Exam pearl: Spastic CP (70–80%) is the single most common subtype."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG study batch",
+        "Comment which paediatric neuro topic you want next",
+        "Save this post for last-minute NEET-PG revision"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Confused between Spastic Diplegia, Quadriplegia, Hemiplegia & Dyskinetic CP? 🧠\n\nHere is a crisp, side-by-side revision table built for NEET-PG & INI-CET:\n• Exact lesion sites & perinatal triggers (PVL vs MCA stroke vs Kernicterus)\n• Key motor signs, reflexes & associated comorbidities\n• Ataxic CP & GMFCS grading pearls you cannot afford to miss\n\nQuick MCQ check: A preterm neonate develops scissoring gait at 18 months—what is the most likely MRI finding? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#cerebralpalsy",
+    "#pediatricneurology",
+    "#mbbs",
+    "#medicalstudent",
+    "#neetpgpreparation",
+    "#fmge",
+    "#usmle",
+    "#meded",
+    "#pediatricsresident",
+    "#highyieldnotes",
+    "#medicalnotes",
+    "#neonatology",
+    "#paediatrickortreats",
+    "#indianmedicalstudent"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics (Chapter on Encephalopathies / Cerebral Palsy)",
+    "Ghai Essential Pediatrics (Chapter on Central Nervous System / Cerebral Palsy)",
+    "AAN/AAP Practice Parameter on Diagnostic Assessment of the Child with Cerebral Palsy",
+    "Surveillance of Cerebral Palsy in Europe (SCPE) Classification & GMFCS"
+  ],
+  "doctor_check": [
+    "Slide 3: Replaced 'Bulbar palsy & feeding issues' with 'Pseudobulbar & feeding issues' as spastic quadriplegia involves UMN corticobulbar tracts.",
+    "Slide 4: Clarified dyskinetic CP movement description to 'Bilateral; involuntary movements'.",
+    "Slide 5: Replaced 'Dystonia / lead-pipe rigidity' with 'Dystonia & choreoathetosis' and 'Fixed contractures early' with 'Contractures & deformities common' to reflect standard clinical evolution.",
+    "Slide 6: Refined GMFCS Level V description to 'transported in wheelchair (V)' to match standard GMFCS criteria.",
+    "References: Removed ambiguous edition combinations and generic guideline labels."
+  ],
+  "slot": "morning",
+  "format": "Compare & contrast (two or three look-alike conditions in tables)",
+  "theme": "notebook",
+  "ist_date": "2026-12-24"
+}
