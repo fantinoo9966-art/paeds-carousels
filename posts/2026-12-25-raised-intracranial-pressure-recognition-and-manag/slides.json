@@ -1,0 +1,138 @@
+{
+  "topic": "Raised intracranial pressure: recognition and management",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧠",
+      "title": "Raised ICP: Stepwise PICU Protocol",
+      "subtitle": "Tiered PICU algorithm, osmotherapy doses, and viva pearls",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Clinical Clues: Catch It Early",
+      "subtitle": "Do not wait for Cushing triad to act",
+      "points": [
+        "**Early signs**: Irritability, morning vomiting, high-pitched cry, bulging anterior fontanelle",
+        "**Ocular signs**: Papilloedema, **cranial nerve VI palsy** (false localising sign), anisocoria",
+        "**Cushing triad**: Hypertension, widened pulse pressure, **bradycardia**, irregular breathing",
+        "**Motor signs**: Decorticate (flexor) progressing to **decerebrate** (extensor) posturing"
+      ],
+      "highlight": "Cushing triad is a late sign indicating impending brainstem herniation!"
+    },
+    {
+      "kind": "points",
+      "emoji": "📐",
+      "title": "Tier 0: Baseline Neuroprotection",
+      "subtitle": "Essential foundation for all children with suspected ICP elevation",
+      "points": [
+        "**Head elevation**: 30° midline, neutral neck alignment to **promote cerebral venous return**",
+        "**Avoid compression**: Ensure ETT ties or C-collars do not compress **internal jugular veins**",
+        "**Normothermia**: Keep core temp 36.5-37.5°C; treat fever aggressively with **paracetamol**",
+        "**Analgesia/sedation**: Titrate **fentanyl** (1-2 mcg/kg/hr) & **midazolam** (0.1-0.2 mg/kg/hr)",
+        "**Ventilation**: Aim for PaCO2 **35-40 mmHg**; avoid prophylactic hyperventilation"
+      ],
+      "highlight": "Exam pearl: Prophylactic hyperventilation causes cerebral vasoconstriction and ischaemia."
+    },
+    {
+      "kind": "points",
+      "emoji": "💧",
+      "title": "Tier 1: Osmotherapy Protocols",
+      "subtitle": "Target ICP <20 mmHg and maintain age-appropriate CPP",
+      "points": [
+        "**3% Hypertonic saline**: Bolus **2-5 mL/kg** IV over 10-20 min; infusion 0.1-1.0 mL/kg/hr",
+        "**Mannitol (20%)**: Bolus **0.25 to 1 g/kg** IV over 20-30 min; repeat q4-6h as indicated",
+        "**Osmolar thresholds**: Stop mannitol if serum **osmolality >320 mOsm/L** (prevents AKI)",
+        "**Sodium threshold**: Maintain serum sodium **145-155 mEq/L** when using hypertonic saline",
+        "**CSF drainage**: Open **external ventricular drain (EVD)** at 10-15 cmH2O if catheter in situ"
+      ],
+      "highlight": "Exam pearl: 3% NaCl is preferred over mannitol in hypovolaemic or hypotensive children."
+    },
+    {
+      "kind": "points",
+      "emoji": "⚡",
+      "title": "Tier 2: Refractory ICP Escalation",
+      "subtitle": "When ICP remains >20 mmHg despite Tier 1 therapies",
+      "points": [
+        "**Neuromuscular blockade**: Bolus or continuous infusion **vecuronium** or **cisatracurium**",
+        "**Targeted hyperventilation**: Mild PaCO2 **30-35 mmHg** strictly as a temporary bridge",
+        "**CPP optimisation**: Support MAP with **noradrenaline** or **adrenaline** infusion",
+        "**Repeat neuroimaging**: Rule out new surgically treatable **mass lesions or hematomas**"
+      ],
+      "highlight": "Remember: Maintain CPP = MAP - ICP (or CVP, whichever is higher)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🏥",
+      "title": "Tier 3: Last-Line Rescue Options",
+      "subtitle": "High-risk salvage therapies requiring PICU-Neurosurgery consensus",
+      "points": [
+        "**Barbiturate coma**: High-dose **thiopental** to induce burst suppression on continuous EEG",
+        "**Hemodynamic support**: High-dose barbiturates cause severe **vasodilation and hypotension**",
+        "**Decompressive craniectomy**: Early **decompression** before irreversible brainstem ischaemia",
+        "**Continuous EEG**: Mandatory during Tier 3 to guide **burst suppression** titrations"
+      ],
+      "highlight": "Decompressive craniectomy is life-saving if done before irreversible brainstem injury."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Summary & CPP Targets",
+      "subtitle": "Quick recall rules for ward rounds, PICU calls, and practical viva",
+      "points": [
+        "**CPP formula**: CPP = MAP - ICP (or CVP, whichever is higher)",
+        "**CPP targets**: Infants **40-50 mmHg**, children **50-60 mmHg**, adolescents **>60 mmHg**",
+        "**Monro-Kellie doctrine**: Total volume of brain + blood + CSF inside cranium is **constant**",
+        "**Avoid hypotonic fluids**: Use isotonic fluids (0.9% NaCl/Plasmalyte); **avoid 5% dextrose**"
+      ],
+      "highlight": "Exam pearl: Normal pediatric ICP is <10-15 mmHg; treat when sustained >20 mmHg."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save This For Your PICU Rounds 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MD/DNB batchmates on call",
+        "Drop your PICU protocol questions below",
+        "Comment what emergency protocol you want next"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Managing raised intracranial pressure in the pediatric ER or PICU demands rapid recognition and a disciplined, tiered protocol.\n\nNever wait for Cushing's triad (hypertension, bradycardia, irregular breathing)—by then, brain herniation is already imminent.\n\nKey rules to remember:\n- Baseline Tier 0: Elevate head 30° midline, ensure neutral neck alignment, and strictly target PaCO2 35-40 mmHg.\n- 3% NaCl (2-5 mL/kg bolus) is preferred over mannitol in hypovolaemia, trauma, or borderline blood pressures.\n- Never induce routine hypothermia or prophylactic hyperventilation; both can worsen cerebral ischaemia.\n- Monitor serum osmolality (<320 mOsm/L for mannitol) and serum Na (<155-160 mEq/L for 3% NaCl).\n\nWhat is your PICU's first-line osmotic agent: 3% NaCl or Mannitol?\n\nSave 🔖 & share with a batchmate.\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#picu",
+    "#pediatricicu",
+    "#criticalcarepediatrics",
+    "#raisedicp",
+    "#intracranialpressure",
+    "#pediatricneurology",
+    "#neetpg",
+    "#inicet",
+    "#pediatricresident",
+    "#dnbpediatrics",
+    "#pediatricemergencies",
+    "#mededindia",
+    "#medicaleducation",
+    "#pediatrick_or_treats"
+  ],
+  "references": [
+    "Brain Trauma Foundation Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, 3rd Edition (2019)",
+    "Nelson Textbook of Pediatrics, 21st Edition, Chapter 608: Increased Intracranial Pressure",
+    "Rogers' Textbook of Pediatric Intensive Care, 5th Edition"
+  ],
+  "doctor_check": [
+    "Shortened cover title to <=45 characters for strict formatting limits.",
+    "Shortened Cushing triad point on Slide 2 to <=95 characters.",
+    "Removed routine moderate hypothermia from Tier 2, as current 2019 BTF pediatric guidelines recommend against routine hypothermia due to lack of benefit and increased complications; replaced with repeat neuroimaging to identify evacuatable lesions.",
+    "Verified all drug doses and monitoring cut-offs: Mannitol (0.25-1 g/kg, stop if serum osm >320 mOsm/L), 3% NaCl (2-5 mL/kg bolus, target Na 145-155 mEq/L), PaCO2 targets (35-40 mmHg baseline; 30-35 mmHg brief bridge only), and age-based CPP cut-offs."
+  ],
+  "slot": "evening",
+  "format": "Management protocol / algorithm step by step (with doses where relevant)",
+  "theme": "fresh",
+  "ist_date": "2026-12-25"
+}
