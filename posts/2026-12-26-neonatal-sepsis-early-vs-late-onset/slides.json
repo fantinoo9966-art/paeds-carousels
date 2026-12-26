@@ -1,0 +1,156 @@
+{
+  "topic": "Neonatal sepsis: early vs late onset",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🚨",
+      "title": "Neonatal Sepsis: Red Flags Not to Miss",
+      "subtitle": "Early vs Late Onset: High-yield NEET-PG & NICU pearls",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Early vs Late Onset (per NNF/Ghai)",
+      "subtitle": "Early Onset (EONS) || Late Onset (LONS)",
+      "points": [
+        "Age: **< 72 hours** of life || Age: **>= 72 hours** of life",
+        "Route: **Vertical** (maternal tract) || Route: **Horizontal** (NICU/home)",
+        "Clinical: **Pneumonia & shock** || Clinical: **Meningitis & focal signs**",
+        "Course: **Fulminant**, high mortality || Course: **Subacute**, lower mortality"
+      ],
+      "highlight": "Note: Nelson defines term EONS as < 7 days of life."
+    },
+    {
+      "kind": "points",
+      "emoji": "🦠",
+      "title": "Causative Organisms: India vs West",
+      "subtitle": "High-yield NEET-PG & INI-CET differentiation",
+      "points": [
+        "**India (EONS):** Klebsiella pneumoniae, E. coli, Acinetobacter",
+        "**India (LONS):** Klebsiella, S. aureus (MRSA), CoNS, Pseudomonas",
+        "**West (EONS):** Group B Strep (S. agalactiae) & E. coli",
+        "**Fungal (VLBW):** Candida spp. after prolonged broad-spectrum Rx"
+      ],
+      "highlight": "Exam pearl: GBS is rare in India; Klebsiella dominates per NNF."
+    },
+    {
+      "kind": "points",
+      "emoji": "🚩",
+      "title": "Red Flags: Must-Not-Miss Signs",
+      "subtitle": "Suspect sepsis early—neonatal signs are subtle",
+      "points": [
+        "**Temperature:** Hypothermia (<36.5°C) is MORE common than fever",
+        "**Feeding & CNS:** Poor feeding, weak cry, lethargy, seizures",
+        "**Respiratory:** Tachypnea (>60/min), grunting, retractions, apnea",
+        "**Shock signs:** CRT > 3 sec, mottling, weak pulses, oliguria",
+        "**GI & skin:** Abdominal distension, bilious aspirates, sclerema"
+      ],
+      "highlight": "Red flag: Hypothermia or poor feeding alone warrants sepsis evaluation!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🤰",
+      "title": "Maternal Risk Factors for EONS",
+      "subtitle": "Know when to screen vs start empiric antibiotics",
+      "points": [
+        "**PROM:** Rupture of membranes **> 18 hours** before delivery",
+        "**Chorioamnionitis:** Maternal fever (>38°C) or foul-smelling liquor",
+        "**PV exams:** **> 3 unclean** or frequent vaginal examinations",
+        "**Perinatal:** Preterm (<37 wks), LBW, or prolonged labour > 24h",
+        "**NNF rule:** Foul liquor OR **>= 3 risk factors** = start antibiotics"
+      ],
+      "highlight": "2 risk factors (no symptoms) -> do Sepsis Screen first (NNF)."
+    },
+    {
+      "kind": "points",
+      "emoji": "🔬",
+      "title": "Sepsis Screen & Gold Standard",
+      "subtitle": "Screen positive if >= 2 of 5 parameters abnormal",
+      "points": [
+        "**TLC & ANC:** TLC **< 5,000/mm³** OR ANC **< 1,800/mm³**",
+        "**I:T ratio:** Immature to Total neutrophil ratio **> 0.2**",
+        "**Inflammation:** Micro-ESR **> 15 mm** (1st hr) OR CRP **> 10 mg/L**",
+        "**Gold standard:** Blood culture (draw **>= 1 mL** before antibiotics)",
+        "**Lumbar puncture:** Mandatory in LONS, +ve blood culture, CNS signs"
+      ],
+      "highlight": "Exam pearl: Sepsis screen has high NPV (~99%), low PPV."
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Empiric Antibiotics & Duration",
+      "subtitle": "Start immediately after blood culture; de-escalate early",
+      "points": [
+        "**First-line (WHO/IAP):** Ampicillin + Gentamicin IV",
+        "**Ampicillin:** 50 mg/kg/dose IV q12h (<7d) or q8h (>=7d)",
+        "**Gentamicin:** 5 mg/kg IV q24h (term neonates >=35 wks)",
+        "**Meningitis:** Add/use Cefotaxime 50 mg/kg/dose IV q12h (<7d)",
+        "**Duration:** Culture+ sepsis 10–14d; Meningitis 21d (Gram-neg)"
+      ],
+      "highlight": "Hospital-acquired LONS: choose antibiotics per local NICU antibiogram."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Takeaways",
+      "subtitle": "Last-minute NEET-PG / INI-CET revision",
+      "points": [
+        "Cut-off: **72 hours** divides EONS & LONS in India (NNF/Ghai)",
+        "Most common Indian organism: **Klebsiella** (West: **GBS**)",
+        "**Never delay antibiotics** for LP in an unstable/shocked baby",
+        "Stop antibiotics at **48–72h** if culture negative & baby well"
+      ],
+      "highlight": "Gold standard for diagnosis is Blood Culture, NOT sepsis screen!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG & intern batchmates",
+        "Comment the next NICU topic you want!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "A newborn refusing feeds or feeling cold could be your earliest warning sign of sepsis. 🚨\n\nEarly vs Late Onset Neonatal Sepsis is one of the highest-yield NICU topics for both ward rounds and NEET-PG / INI-CET:\n- India vs West organism differences (Klebsiella vs GBS)\n- Red flags you must never ignore\n- NNF sepsis screen cut-offs & blood culture rules\n- First-line empiric antibiotic doses\n\nWhat is the most common organism causing neonatal sepsis in your NICU? Drop it in the comments!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neonatology",
+    "#nicu",
+    "#neonatalsepsis",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#mbbs",
+    "#medstudent",
+    "#medicalstudent",
+    "#pgresident",
+    "#pediatricsresident",
+    "#indianmedicalstudent",
+    "#medicalnotes",
+    "#highyield",
+    "#paediatrickortreats",
+    "#newborncare"
+  ],
+  "references": [
+    "National Neonatology Forum (NNF) India: Clinical Practice Guidelines on Diagnosis and Management of Neonatal Sepsis (2020)",
+    "Ghai Essential Pediatrics, 10th Edition",
+    "Nelson Textbook of Pediatrics, 22nd Edition",
+    "WHO Pocket Book of Hospital Care for Children, 2nd Edition"
+  ],
+  "doctor_check": [
+    "Clarified PROM cut-off to '> 18 hours' as per standard NNF and Nelson guidelines.",
+    "Bolded key numbers across points slides for maximum exam visual clarity.",
+    "Verified cut-offs: 72 hours for Indian EONS/LONS (NNF/Ghai), TLC <5000, ANC <1800, I:T ratio >0.2, Micro-ESR >15mm, CRP >10mg/L.",
+    "Verified antibiotic dosing: Ampicillin 50 mg/kg/dose IV, Gentamicin 5 mg/kg IV q24h, Cefotaxime 50 mg/kg/dose IV, matching WHO and NNF guidelines."
+  ],
+  "slot": "morning",
+  "format": "Red flags and must-not-miss signs",
+  "theme": "sunset",
+  "ist_date": "2026-12-26"
+}
