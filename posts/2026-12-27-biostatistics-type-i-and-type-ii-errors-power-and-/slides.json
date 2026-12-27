@@ -1,0 +1,152 @@
+{
+  "topic": "Biostatistics: Type I and Type II errors, power and sample size",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "📊",
+      "title": "Biostats Viva: Errors, Power & Sample",
+      "subtitle": "MD/DNB thesis & viva Q&A with formulas and worked examples",
+      "points": [],
+      "highlight": "Exam pearl: Almost every thesis viva asks your sample size formula"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Q1: Type I vs Type II Error?",
+      "subtitle": "Type I (Alpha) Error || Type II (Beta) Error",
+      "points": [
+        "**False positive**: rejecting true H0 || **False negative**: failing to reject false H0",
+        "Probability = **α** (usually **0.05**) || Probability = **β** (usually **0.20**)",
+        "Concluding drug works when **it doesn't** || Missing a **true** drug effect",
+        "Controlled by **significance level** || Controlled by **larger sample size**"
+      ],
+      "highlight": "Exam pearl: Type I error = convicting an innocent person"
+    },
+    {
+      "kind": "points",
+      "emoji": "⚡",
+      "title": "Q2: Define Statistical Power",
+      "subtitle": "Probability of detecting a true difference",
+      "points": [
+        "Formula: **Power = 1 - β** (standard target is **≥ 80%** or 0.80).",
+        "Higher **sample size (n)** boosts power and narrows confidence intervals.",
+        "Larger **effect size** (true difference) gives higher power for same n.",
+        "Lower **variance (SD)** and higher **α** (0.05 vs 0.01) increase power."
+      ],
+      "highlight": "Exam pearl: Avoid post-hoc power to explain non-significant results"
+    },
+    {
+      "kind": "points",
+      "emoji": "🎯",
+      "title": "Q3: Determinants of Sample Size?",
+      "subtitle": "Standard Z-values examiners expect you to recall",
+      "points": [
+        "**Alpha (α)**: 5% two-sided gives **Zα/2 = 1.96**; 1% gives **2.58**.",
+        "**Power (1 - β)**: 80% gives **Zβ = 0.84**; 90% gives **1.28**.",
+        "**Effect size (Δ)**: smaller minimum difference needs **much larger n**.",
+        "**Variance (σ²)** or **p(1-p)**: higher variability **increases n**."
+      ],
+      "highlight": "Exam pearl: One-tailed tests reduce n, but two-tailed is standard"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧮",
+      "title": "Q4: Core Sample Size Formulas",
+      "subtitle": "Memorise these for descriptive and comparative studies",
+      "points": [
+        "Single proportion: **n = Z² × p(1 - p) / d²** (d = absolute precision).",
+        "Two means (per arm): **n = 2 × (Zα/2 + Zβ)² × σ² / Δ²**.",
+        "Two proportions (arm): **n = (Zα/2+Zβ)²×[p1(1-p1)+p2(1-p2)]/(p1-p2)²**.",
+        "Adjust for **10–20% dropouts** using **n_adj = n / (1 - dropout rate)**."
+      ],
+      "highlight": "Exam pearl: Use relative precision only if p is very small (<10%)"
+    },
+    {
+      "kind": "points",
+      "emoji": "📝",
+      "title": "Worked Example 1: Prevalence",
+      "subtitle": "Neonatal sepsis prevalence (p = 20%, d = 5%, 95% CI)",
+      "points": [
+        "Given: **p = 0.20** (20%), **1 - p = 0.80**, **Z = 1.96**, **d = 0.05**.",
+        "Formula: **n = (1.96)² × 0.20 × 0.80 / (0.05)²**.",
+        "Numerator: **3.8416 × 0.16 = 0.6147**; Denominator: **0.0025**.",
+        "Result: **n = 245.86 ≈ 246** neonates (for 10% loss: **246/0.9 = 274**)."
+      ],
+      "highlight": "Exam pearl: Always round UP to the next whole integer for sample size"
+    },
+    {
+      "kind": "points",
+      "emoji": "💊",
+      "title": "Worked Example 2: Paediatric RCT",
+      "subtitle": "Mean Hb rise (g/dL): α = 0.05, 80% power, SD = 1.5, Δ = 1.0",
+      "points": [
+        "Constants: **Zα/2 = 1.96**, **Zβ = 0.84**; sum = **2.80**, square = **7.84**.",
+        "Formula: **n = 2 × (7.84) × (1.5)² / (1.0)²** per arm.",
+        "Calculate: **2 × 7.84 × 2.25 / 1 = 35.28 ≈ 36** per group.",
+        "Total = **72**; with 10% dropout: **36 / 0.9 = 40/arm** (**80 total**)."
+      ],
+      "highlight": "Exam pearl: Halving effect size (Δ) quadruples required sample size"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎓",
+      "title": "Viva Traps: Quick Final Pearls",
+      "subtitle": "High-yield concepts examiners love to twist",
+      "points": [
+        "**p < 0.05** proves statistical, NOT **clinical significance**.",
+        "Too small n = **underpowered** (misses effect); too large = **wasteful**.",
+        "If **95% CI** excludes null (0 for diff, 1 for OR/RR), **p < 0.05**."
+      ],
+      "highlight": "Exam pearl: Halving precision (d) increases sample size by 4 times"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG thesis batchmates",
+        "Comment the next biostats topic you want",
+        "Revise before your MD/DNB viva"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Dreading the sample size and p-value questions in your MD/DNB thesis viva?\n\nHere is a crisp, viva-ready breakdown of Type I vs Type II errors, statistical power, and exact sample size calculations.\n\nInside this carousel:\n- Clear comparison of alpha and beta errors\n- Exact Z-values and core thesis formulas\n- Two step-by-step worked examples (prevalence study + RCT)\n- Common viva traps examiners love to ask\n\nWhich biostatistics topic trips you up the most in theory or thesis defence? Drop it below!\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#biostatistics",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#pgresident",
+    "#medicalresearch",
+    "#samplesize",
+    "#medicalthesis",
+    "#statisticalpower",
+    "#type1error",
+    "#type2error",
+    "#researchmethodology",
+    "#paediatricresident",
+    "#dnbviva",
+    "#mdviva"
+  ],
+  "references": [
+    "Indrayan A, Malhotra RK. Medical Biostatistics. 4th ed. CRC Press; 2017.",
+    "Park K. Park's Textbook of Preventive and Social Medicine. 27th ed. Bhanot Publishers; 2023.",
+    "Charan J, Biswas T. How to calculate sample size for different study designs in medical research? Indian J Psychol Med. 2013;35(2):121-126.",
+    "Hulley SB, Cummings SR, Browner WS, Grady DG, Newman TB. Designing Clinical Research. 4th ed. Lippincott Williams & Wilkins; 2013."
+  ],
+  "doctor_check": [
+    "Slide 2: Replaced 'accepting false H0' with 'failing to reject false H0' (standard statistical terminology tested in viva).",
+    "Slide 4: Replaced 'prevalence (p)' with 'p(1-p)' when stating higher variability increases n, since p > 0.50 decreases p(1-p).",
+    "Slide 5: Added '(arm)' to the two-proportions formula to clarify the result is per group rather than total sample size.",
+    "Slide 7: Added '(g/dL)' unit to mean Hb rise in the subtitle for clinical completeness."
+  ],
+  "slot": "evening",
+  "format": "Viva questions with crisp model answers",
+  "theme": "sunny",
+  "ist_date": "2026-12-27"
+}
