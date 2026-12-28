@@ -1,0 +1,150 @@
+{
+  "topic": "Respiratory distress in newborn: causes",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "Neonatal Respiratory Distress PYQs 🫁",
+      "subtitle": "High-yield causes, X-ray findings & exam pearls for NEET-PG",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "👶",
+      "title": "Respiratory Distress Syndrome (RDS)",
+      "subtitle": "Prematurity + Surfactant deficiency",
+      "points": [
+        "Risk factor: **Prematurity** (<34 wks), maternal **diabetes**, male gender",
+        "Deficiency of **dipalmitoylphosphatidylcholine** from Type II pneumocytes",
+        "CXR: **Ground-glass opacity** with prominent **air bronchograms**",
+        "Antenatal prevention: **Dexamethasone** or betamethasone to mother",
+        "Lecithin/Sphingomyelin (L/S) ratio **< 2.0** indicates lung immaturity"
+      ],
+      "highlight": "Exam Pearl: Maternal HTN and PROM actually accelerate surfactant production!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🫁",
+      "title": "Transient Tachypnea of Newborn",
+      "subtitle": "Delayed clearance of fetal lung fluid",
+      "points": [
+        "Classic history: **Term newborn** born via elective **LSCS** without labor",
+        "Pathophysiology: Delayed clearance of **fetal lung fluid** by ENaC channels",
+        "CXR: **Interlobar fissure fluid**, **perihilar streaking** & hyperinflation",
+        "Clinical course: **Self-limiting** within **24–72 hours** with supportive oxygen"
+      ],
+      "highlight": "PYQ Alert: Benign condition, usually needs minimal supportive management."
+    },
+    {
+      "kind": "points",
+      "emoji": "⚠️",
+      "title": "Meconium Aspiration Syndrome",
+      "subtitle": "Post-term + Hypoxia in-utero",
+      "points": [
+        "Risk factors: **Post-term babies**, **fetal distress**, intrauterine hypoxia",
+        "Causes **airway obstruction** (ball-valve effect) & **chemical pneumonitis**",
+        "CXR: **Patchy infiltrates** with **coarse opacities** & hyperinflation",
+        "Complication: **Persistent Pulmonary Hypertension** of the Newborn (PPHN)"
+      ],
+      "highlight": "Key finding: Scaphoid abdomen is NOT seen here (think CDH instead)."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "RDS vs TTN: Quick Comparison",
+      "subtitle": "RDS (HMD) || TTN (Wet Lung)",
+      "points": [
+        "Preterm (usually <34 wks) || Term / Late Preterm",
+        "Surfactant deficiency || Delayed lung fluid absorption",
+        "Ground-glass opacities || Interlobar fissure fluid",
+        "Needs CPAP ± surfactant || Self-resolves in 24–72 hours"
+      ],
+      "highlight": "NEET-PG favorite contrast question!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🩺",
+      "title": "Surgical Causes of Distress",
+      "subtitle": "Must-know congenital anomalies",
+      "points": [
+        "**Congenital Diaphragmatic Hernia**: Left side (**Bochdalek**), **scaphoid abdomen**",
+        "CDH rule: **Bag-mask ventilation contraindicated** (causes bowel distension)",
+        "**Congenital Lobar Emphysema**: Hyperlucent single lobe (usually **left upper lobe**)",
+        "**Tracheoesophageal Fistula**: Excessive **drooling**, distress on first feed"
+      ],
+      "highlight": "Red Flag: Immediate endotracheal intubation required for CDH at birth!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "💡",
+      "title": "ADAPT",
+      "subtitle": "5 Top Causes of Neonatal Respiratory Distress",
+      "points": [
+        "A - **Asphyxia** / Birth Hypoxia",
+        "D - **Deficiency** of Surfactant (RDS)",
+        "A - **Aspiration** of Meconium (MAS)",
+        "P - **Pneumonia** (GBS / Gram-negative bacteria)",
+        "T - **Transient** Tachypnea of Newborn (TTN)"
+      ],
+      "highlight": "High-yield differential diagnosis list for pediatric rounds!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "Silverman-Andersen Score Pearl",
+      "subtitle": "Assesses severity of respiratory distress in preterm infants",
+      "points": [
+        "5 signs: **chest lag**, **intercostal** & **xiphoid** retractions, **flaring**, **grunt**",
+        "Score range: **0 to 10** (0 = No distress, 10 = Severe distress)",
+        "Unlike Apgar, a **higher score** in Silverman & Downes' means **worse** distress"
+      ],
+      "highlight": "Silverman-Andersen is preferred in preterms; Downes' score in term babies."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates & interns",
+        "Save for quick NEET-PG / INI-CET revision",
+        "Comment below: What topic should we cover next?"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Neonatal respiratory distress is one of the highest-yielding topics in Pediatrics for NEET-PG & INI-CET! 🫁\n\nHere is a quick high-yield revision of RDS, TTN, MAS, and surgical causes like CDH with classic X-ray findings.\n\nQuick key points:\n• RDS = Premature + Ground-glass appearance\n• TTN = LSCS Term baby + Interlobar fissure fluid\n• MAS = Post-term + Patchy infiltrates\n• CDH = Scaphoid abdomen + Bag-mask contraindicated!\n\nWhich cause of neonatal respiratory distress is a strict contraindication to bag-mask ventilation?\n\nSave 🔖 & share with a batchmate!\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neonatology",
+    "#neetpg",
+    "#inicet",
+    "#fmge",
+    "#medicalstudents",
+    "#mbbs",
+    "#pediatricresident",
+    "#paediatrickortreats",
+    "#highyield",
+    "#meded",
+    "#neonatalcare",
+    "#respiratorydistress",
+    "#surfactant",
+    "#usmle"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st/22nd Edition",
+    "Cloherty and Stark's Manual of Neonatal Care, 9th Edition",
+    "IAP Textbook of Pediatrics"
+  ],
+  "doctor_check": [
+    "Slide 3: Replaced 'sunburst pattern' on TTN CXR with standard textbook findings ('perihilar streaking & hyperinflation') and updated the caption question accordingly.",
+    "Slide 5: Qualified RDS gestational age as 'usually <34 wks' and management as 'CPAP ± surfactant'.",
+    "Slide 7: Updated neonatal pneumonia pathogens to '(GBS / Gram-negative bacteria)' to include common Indian NICU organisms alongside GBS.",
+    "Slide 8: Corrected major factual error claiming Downes' score increases with improvement (both Silverman-Andersen and Downes' scores indicate worse distress at higher scores; contrasted with Apgar instead). Listed all 5 Silverman-Andersen parameters accurately (including both intercostal and xiphoid retractions)."
+  ],
+  "slot": "morning",
+  "format": "Rapid-fire exam one-liners (PYQ style)",
+  "theme": "pastel",
+  "ist_date": "2026-12-28"
+}
