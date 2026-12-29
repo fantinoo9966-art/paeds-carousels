@@ -1,0 +1,140 @@
+{
+  "topic": "Acute flaccid paralysis and Guillain-Barre syndrome",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧠",
+      "title": "Can you crack this AFP case?",
+      "subtitle": "A 7-year-old with progressive leg weakness—spot the red flags",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🔍",
+      "title": "Clinical Case & Clues",
+      "subtitle": "Evaluate the presentation before swiping",
+      "points": [
+        "7-yr boy with **ascending weakness** for 3 days post-URI.",
+        "**Areflexia** in lower limbs; plantar reflexes flexor.",
+        "Mild **stocking-glove paresthesias**; no sensory level.",
+        "CSF (day 7): **Protein 140 mg/dL**, cells 2/µL, normal glucose."
+      ],
+      "highlight": "Pause & comment your diagnosis + immediate bedside test!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💡",
+      "title": "Diagnosis: Guillain-Barré Syndrome",
+      "subtitle": "Most common cause of AFP in the post-polio era",
+      "points": [
+        "**AIDP** is the classic demyelinating form; **AMAN** is common in Asia.",
+        "Classic trigger: **Campylobacter jejuni** (also CMV, EBV, Mycoplasma).",
+        "CSF shows **albuminocytologic dissociation** after week 1.",
+        "Normal CSF protein in **week 1** does NOT exclude GBS."
+      ],
+      "highlight": "Exam pearl: >50 cells/µL in CSF? Think polio, enterovirus, or HIV!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "AFP Differential Diagnosis",
+      "subtitle": "GBS || Transverse Myelitis",
+      "points": [
+        "**Symmetric** ascending weakness || **Sensory level** & back pain",
+        "Bladder/bowel **usually spared** || **Early** sphincter dysfunction",
+        "**Normal** CSF cells, high protein || CSF **pleocytosis** + high protein",
+        "MRI: **Cauda equina** enhancement || MRI: **Cord T2 hyperintensity**"
+      ],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "PICU Red Flags & Monitoring",
+      "subtitle": "Respiratory failure can progress silently",
+      "points": [
+        "Check **single-breath count (<15)** in older kids & neck flexors.",
+        "Monitor **bulbar palsy**: weak cough, pooling, nasal voice.",
+        "**Autonomic dysfunction**: labile BP, arrhythmias, ileus.",
+        "Intubate early if **VC <15–20 mL/kg** or **|NIF| <20–30 cmH2O**."
+      ],
+      "highlight": "Red flag: Never wait for hypoxia or hypercapnia to intubate!"
+    },
+    {
+      "kind": "points",
+      "emoji": "💉",
+      "title": "Treatment & AFP Surveillance",
+      "subtitle": "Immunotherapy + Mandatory NPSP reporting",
+      "points": [
+        "**IVIG 2 g/kg** total IV over 2–5 days (e.g., 0.4 g/kg/d × 5d).",
+        "Alternative: **Plasmapheresis** (4–5 exchanges); don't combine.",
+        "**Corticosteroids** are NOT effective in paediatric GBS.",
+        "Notify **AFP (<15 yrs)** to NPSP; collect **2 stool samples**."
+      ],
+      "highlight": "Stool: 2 samples, ≥24h apart, within 14 days of paralysis onset."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "GBS Variants & Viva Pearls",
+      "subtitle": "Must-know facts for MD/DNB theory & practicals",
+      "points": [
+        "**Miller Fisher**: Ophthalmoplegia, ataxia, areflexia (anti-GQ1b).",
+        "**AMAN**: Pure motor axonal, severe, post-C. jejuni (anti-GM1).",
+        "**~85% of children** achieve full functional recovery."
+      ],
+      "highlight": "Exam pearl: Prolonged F-wave latency is the earliest NCS finding!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batchmates",
+        "Comment the next neuro viva topic you want",
+        "Check our PICU series for emergency protocols"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Can you spot the subtle PICU red flags in a child with acute flaccid paralysis before respiratory failure hits? 🧠\n\nIn the post-polio era, Guillain-Barré syndrome (GBS) is the leading cause of AFP in children—and a guaranteed MD/DNB long case and viva favourite.\n\nSwipe through for:\n• A step-by-step clinical quiz & CSF breakdown\n• GBS vs Transverse Myelitis bedside comparison\n• Intubation thresholds (don't wait for SpO2 to drop!)\n• Exact IVIG dosing & India's NPSP AFP stool protocol\n\nWhat is the first bedside pulmonary test you perform in a child with suspected GBS? Drop your answer below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#pediatricsresident",
+    "#neetpg",
+    "#inicet",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#acuteflaccidparalysis",
+    "#guillainbarresyndrome",
+    "#gbs",
+    "#pediatricneurology",
+    "#picu",
+    "#afpsurveillance",
+    "#npsp",
+    "#medicalquiz",
+    "#clinicalcase",
+    "#meded",
+    "#indianmedicalstudent",
+    "#paediatricsmadesimple"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics (Guillain-Barré Syndrome & Acute Flaccid Paralysis)",
+    "WHO-NPSP India Field Guide: Surveillance of Acute Flaccid Paralysis (AFP)",
+    "IAP Standard Treatment Guidelines: Guillain-Barré Syndrome"
+  ],
+  "doctor_check": [
+    "Slide 3: Clarified GBS subtypes—AIDP as classic demyelinating form and AMAN as common in Asia (per Nelson).",
+    "Slide 5: Noted single-breath count applies to older cooperative children, and changed threshold wording to VC <15–20 mL/kg and |NIF| <20–30 cmH2O (magnitude) to avoid negative-pressure sign ambiguity.",
+    "Slide 6: Clarified plasmapheresis (4–5 exchanges) as an alternative to IVIG rather than add-on (do not combine), and updated stool collection interval to ≥24h apart per WHO-NPSP standard.",
+    "Slide 7: Refined paediatric full recovery rate to ~85% per Nelson.",
+    "References: Standardized titles without uncertain edition or combined guideline wording."
+  ],
+  "slot": "evening",
+  "format": "Clinical quiz: 'Guess the diagnosis' with clues, answer and explanation on later slides",
+  "theme": "fresh",
+  "ist_date": "2026-12-29"
+}
