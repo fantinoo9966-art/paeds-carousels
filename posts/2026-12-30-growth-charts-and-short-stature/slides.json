@@ -1,0 +1,160 @@
+{
+  "topic": "Growth charts and short stature",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "📏",
+      "title": "Growth Charts & Short Stature HY",
+      "subtitle": "WHO vs IAP charts, CDGP vs FSS & workup pearls",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "📊",
+      "title": "Which Growth Chart to Use? (India)",
+      "subtitle": "Age & condition-specific standards",
+      "points": [
+        "**0–5 years:** Use **WHO MGRS (2006)** growth standards universally",
+        "**5–18 years:** Use **Revised IAP 2015** charts for Indian kids",
+        "**Preterm <37 wks:** **Fenton** (≤50 wks PCA) or **Intergrowth-21st** (≤64 wks)",
+        "**BMI-for-age:** Preferred **>2 yrs** (WHO) & **5–18 yrs** (IAP)",
+        "**Syndrome charts:** Specific charts for **Down**, **Turner**, **Achondroplasia**"
+      ],
+      "highlight": "WHO 0-5 yrs = prescriptive standard; IAP 5-18 yrs = Indian growth reference."
+    },
+    {
+      "kind": "points",
+      "emoji": "📐",
+      "title": "Short Stature & Height Velocity",
+      "subtitle": "Key definitions & normal growth rates",
+      "points": [
+        "**Short stature:** Height **<3rd centile** or **<-2 SD** for age & sex",
+        "**Severe SS:** Height **<-3 SD**; needs prompt **pathological** workup",
+        "**Height velocity:** Most **sensitive indicator** of growth failure",
+        "**Normal HV:** **~25 cm/yr** (0–1y), **10–12** (1–2y), **5–6 cm/yr** (4y–puberty)",
+        "**Mid-parental ht:** Boys **(F+M+13)/2**; Girls **(F+M-13)/2** (±8.5 cm)"
+      ],
+      "highlight": "Red flag: Prepubertal height velocity <4 cm/year strongly suggests pathology."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "CDGP vs Familial Short Stature",
+      "subtitle": "CDGP || Familial (FSS)",
+      "points": [
+        "Delayed puberty in family || Short stature in parents",
+        "Bone age < Chronological age || Bone age = Chronological age",
+        "Height age = Bone age (BA < CA) || Height age < Bone age = CA",
+        "Normal HV; delayed growth spurt || Normal HV; normal pubertal timing",
+        "Final adult height is NORMAL || Final adult height is SHORT (within MPH)"
+      ],
+      "highlight": "PYQ Classic: BA < CA with normal HV & family history of late puberty = CDGP!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "🦴",
+      "title": "Proportionate vs Disproportionate",
+      "subtitle": "Proportionate || Disproportionate",
+      "points": [
+        "Normal US:LS ratio for age || Abnormal US:LS ratio for age",
+        "Normal variants: CDGP, FSS || Short limbs (High US:LS): Achondroplasia",
+        "Endocrine/Systemic: GHD, Celiac, CKD || Short trunk (Low US:LS): MPS, SED",
+        "US:LS: 1.7 (birth) -> 1.0 (10 yrs) || Rickets: Bowing + high US:LS ratio"
+      ],
+      "highlight": "Exam pearl: Arm span > Height by >5 cm suggests Marfan or short-trunk dysplasia."
+    },
+    {
+      "kind": "points",
+      "emoji": "🧬",
+      "title": "Endocrine & Pathological Clues",
+      "subtitle": "High-yield clinical pointers",
+      "points": [
+        "**GH deficiency:** **High wt-for-ht**, **cherubic** face, micropenis, BA < CA",
+        "**Hypothyroidism:** **Severe BA delay** (**BA << HA**), lethargy, constipation",
+        "**Turner (45,X):** **Karyotype** in all **unexplained short girls**",
+        "**Celiac disease:** Screen **unexplained SS** (**anti-tTG IgA** + total IgA)",
+        "**Cushing syndrome:** **Weight goes UP** while **height drops** centiles"
+      ],
+      "highlight": "Red flag: Weight centile UP + Height centile DOWN = Endocrine cause!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Workup & GH Therapy Pearls",
+      "subtitle": "Investigations & treatment cut-offs",
+      "points": [
+        "**First-line:** **Bone age** (left hand-wrist), CBC, **TSH/FT4**, **anti-tTG**, KFT",
+        "**GHD screen:** **IGF-1 & IGFBP-3** (**IGFBP-3** preferred if **<3 yrs**)",
+        "**GH stimulation:** **2 tests** (Clonidine/Glucagon); peak **<10 ng/mL** (textbook)",
+        "**rhGH (GHD):** **0.025–0.05 mg/kg/day SC** at bedtime (more in Turner/CKD)",
+        "**Bone age site:** **Left hand-wrist** (>1 yr); **knee/ankle** in infants"
+      ],
+      "highlight": "Exam pearl: Congenital hypothyroidism retains infantile US:LS ratio with BA << HA."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎯",
+      "title": "High-Yield Exam Takeaways",
+      "subtitle": "Must-know numbers for NEET-PG / INI-CET",
+      "points": [
+        "**US:LS ratio:** **1.7:1** (birth) → **1.3:1** (3 yrs) → **1.0:1** (10 yrs)",
+        "**Pathology clue:** **HV <4 cm/yr** (4y–puberty) or crossing **≥2 centiles** (>2y)",
+        "**BA comparison:** **BA << HA < CA** = Hypothyroid; **BA = HA < CA** = CDGP"
+      ],
+      "highlight": "Always order karyotype in a short girl & anti-tTG in unexplained short stature!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🩺",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your MBBS / PG batchmates",
+        "Comment the next pediatrics topic you want!"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Struggling to keep growth charts and short stature differentials straight for NEET-PG / INI-CET? 📏\n\nHere is a crisp, high-yield revision deck covering everything examiners love to test:\n• WHO (0–5 yrs) vs Revised IAP 2015 (5–18 yrs) & preterm charts\n• CDGP vs Familial Short Stature (BA, HA, CA & adult height)\n• US:LS ratios, proportionate vs disproportionate clues\n• Endocrine red flags, first-line workup & rhGH dosing\n\nQuick MCQ check: A 9-year-old girl has height <-2.5 SD with normal proportions and no Turner stigmata—what test must you NOT miss?\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#medicalstudent",
+    "#pediatricsresident",
+    "#shortstature",
+    "#growthcharts",
+    "#iapguidelines",
+    "#whogrowthcharts",
+    "#pediatricendocrinology",
+    "#growthhormone",
+    "#turnersyndrome",
+    "#cdgp",
+    "#meded",
+    "#neetpgpreparation",
+    "#fmge",
+    "#usmle",
+    "#pediatricstutorial"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Growth Assessment and Short Stature)",
+    "Indian Academy of Pediatrics (IAP) Revised Growth Charts for 5–18 Years (2015)",
+    "WHO Multicentre Growth Reference Study (MGRS) Child Growth Standards (2006)",
+    "Ghai Essential Pediatrics, 9th/10th Edition (Normal Growth & Disorders of Growth)",
+    "IAP Standard Treatment Guidelines (2022): Short Stature"
+  ],
+  "doctor_check": [
+    "Slide 2: Clarified preterm chart PCA cut-offs—Fenton up to 50 wks PCA and Intergrowth-21st up to 64 wks PCA.",
+    "Slide 3: Changed first-year normal height velocity from '>25 cm/yr' to '~25 cm/yr' and updated mid-parental height target range to '±8.5 cm' per Nelson 21st Edition.",
+    "Slide 7: Specified that 2 GH stimulation tests are required for GHD diagnosis, qualified the <10 ng/mL peak cut-off as '(textbook)', and replaced 'HS' with 'at bedtime' for clarity.",
+    "Slide 8: Qualified that crossing ≥2 centile lines is a pathology clue after age 2 years (to distinguish from physiological catch-up/catch-down growth in infancy).",
+    "References: Updated the IAP short stature guideline citation to IAP Standard Treatment Guidelines (2022): Short Stature."
+  ],
+  "slot": "morning",
+  "format": "High-yield summary of the topic",
+  "theme": "notebook",
+  "ist_date": "2026-12-30"
+}
