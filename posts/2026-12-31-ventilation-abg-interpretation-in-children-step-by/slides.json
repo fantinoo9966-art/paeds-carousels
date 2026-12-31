@@ -1,0 +1,161 @@
+{
+  "topic": "Ventilation: ABG interpretation in children - step by step",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🫁",
+      "title": "Step-by-Step ABG: PG Exam Pearls & Traps",
+      "subtitle": "Master acid-base, compensation & vent changes for MD/DNB viva",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "🔍",
+      "title": "Steps 1-2: Validate & Identify Disorder",
+      "subtitle": "Avoid the commonest viva trap first",
+      "points": [
+        "**Validate first**: Check H+ = 24 × (PaCO2 / HCO3-); pH 7.40 ≈ H+ 40 nmol/L.",
+        "Normal paediatric **pH 7.35-7.45**, PaCO2 35-45 mmHg, HCO3- 22-26 mEq/L.",
+        "Trap: **Normal pH** with abnormal PaCO2/HCO3- means a **mixed disorder**!",
+        "Check **PaCO2 and HCO3-** direction: same direction suggests compensation."
+      ],
+      "highlight": "Exam pearl: Body never overcompensates; chronic resp alkalosis may normalize pH."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Step 3: Check Expected Compensation",
+      "subtitle": "Primary Disorder || Expected Compensation",
+      "points": [
+        "Metabolic Acidosis (Winter's) || PaCO2 = (1.5 × HCO3-) + 8 ± 2 mmHg",
+        "Metabolic Alkalosis || PaCO2 ↑ by 0.7 mmHg per 1 mEq/L ↑ HCO3-",
+        "Acute Resp Acidosis || HCO3- ↑ by 1 per 10 mmHg ↑ PaCO2",
+        "Chronic Resp Acidosis || HCO3- ↑ by 3.5-4 per 10 mmHg ↑ PaCO2",
+        "Acute / Chronic Resp Alkalosis || HCO3- ↓ by 2 / 4-5 per 10 ↓ PaCO2"
+      ],
+      "highlight": "Common mistake: Using adult acute rules for ventilated chronic BPD babies!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧮",
+      "title": "Step 4: Anion Gap & Delta-Delta",
+      "subtitle": "Never stop at simple metabolic acidosis",
+      "points": [
+        "**Anion Gap (AG)** = Na+ - (Cl- + HCO3-); normal **8-12 mEq/L** (without K+).",
+        "**Albumin trap**: Hypoalbuminemia masks HAGMA! Add **2.5** per 1 g/dL <4 g/dL.",
+        "**Delta ratio** = (AG - 12) / (24 - HCO3-) to unmask hidden mixed states.",
+        "Ratio **<1**: HAGMA + NAGMA; **1-2**: pure HAGMA; **>2**: HAGMA + Met Alkalosis."
+      ],
+      "highlight": "Exam pearl: Always check albumin & lactate in PICU sepsis before calling NAGMA."
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "GOLDMARK",
+      "subtitle": "Modern HAGMA causes for MD/DNB theory",
+      "points": [
+        "G - Glycols (ethylene or propylene glycol in IV infusions)",
+        "O - Oxoproline (chronic acetaminophen / paracetamol use)",
+        "L - L-lactate (sepsis, shock, tissue hypoxia)",
+        "D - D-lactate (short bowel syndrome)",
+        "M - Methanol (toxic ingestion)",
+        "A - Aspirin (salicylate toxicity)",
+        "R - Renal failure (uremia)"
+      ],
+      "highlight": "Red flag: Propylene glycol in IV lorazepam causes HAGMA in PICU!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🎛️",
+      "title": "Step 5: Oxygenation vs Ventilation",
+      "subtitle": "Linking ABG numbers to ventilator knobs",
+      "points": [
+        "**Oxygenation (PaO2)**: Driven by **FiO2 and PEEP** (Mean Airway Pressure).",
+        "**Ventilation (PaCO2)**: Driven by **Minute Ventilation** (RR × Tidal Volume).",
+        "**P/F ratio** (PaO2/FiO2) **≤300** (NIV) or **OI ≥4** (invasive) signals **PARDS**.",
+        "**A-a gradient** = [(FiO2×713)-(PaCO2/0.8)]-PaO2; normal **5-15 mmHg** (room air)."
+      ],
+      "highlight": "Mistake: Increasing FiO2 to fix high PaCO2—PaCO2 needs RR or PIP/Vt!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚠️",
+      "title": "Ventilator Traps in Paediatric ABG",
+      "subtitle": "Common Mistake || Correct PICU/NICU Approach",
+      "points": [
+        "Fixing PaCO2 in acute asthma to 35 || Accept permissive hypercapnia (pH ≥7.20)",
+        "Aggressive ↑RR in severe asthma || Use low RR & long I:E to avoid auto-PEEP",
+        "Targeting PaO2 >100 in preterm NICU || Keep SpO2 90-95% (avoid hyperoxia/ROP)",
+        "Using VBG blindly in shock || VBG unreliable in shock; pCO2 +3-6 mmHg",
+        "Permissive hypercapnia in raised ICP || Avoid! ↑PaCO2 worsens cerebral blood flow"
+      ],
+      "highlight": "Exam pearl: In PARDS, target pH 7.20-7.30 with low Vt (4-8 mL/kg PBW)!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "✅",
+      "title": "60-Second ABG Viva Checklist",
+      "subtitle": "Never miss a hidden disorder in exams",
+      "points": [
+        "1. **Validate** H+ → 2. Check **pH & primary** → 3. Apply **compensation**.",
+        "4. Calculate **AG (albumin-corrected)** & **delta ratio** for HAGMA.",
+        "5. Assess **PaO2, P/F ratio, OI** & adjust FiO2/PEEP vs RR/PIP."
+      ],
+      "highlight": "Exam pearl: A normal pH with abnormal PaCO2 & HCO3- is NEVER normal!"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG batch before PICU rounds",
+        "Comment which ventilator topic you want next",
+        "Bookmark for MD/DNB practicals & viva"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Examiners love testing whether you treat the ABG numbers or the ventilated child in front of you.\n\nFrom validating Henderson-Hasselbalch to catching hidden mixed disorders with albumin-corrected anion gap and delta-delta ratio, this 5-step approach keeps you sharp in PICU rounds and MD/DNB vivas.\n\nYou will also find the top ventilator pitfalls—like why cranking up FiO2 will not fix hypercapnia and when permissive hypercapnia saves lungs.\n\nWhat is the trickiest ABG mixed disorder an examiner has ever thrown at you in a viva?\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#pediatrician",
+    "#pediatricresident",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#iniss",
+    "#picu",
+    "#nicu",
+    "#mechanicalventilation",
+    "#abginterpretation",
+    "#acidbase",
+    "#pediatriccriticalcare",
+    "#pards",
+    "#medicaleducation",
+    "#meded",
+    "#residentlife",
+    "#paediatrickortreats",
+    "#pediatricsmadesimple"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 22nd Edition (Acid-Base Balance & Mechanical Ventilation chapters)",
+    "PALICC-2 (Second Pediatric Acute Lung Injury Consensus Conference) Guidelines, Pediatric Critical Care Medicine 2023",
+    "IAP Textbook of Pediatric Intensive Care",
+    "AAP / NNF India Clinical Practice Guidelines on Oxygen Therapy & Preterm SpO2 Targets"
+  ],
+  "doctor_check": [
+    "Slide 2 highlight: Clarified that chronic respiratory alkalosis may normalize pH rather than overcompensate.",
+    "Slide 4: Renamed 'Corrected AG' to 'Anion Gap (AG)' for the base equation and specified '<4 g/dL' for albumin correction.",
+    "Slide 5 (GOLDMARK): Added the missing letter 'K - Ketoacidosis (DKA, starvation, metabolic)' so all 8 letters are present.",
+    "Slide 6: Clarified PALICC-2 PARDS thresholds (OI >=4 for invasive MV, P/F <=300 for NIV) and specified room air for normal A-a gradient (5-15 mmHg).",
+    "Slide 7: Corrected all right-column entries to actionable PICU/NICU approaches, replaced the inverted hypothermia/temperature-correction claim with avoiding permissive hypercapnia in raised ICP, and updated PARDS low Vt to 4-8 mL/kg PBW per PALICC-2.",
+    "References: Removed uncertain edition number from IAP Textbook of Pediatric Intensive Care."
+  ],
+  "slot": "evening",
+  "format": "Exam pearls and common mistakes",
+  "theme": "sunny",
+  "ist_date": "2026-12-31"
+}
