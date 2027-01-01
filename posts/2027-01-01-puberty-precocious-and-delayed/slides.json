@@ -1,0 +1,163 @@
+{
+  "topic": "Puberty: precocious and delayed",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🩺",
+      "title": "Puberty Disorders: High-Yield Revision",
+      "subtitle": "Cut-offs, mnemonics & PYQs for NEET-PG / INI-CET",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "📏",
+      "title": "Normal Milestones & Age Cut-Offs",
+      "subtitle": "First signs & textbook thresholds",
+      "points": [
+        "Girls normal: **8–13 yrs**; first sign is usually **thelarche** (B2)",
+        "Boys normal: **9–14 yrs**; first sign is **testis ≥4 mL** (Prader)",
+        "Precocious: secondary signs **<8 yrs (girls)** or **<9 yrs (boys)**",
+        "Delayed: no pubertal signs by **13 yrs (girls)** or **14 yrs (boys)**",
+        "Growth spurt: **early (Tanner 2–3)** in girls; **late (Tanner 3–4)** in boys"
+      ],
+      "highlight": "Exam pearl: Pubarche is adrenal (DHEAS); thelarche/testis growth is HPG axis."
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Precocious Puberty: CPP vs PPP",
+      "subtitle": "Central (GnRH-dep) || Peripheral (GnRH-indep)",
+      "points": [
+        "HPG axis **activated** (↑ LH/FSH) || HPG axis **suppressed** (↓ LH/FSH)",
+        "Consonant / **isosexual** progress || May be **contrasexual** / dyssynchronous",
+        "Girls: **~90% idiopathic** || Causes: **CAH**, McCune-Albright, tumors",
+        "Boys: **>50% CNS lesion** (hamartoma) || Testotoxicosis, Leydig / **hCG tumor**",
+        "Rx: **GnRH agonist** (leuprolide) || Rx: Treat **cause** / block hormone"
+      ],
+      "highlight": "Red flag: Brain MRI is mandatory in ALL boys with CPP & girls <6 yrs!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🧠",
+      "title": "WATCH",
+      "subtitle": "Causes of Peripheral Precocious Puberty",
+      "points": [
+        "W - **Van Wyk-Grumbach** (severe hypothyroidism; **delayed** bone age)",
+        "A - **Adrenal** (CAH, tumors) & McCune-**Albright** syndrome (GNAS)",
+        "T - **Tumors** (granulosa, Leydig) & **Testotoxicosis** (familial)",
+        "C - **Cysts** (autonomous ovarian) & exogenous **Creams**/steroids",
+        "H - **hCG-secreting** tumors (CNS germinoma, hepatoblastoma)"
+      ],
+      "highlight": "Exam pearl: All precocious puberty advances bone age EXCEPT hypothyroidism!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🔬",
+      "title": "Workup & Rx of Precocious Puberty",
+      "subtitle": "Must-know investigations & management",
+      "points": [
+        "**Bone age X-ray** (left hand/wrist): **advanced** (except hypothyroidism)",
+        "**GnRH stim test**: peak **LH >5 IU/L** (ICMA) confirms **CPP**",
+        "**MRI brain**: must in **all boys** & girls **<6 yrs** with CPP",
+        "**GnRH agonists** (IM/SC **leuprolide**, triptorelin): DOC for **CPP**",
+        "McCune-Albright: **Coast-of-Maine** macules, **fibrous dysplasia**, PPP"
+      ],
+      "highlight": "Exam pearl: Hypothalamic hamartoma classically causes gelastic (laughing) seizures."
+    },
+    {
+      "kind": "points",
+      "emoji": "⏳",
+      "title": "Delayed Puberty & CDGP",
+      "subtitle": "Definitions & commonest cause",
+      "points": [
+        "No **thelarche by 13 yrs** (girls) or **testis <4 mL by 14 yrs** (boys)",
+        "Also delayed if **>4–5 yrs** lapse from onset to pubertal completion",
+        "**CDGP** (Constitutional Delay): **commonest cause**, esp. in **boys**",
+        "CDGP: **+ve family Hx**, normal growth rate, **BA = HA < Chrono age**",
+        "Primary amenorrhea: no menses by **15 yrs** (B2+) or **13 yrs** (no B2)"
+      ],
+      "highlight": "Exam pearl: CDGP needs reassurance; short low-dose sex steroid course if distressed."
+    },
+    {
+      "kind": "compare",
+      "emoji": "🧬",
+      "title": "Hypogonadism: Central vs Gonadal",
+      "subtitle": "Hypogonadotropic (↓LH/FSH) || Hypergonadotropic (↑LH/FSH)",
+      "points": [
+        "Site: **Hypothalamus / Pituitary** || Site: **Gonads** (ovary / testis)",
+        "**CDGP** (functional/transient) || **Turner** (45,X — girls)",
+        "**Kallmann** (anosmia + ↓GnRH) || **Klinefelter** (47,XXY — boys)",
+        "Craniopharyngioma, chronic illness || Chemo/radiation, mumps orchitis",
+        "Rx: **Sex steroids** / pulsatile GnRH || Rx: **Sex-steroid** replacement"
+      ],
+      "highlight": "Exam pearl: Kallmann syndrome = anosmia + hypogonadotropic hypogonadism."
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "⚡",
+      "title": "NEET-PG / INI-CET Rapid Pearls",
+      "subtitle": "High-yield revision checklist",
+      "points": [
+        "Girls: **thelarche** first (8–13 yrs); Boys: **testis ≥4 mL** (9–14 yrs)",
+        "Precocious (<8F / <9M): **LH >5 IU/L** on GnRH stim = **Central (CPP)**",
+        "Delayed (no signs by **13F / 14M**): **CDGP** commonest; **BA = HA < CA**",
+        "**Coast-of-Maine** = McCune-Albright; **Coast-of-California** = NF-1"
+      ],
+      "highlight": "CPP = GnRH agonist Rx; Hypothyroidism = precocious puberty + DELAYED bone age."
+    },
+    {
+      "kind": "cta",
+      "emoji": "🔖",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your PG study batch",
+        "Comment the next topic you want"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Puberty disorders are guaranteed high-yield questions in NEET-PG & INI-CET — don't mix up the cut-offs!\n\nInside this quick revision carousel:\n• Exact age cut-offs & first clinical signs in girls vs boys\n• Central vs Peripheral precocious puberty at a glance\n• WATCH mnemonic for peripheral causes (including the Van Wyk-Grumbach bone-age trap!)\n• CDGP vs Kallmann vs Turner/Klinefelter differentiation\n\nQuick MCQ check in the comments: Which cause of precocious puberty presents with DELAYED bone age?\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#neetpg",
+    "#inicet",
+    "#mbbs",
+    "#pediatricendocrinology",
+    "#precociouspuberty",
+    "#delayedpuberty",
+    "#medicalstudent",
+    "#neetpgpreparation",
+    "#inicetpreparation",
+    "#fmge",
+    "#nextexam",
+    "#mednotes",
+    "#paediatrics",
+    "#paediatrickortreats",
+    "#endocrinology",
+    "#tannerstaging",
+    "#mccunealbright",
+    "#medicalmnemonics",
+    "#pgmedical"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st Edition (Disorders of Puberty)",
+    "IAP Textbook of Pediatrics / IAP Standard Treatment Guidelines (Precocious & Delayed Puberty)",
+    "Sperling Pediatric Endocrinology, 5th Edition (Puberty & Its Disorders)"
+  ],
+  "doctor_check": [
+    "Slide 2: Qualified thelarche as 'usually **thelarche**' because pubarche can occasionally precede thelarche (~15% of girls).",
+    "Slide 3: Refined CPP in girls to '~90% idiopathic' and clarified PPP treatment wording ('Treat cause / block hormone').",
+    "Slide 4: Corrected the WATCH mnemonic—McCune-Albright syndrome (somatic mosaic GNAS mutation, non-hereditary) was wrongly grouped under 'Hereditary'; moved McCune-Albright to A, Testotoxicosis to T, and hCG-secreting tumors to H, and used full name 'Van Wyk-Grumbach'.",
+    "Slide 5: Fixed contradiction in bone age point ('advanced (except hypothyroidism)' instead of stating advanced in all PPP) and noted ICMA assay for peak LH >5 IU/L.",
+    "Slide 6: Clarified pubertal tempo criterion as '>4–5 yrs lapse from onset to pubertal completion'.",
+    "Slide 7: Qualified CDGP as '(functional/transient)' under hypogonadotropic hypogonadism.",
+    "Slide 8: Replaced '>13F / >14M' with 'no signs by 13F / 14M' to match exact diagnostic thresholds.",
+    "References: Replaced generic 'IAP Guidelines on Pediatric Endocrinology' with 'IAP Standard Treatment Guidelines (Precocious & Delayed Puberty)'."
+  ],
+  "slot": "morning",
+  "format": "Mnemonic-led revision (one strong mnemonic slide plus supporting facts)",
+  "theme": "sunset",
+  "ist_date": "2027-01-01"
+}
