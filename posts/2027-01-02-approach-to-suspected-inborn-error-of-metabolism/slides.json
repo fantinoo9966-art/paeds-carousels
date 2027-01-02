@@ -1,0 +1,161 @@
+{
+  "topic": "Approach to suspected inborn error of metabolism",
+  "slides": [
+    {
+      "kind": "cover",
+      "emoji": "🧬",
+      "title": "IEM Approach: Test Yourself! 🧠",
+      "subtitle": "5 high-yield MD/DNB viva questions on neonatal IEMs",
+      "points": [],
+      "highlight": ""
+    },
+    {
+      "kind": "points",
+      "emoji": "❓",
+      "title": "Test Yourself: 5 Viva Questions",
+      "subtitle": "Pause, pick your answers, then swipe!",
+      "points": [
+        "Q1: Term baby, **coma Day 3**, NH3 850 µmol/L, **respiratory alkalosis**, normal AG?",
+        "Q2: **Sweaty feet odour**, pancytopenia, **high AG acidosis** + ketonuria in neonate?",
+        "Q3: Fasting **hypoketotic hypoglycaemia**, hepatomegaly, ↑AST/ALT, **low carnitine**?",
+        "Q4: **Essential baseline labs** to draw BEFORE stopping feeds or giving glucose?",
+        "Q5: **NH3 >500 µmol/L** in coma — ammonia scavengers, doses & **dialysis** cut-off?"
+      ],
+      "highlight": "Exam pearl: Symptom-free period after birth is classic for intoxication IEMs"
+    },
+    {
+      "kind": "points",
+      "emoji": "💡",
+      "title": "Answers 1–3: Spot the Pattern",
+      "subtitle": "Bedside clues that clinch the diagnosis",
+      "points": [
+        "A1: **Urea cycle defect** (e.g. OTC); respiratory alkalosis + ↑NH3 without ketosis",
+        "A2: **Isovaleric acidaemia** (organic acidaemia); ↑AG acidosis, ketosis, cytopenias",
+        "A3: **Fatty acid oxidation defect** (e.g. MCAD); hypoketotic hypoglycaemia + Reye-like",
+        "Bonus: **↑Lactate + mild/normal NH3** points to **mitochondrial / PDH** defects"
+      ],
+      "highlight": "Red flag: Sepsis-like deterioration 24–72h after starting feeds = think IEM!"
+    },
+    {
+      "kind": "compare",
+      "emoji": "⚖️",
+      "title": "Organic Acidaemia vs Urea Cycle",
+      "subtitle": "Organic Acidaemias (OA) || Urea Cycle Defects (UCD)",
+      "points": [
+        "**High anion gap** metabolic acidosis || **Respiratory alkalosis** (early)",
+        "Mild–mod ↑NH3 (usually <500 µmol/L) || **Severe ↑NH3** (often >500 µmol/L)",
+        "**Ketonuria** present (classic) || **No ketonuria**, normal glucose",
+        "Neutropenia / **thrombocytopenia** || **Orotic aciduria** (↑ in OTC, ↓ in CPS1)"
+      ],
+      "highlight": "Exam pearl: Neonatal ketonuria is abnormal—always screen for organic acidaemia"
+    },
+    {
+      "kind": "points",
+      "emoji": "🧪",
+      "title": "Answer 4: First-Line Workup",
+      "subtitle": "Draw critical samples BEFORE treatment alters labs",
+      "points": [
+        "Send **ABG, lactate, glucose**, electrolytes (**anion gap**), LFT & coag profile",
+        "**Plasma ammonia** on ice STAT (tourniquet/haemolysis falsely elevates NH3)",
+        "**Urine ketones**, reducing substances & **urine organic acids** (GC-MS)",
+        "Dried blood spot (**TMS** acylcarnitines/amino acids) + **plasma amino acids**",
+        "Freeze **extra plasma & urine (-20°C)** + save **EDTA blood** for DNA testing"
+      ],
+      "highlight": "Red flag: Never delay acute stabilization waiting for TMS or GC-MS reports!"
+    },
+    {
+      "kind": "points",
+      "emoji": "🚨",
+      "title": "Answer 5: Acute Management",
+      "subtitle": "Stop catabolism, scavenge toxins, protect the brain",
+      "points": [
+        "**Stop protein** (<48h); IV **D10–12.5% + electrolytes** (GIR 8–10 mg/kg/min)",
+        "**Na benzoate** 250 mg/kg IV load (90 min), then 250–500 mg/kg/day IV/PO",
+        "**Na phenylbutyrate** 250 mg/kg PO load, then 250–500 mg/kg/d (or IV phenylacetate)",
+        "**L-arginine** 200 mg/kg IV load (90 min), then 200 mg/kg/d IV (not arginase def)",
+        "**L-carnitine** 100 mg/kg/day IV/PO div q6–8h (avoid valproate; worsens ↑NH3)",
+        "**CKRT / haemodialysis** urgently if **NH3 >500 µmol/L** or refractory >300–400"
+      ],
+      "highlight": "Exam pearl: Add IV insulin (0.05 U/kg/h) if hyperglycaemic—never drop GIR!"
+    },
+    {
+      "kind": "mnemonic",
+      "emoji": "🔍",
+      "title": "SCREEN",
+      "subtitle": "When to suspect an IEM in a sick neonate or child",
+      "points": [
+        "S - **Sepsis-like shock** after an initial symptom-free period",
+        "C - **Consanguinity** or unexplained sibling neonatal deaths",
+        "R - **Refractory seizures** or coma despite sepsis/glucose therapy",
+        "E - **Elevated anion gap**, lactic acidosis, or hyperammonaemia",
+        "E - **Exotic odours** (maple syrup, sweaty feet, musty/mousy)",
+        "N - **Neonatal ketonuria** or positive urine reducing substances"
+      ],
+      "highlight": "Exam pearl: Always rule out sepsis concurrently—both can coexist!"
+    },
+    {
+      "kind": "takeaway",
+      "emoji": "🎓",
+      "title": "PG Viva Takeaways & Cofactors",
+      "subtitle": "High-yield pearls for MD/DNB practicals",
+      "points": [
+        "Cocktail: **Biotin** 10 mg PO/d, **B12** (OH) 1 mg IM/d, **B1** 100 mg IV/d, **B6** 100 mg IV x1",
+        "Check **ammonia** in ANY unexplained coma (normal term newborn <80–100 µmol/L)",
+        "Near-death: freeze **plasma & urine**, **DBS** card; **skin biopsy** in saline/media (4°C)"
+      ],
+      "highlight": "Exam pearl: Normal newborn screen does NOT exclude late-onset or rare IEMs"
+    },
+    {
+      "kind": "cta",
+      "emoji": "🩺",
+      "title": "Save this for your exams 🔖",
+      "subtitle": "Follow @paediatrick_or_treats for more",
+      "points": [
+        "Share with your **PG batchmates** before rounds",
+        "Comment your score out of **5** below!",
+        "Drop the next **NICU/PICU topic** you want"
+      ],
+      "highlight": ""
+    }
+  ],
+  "caption": "Can you crack these 5 MD/DNB viva questions on neonatal IEMs? 🧠\n\nA baby who deteriorates 48 hours after feeds with encephalopathy, acidosis, or hyperammonaemia is a classic NICU emergency—and a favourite PG exam case.\n\nSwipe through to test yourself on:\n• Pattern recognition (UCD vs Organic Acidaemia vs FAOD)\n• The critical baseline labs to send BEFORE treatment\n• Exact ammonia scavenger doses & CKRT cut-offs\n• The SCREEN mnemonic & empiric cofactor cocktail\n\nHow many out of 5 did you get right on the first try? Drop your score below! 👇\n\nSave 🔖 & share with a batchmate\n\nFor education only; follow local protocols.",
+  "hashtags": [
+    "#pediatrics",
+    "#paediatrics",
+    "#pediatricresidency",
+    "#mdpediatrics",
+    "#dnbpediatrics",
+    "#neetpg",
+    "#inicet",
+    "#nicu",
+    "#picu",
+    "#inbornerrorsofmetabolism",
+    "#iem",
+    "#neonatology",
+    "#hyperammonemia",
+    "#ureacycledefect",
+    "#organicacidemia",
+    "#medicaleducation",
+    "#meded",
+    "#paediatricviva",
+    "#pediatricpearls",
+    "#medicosindia"
+  ],
+  "references": [
+    "Nelson Textbook of Pediatrics, 21st/22nd Edition — Approach to Inborn Errors of Metabolism & Urea Cycle Disorders",
+    "IAP Textbook of Pediatrics & Indian Academy of Pediatrics (IAP) Standard Treatment Guidelines",
+    "Saudubray JM et al., Inborn Metabolic Diseases: Diagnosis and Treatment, 7th Edition",
+    "Häberle J et al., Suggested guidelines for the diagnosis and management of urea cycle disorders (J Inherit Metab Dis, 2019)"
+  ],
+  "doctor_check": [
+    "Slide 4: Qualified OA hyperammonaemia as 'usually <500 µmol/L' (since severe ↑NH3 >500 can occur in PA/MMA) and softened 'ALWAYS abnormal' neonatal ketonuria wording.",
+    "Slide 5: Added saving EDTA whole blood specifically for DNA testing alongside freezing extra plasma and urine.",
+    "Slide 6: Changed 'D10W at 1.5× maintenance' to 'Stop protein (<48h); IV D10–12.5% + electrolytes (GIR 8–10 mg/kg/min)' to prevent hyponatraemia and fluid overload; added full route/frequency/dosing for Na phenylbutyrate (reflecting Indian availability), L-arginine (noting arginase deficiency contraindication), L-carnitine (q6–8h), and IV insulin.",
+    "Slide 8: Corrected the near-death protocol—skin biopsy for fibroblast culture must be kept unfrozen in sterile saline/culture media at 4°C (never frozen); added routes and frequencies for the empiric cofactor cocktail and specified hydroxocobalamin (OH-B12).",
+    "References: Corrected Häberle et al. (2019) UCD guideline journal citation from Orphanet J Rare Dis (the 2012 paper) to J Inherit Metab Dis, and aligned the IAP reference title."
+  ],
+  "slot": "evening",
+  "format": "Test yourself: 4-5 questions, answers revealed on the later slides",
+  "theme": "fresh",
+  "ist_date": "2027-01-02"
+}
